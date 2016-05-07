@@ -17,6 +17,7 @@
 
 ## CodeMods
 * [5-to-6](https://github.com/5to6/5to6-codemod)
+* [recast](https://github.com/benjamn/recast)
 
 ## Source Control
 * [git interface](http://gitup.co/)
