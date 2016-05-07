@@ -3,7 +3,10 @@
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
+* [yo-yo](https://github.com/maxogden/yo-yo) (react alternative)
+* [inferno](https://github.com/trueadm/inferno) (react alternative)
 * [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
+* [yolk](https://github.com/garbles/yolk) (framework, rxjs)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
