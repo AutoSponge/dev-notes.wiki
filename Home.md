@@ -1,1 +1,5 @@
-Welcome to the dev-notes wiki!
+[Front-end Handbook](https://github.com/FrontendMasters/front-end-handbook)
+[Awesome frontend](https://github.com/syaning/awesome-frontend)
+[Awesome frontend dev](https://github.com/dypsilon/frontend-dev-bookmarks)
+[Awesome front-end development](https://github.com/sindresorhus/awesome#front-end-development)
+[Front-end Technologies](https://uptodate.frontendrescue.org/)
