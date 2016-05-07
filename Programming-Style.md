@@ -7,6 +7,7 @@
 * [inferno](https://github.com/trueadm/inferno) (react alternative)
 * [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
 * [yolk](https://github.com/garbles/yolk) (framework, rxjs)
+* [mobx state management](https://github.com/mobxjs/mobx)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
