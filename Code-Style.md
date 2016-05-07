@@ -4,8 +4,9 @@
 * http://standardjs.com/index.html (js)
 
 # Documentation
-* https://esdoc.org/ (js)
-* http://usejsdoc.org/
+* [esdoc](https://esdoc.org/)
+* [jsDoc](http://usejsdoc.org/)
+* [documentationjs](https://github.com/documentationjs/documentation)
 
 # Tooling
 
