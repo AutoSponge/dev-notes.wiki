@@ -3,6 +3,7 @@
 
 # JSON
 * [stream json example](https://jsbin.com/kacami/quiet/edit?html,css,js,output)
+* [redisfire](https://github.com/althjs/redisfire)
 
 # ImmutableJS
 * [immutable-js-patch](https://github.com/intelie/immutable-js-patch)
