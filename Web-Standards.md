@@ -26,3 +26,7 @@
 
 # Digital Publications (DPUB)
 * https://w3c.github.io/dpub-pwp/
+
+# Protocols
+* [mqtt](http://mqtt.org/)
+  * [mqtt.js](https://github.com/mqttjs/MQTT.js)
