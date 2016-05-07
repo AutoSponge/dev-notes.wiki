@@ -4,11 +4,12 @@
 * https://w3c.github.io/Mobile-A11y-Extension/ (mobile)
 * http://w3c.github.io/html-aria/ (html, aria)
 
-# HTML, CSS, DOM
+# HTML, CSS, JS, DOM
 * https://html.spec.whatwg.org/ (dom)
 * http://w3c.github.io/html-reference/ (html)
 * https://w3c.github.io/uievents/ (dom:events)
 * https://w3c.github.io/uievents-code/ (dom:events)
+* https://javascript.spec.whatwg.org/ (js)
 
 # WebComponents
 * https://github.com/w3c/webcomponents (spec)
