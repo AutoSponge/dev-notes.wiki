@@ -1,5 +1,7 @@
 # Functional
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
+* [folktale](https://github.com/folktale)
+* [ramda](http://ramdajs.com/)
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
