@@ -5,7 +5,7 @@
 * [unique selector](https://github.com/yields/uniq-selector)
 
 ## Dummy Data
-* https://github.com/toddmotto/public-apis
+* [public apis](https://github.com/toddmotto/public-apis)
 
 # Experimenting
 * [scientist](https://github.com/ziyasal/scientist.js)
