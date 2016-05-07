@@ -12,6 +12,7 @@
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
+* [tag-release](https://github.com/LeanKit-Labs/tag-release)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
