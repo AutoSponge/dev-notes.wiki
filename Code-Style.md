@@ -19,5 +19,7 @@
 
 ## Source Control
 * [git interface](http://gitup.co/)
+* [lgtm](https://lgtm.co/) (code review)
+
 # Syle Guides
 * https://angular.io/styleguide
