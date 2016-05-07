@@ -1,1 +1,1 @@
-* [ally](http://allyjs.io/) (focus management)
+* [ally](http://allyjs.io/api/index.html) (normalizing api)
