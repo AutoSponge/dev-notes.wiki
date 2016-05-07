@@ -8,6 +8,7 @@
 ## Dummy Data
 * [public apis](https://github.com/toddmotto/public-apis)
 * [dreamjs](https://github.com/adleroliveira/dreamjs) (generate random data)
+* [awesome stock](https://github.com/neutraltone/awesome-stock-resources)
 
 # Experimenting
 * [scientist](https://github.com/ziyasal/scientist.js)
