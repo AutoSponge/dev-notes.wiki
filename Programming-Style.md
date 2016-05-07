@@ -2,6 +2,7 @@
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
 * [folktale](https://github.com/folktale)
 * [ramda](http://ramdajs.com/)
+* [wu.js](https://fitzgen.github.io/wu.js/) (functions for es6 iterators)
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
