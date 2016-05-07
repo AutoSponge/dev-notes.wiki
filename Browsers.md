@@ -4,3 +4,4 @@
 * https://www.w3.org/International/tests/ (html, css, i18n)
 * https://github.com/w3c/csswg-test - css features tests
 * http://caniuse.com/ - well-documented but incomplete
+* [feature.js](http://featurejs.com/) (feature detection)
