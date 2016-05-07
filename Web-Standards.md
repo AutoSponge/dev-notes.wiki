@@ -5,6 +5,7 @@
 
 # HTML, CSS, DOM
 * https://html.spec.whatwg.org/ (spec)
+* https://w3c.github.io/uievents-code/ (dom:events)
 
 # WebComponents
 * https://github.com/w3c/webcomponents (spec)
