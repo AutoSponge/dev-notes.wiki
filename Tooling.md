@@ -14,5 +14,6 @@
 * [interactive cli](https://github.com/jonbho/nicl)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
 
-# Presentation Tools
-* https://github.com/thejameskyle/spectacle-code-slide
+# Presentation and Demo Tools
+* [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
+* [esnextbin](https://github.com/voronianski/esnextbin)
