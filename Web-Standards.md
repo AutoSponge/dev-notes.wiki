@@ -2,6 +2,7 @@
 * https://www.w3.org/standards/webdesign/accessibility
 * https://www.w3.org/TR/aria-in-html/#checklist (custom controls)
 * https://w3c.github.io/Mobile-A11y-Extension/ (mobile)
+* http://w3c.github.io/html-aria/ (html, aria)
 
 # HTML, CSS, DOM
 * https://html.spec.whatwg.org/ (spec)
