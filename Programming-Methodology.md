@@ -15,6 +15,7 @@
 
 # Logging
 * [logatim](https://github.com/sospedra/logatim)
+* [purdy](https://www.npmjs.com/package/purdy)
 
 # JS All The Things
 * [css in js](https://descartes.io/)
