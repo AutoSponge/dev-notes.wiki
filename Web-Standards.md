@@ -12,7 +12,8 @@
 * https://javascript.spec.whatwg.org/ (js)
 
 # WebComponents
-* https://github.com/w3c/webcomponents (spec)
+* [spec](https://github.com/w3c/webcomponents)
+* [skate](http://skate.js.org/)
 
 # Structured Data
 * http://schema.org/docs/schemas.html (schemas)
