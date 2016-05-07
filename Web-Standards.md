@@ -18,3 +18,6 @@
 * http://w3c.github.io/ldp-testsuite/ (ldp)
 * https://www.w3.org/RDF/ (rdf)
 * http://json-ld.org/ (json-ld)
+
+# Digital Publications (DPUB)
+* https://w3c.github.io/dpub-pwp/
