@@ -3,6 +3,7 @@
 * [folktale](https://github.com/folktale)
 * [ramda](http://ramdajs.com/)
 * [wu.js](https://fitzgen.github.io/wu.js/) (functions for es6 iterators)
+* [star-it](https://github.com/mvolkmann/star-it) (iterators api)
 * [monadjs](https://github.com/sjsyrek/MonadJS)
 
 # Reactive
