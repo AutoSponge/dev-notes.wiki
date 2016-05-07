@@ -9,7 +9,7 @@
 
 # Tooling
 * [bem lint](https://github.com/postcss/postcss-bem-linter)
-* [eslint pligin:immutable](https://github.com/jhusain/eslint-plugin-immutable)
+* [eslint plugin:immutable](https://github.com/jhusain/eslint-plugin-immutable)
 
 # Syle Guides
 * https://angular.io/styleguide
