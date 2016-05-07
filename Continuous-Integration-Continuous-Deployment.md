@@ -1,9 +1,10 @@
 # Solutions
-* https://mesosphere.com/enterprise/ (cluster manager) [video](https://youtu.be/SY9qrTMhZkg)
+* [mesos](https://mesosphere.com/enterprise/) (cluster manager) [video](https://youtu.be/SY9qrTMhZkg)
   * https://mesosphere.com/blog/2015/12/15/cloud-foundry-dcos/
-* https://jenkins.io/ (test, deploy)
-* https://travis-ci.com/ (test, deploy)
-* https://coveralls.io/ (code quality, coverage)
+* [jenkins](https://jenkins.io/) (test, deploy)
+* [travis](https://travis-ci.com/) (test, deploy)
+* [coveralls](https://coveralls.io/) (code quality, coverage)
+* [git hooks](https://github.com/chimneypot/chimneypot)
 
 # Best Practice
 Generate the deployment environment on pull-request. Destroy on merge. [video](https://youtu.be/_wp8T3pu-tI?list=PLndbWGuLoHebKI8krCzJU88Rf3TwhNZvH)
