@@ -1,0 +1,5 @@
+* https://www.w3.org/developers/tools/ (mobile, validator:html, validator:css, validator:rss)
+* http://www.webpagetest.org/ (performance)
+* https://developers.google.com/speed/pagespeed/insights/ (performance)
+* https://www.google.com/webmasters/tools/mobile-friendly/ (mobile)
+* https://developers.google.com/structured-data/testing-tool/ (validator: structured data)
