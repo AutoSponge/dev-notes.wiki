@@ -5,6 +5,7 @@
 * [wu.js](https://fitzgen.github.io/wu.js/) (functions for es6 iterators)
 * [star-it](https://github.com/mvolkmann/star-it) (iterators api)
 * [monadjs](https://github.com/sjsyrek/MonadJS)
+* [contra](https://github.com/bevacqua/contra) (flow control)
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
