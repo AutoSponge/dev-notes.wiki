@@ -11,3 +11,6 @@
 
 # Dev Tools
 * [cli es6](https://github.com/keithwhor/cmnd)
+
+# Presentation Tools
+* https://github.com/thejameskyle/spectacle-code-slide
