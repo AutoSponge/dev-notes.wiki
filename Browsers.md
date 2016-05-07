@@ -1,3 +1,3 @@
 # Capabilities
-* http://w3c-test.org/ - tons of tests of various capabilities (not organized or catalogued)
+* https://github.com/w3c/web-platform-tests - tons of tests of various capabilities
 * http://caniuse.com/ - well-documented but incomplete
