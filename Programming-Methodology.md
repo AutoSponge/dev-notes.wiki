@@ -3,6 +3,7 @@
 
 ## Tools
 * [unique selector](https://github.com/yields/uniq-selector)
+* [nightmare - headless browser](https://github.com/segmentio/nightmare)
 
 ## Dummy Data
 * [public apis](https://github.com/toddmotto/public-apis)
