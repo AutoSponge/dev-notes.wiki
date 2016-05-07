@@ -6,6 +6,7 @@
 * [coveralls](https://coveralls.io/) (code quality, coverage)
 * [chimneypot](https://github.com/chimneypot/chimneypot) (git hooks)
 * [houndci](https://houndci.com/) (code style)
-
+* [terraform](https://segment.com/blog/rebuilding-our-infrastructure/) (aws ecs cluster manager)
+ 
 # Best Practice
 Generate the deployment environment on pull-request. Destroy on merge. [video](https://youtu.be/_wp8T3pu-tI?list=PLndbWGuLoHebKI8krCzJU88Rf3TwhNZvH)
