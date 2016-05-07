@@ -7,3 +7,4 @@
 * http://w3c.github.io/wai-eval-tools/ (accessibility)
 * https://github.com/w3c/mobile-web-browser-emulator (mobile, screenshots)
 * https://github.com/w3c/rocket (stress, node)
+* https://validator.w3.org/i18n-checker/ (validator:i18n)
