@@ -15,3 +15,6 @@
 * http://schema.org/docs/schemas.html (schemas)
   * https://developers.google.com/structured-data/?rd= (guide)
   * https://developers.google.com/structured-data/testing-tool/ (validator)
+* https://www.w3.org/TR/ldp/ (ldp)
+* https://www.w3.org/RDF/ (rdf)
+* http://json-ld.org/ (json-ld)
