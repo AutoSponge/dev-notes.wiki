@@ -18,6 +18,7 @@
   * https://developers.google.com/structured-data/testing-tool/ (validator)
 * http://w3c.github.io/ldp-testsuite/ (ldp)
 * https://www.w3.org/RDF/ (rdf)
+* https://w3c.github.io/rdf-tests/ (validator:rdf)
 * http://json-ld.org/ (json-ld)
 
 # Digital Publications (DPUB)
