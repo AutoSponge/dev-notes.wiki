@@ -3,4 +3,8 @@
 * [css async](http://filamentgroup.github.io/loadCSS/test/preload.html)
 * [todo backend](http://todobackend.com/)
 * [todo mvc](http://todomvc.com/)
+
+# Components
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
+* [fit to framework](https://github.com/Mercateo/component-check)
+* [framework independence](https://github.com/elijahmanor/framework-independent-javascript-components)
