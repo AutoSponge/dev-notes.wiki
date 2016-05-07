@@ -8,7 +8,9 @@
 * [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
 * [yolk](https://github.com/garbles/yolk) (framework, rxjs)
 * [mobx state management](https://github.com/mobxjs/mobx)
-* [incremental-dom](https://github.com/google/incremental-dom)
+* [incremental-dom](https://github.com/google/incremental-dom) (dom diffing)
+* [hyperx](https://github.com/substack/hyperx) (es6 templates to hyper script)
+* [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
