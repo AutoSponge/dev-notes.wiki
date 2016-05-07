@@ -16,6 +16,7 @@
 * [cli es6](https://github.com/keithwhor/cmnd)
 * [interactive cli](https://github.com/jonbho/nicl)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
+* [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
 
 # Presentation and Demo Tools
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
