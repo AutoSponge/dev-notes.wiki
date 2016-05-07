@@ -28,5 +28,5 @@
 * https://w3c.github.io/dpub-pwp/
 
 # Protocols
-* [mqtt](http://mqtt.org/)
+* [mqtt](http://mqtt.org/) - machine-to-machine messaging
   * [mqtt.js](https://github.com/mqttjs/MQTT.js)
