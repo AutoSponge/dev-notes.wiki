@@ -5,6 +5,9 @@
 * [preact](http://developit.github.io/preact/) (react alternative)
 * [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
 
+# Object-oriented
+* [enumify](https://github.com/rauschma/enumify)
+
 ## Concepts
 * [intro](https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504)
 * [lenses](https://medium.com/@drboolean/lenses-with-immutable-js-9bda85674780)
