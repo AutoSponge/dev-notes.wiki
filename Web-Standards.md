@@ -20,6 +20,7 @@
 * https://www.w3.org/RDF/ (rdf)
 * https://w3c.github.io/rdf-tests/ (validator:rdf)
 * http://json-ld.org/ (json-ld)
+* http://stateless.co/hal_specification.html (hal, hal+json)
 
 # Digital Publications (DPUB)
 * https://w3c.github.io/dpub-pwp/
