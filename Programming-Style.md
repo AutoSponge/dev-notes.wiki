@@ -1,4 +1,5 @@
 # Functional
+* [definitions](https://github.com/hemanth/functional-programming-jargon)
 
 ## Concepts
 * [intro](https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504)
