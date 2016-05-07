@@ -13,6 +13,7 @@
 * [incremental-dom](https://github.com/google/incremental-dom) (dom diffing)
 * [hyperx](https://github.com/substack/hyperx) (es6 templates to hyper script)
 * [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
+* [remote-csp](https://github.com/getify/remote-csp-channel)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
