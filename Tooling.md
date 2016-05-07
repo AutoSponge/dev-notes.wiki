@@ -9,6 +9,9 @@
 * https://github.com/w3c/rocket (stress, node)
 * https://validator.w3.org/i18n-checker/ (validator:i18n)
 
+# Debugging
+* [Chrome devtools for node apps](https://github.com/Jam3/devtool)
+
 # Dev Tools
 * [cli es6](https://github.com/keithwhor/cmnd)
 * [interactive cli](https://github.com/jonbho/nicl)
