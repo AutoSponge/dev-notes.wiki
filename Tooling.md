@@ -9,6 +9,9 @@
 * https://github.com/w3c/rocket (stress, node)
 * https://validator.w3.org/i18n-checker/ (validator:i18n)
 
+# Package Management
+* [offline npm](https://addyosmani.com/blog/using-npm-offline/)
+
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
 
