@@ -5,7 +5,8 @@
 * http://w3c.github.io/html-aria/ (html, aria)
 
 # HTML, CSS, DOM
-* https://html.spec.whatwg.org/ (spec)
+* https://html.spec.whatwg.org/ (dom)
+* http://w3c.github.io/html-reference/ (html)
 * https://w3c.github.io/uievents/ (dom:events)
 * https://w3c.github.io/uievents-code/ (dom:events)
 
