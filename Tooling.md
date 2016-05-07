@@ -30,3 +30,4 @@
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
 * [esnextbin](https://github.com/voronianski/esnextbin)
 * [jotted](https://github.com/ghinda/jotted) (self-hosted demos)
+* [rxify](https://github.com/joeycato/rxify) (marble syntax)
