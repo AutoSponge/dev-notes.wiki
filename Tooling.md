@@ -32,6 +32,7 @@
 # Dev Tool Authoring
 * [cli es6](https://github.com/keithwhor/cmnd)
 * [interactive cli](https://github.com/jonbho/nicl)
+* [vorpal](https://github.com/dthree/vorpal)
 
 # Presentation and Demo Tools
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
