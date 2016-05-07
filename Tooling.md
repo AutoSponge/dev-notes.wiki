@@ -46,3 +46,5 @@
 * [timer bar](https://github.com/bahmutov/timer-bar)
 * [promisees](http://bevacqua.github.io/promisees/) (promises visualization)
 * [asciinema](https://asciinema.org/) (record terminal sessions)
+* [rxvision](http://jaredforsyth.com/rxvision/) (rx visualization)
+* [rx marbles](http://rxmarbles.com/)
