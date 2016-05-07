@@ -13,6 +13,7 @@
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
 * [tag-release](https://github.com/LeanKit-Labs/tag-release)
+* [git-secrets](https://github.com/awslabs/git-secrets) (security)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
