@@ -3,6 +3,7 @@
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
+* [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
 
 ## Concepts
 * [intro](https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504)
