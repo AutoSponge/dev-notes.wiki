@@ -12,6 +12,7 @@
 ## Linters
 * [bem lint](https://github.com/postcss/postcss-bem-linter)
 * [eslint plugin:immutable](https://github.com/jhusain/eslint-plugin-immutable)
+* [eslint smells](https://github.com/elijahmanor/eslint-plugin-smells)
 
 ## CodeMods
 * [5-to-6](https://github.com/5to6/5to6-codemod)
