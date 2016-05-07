@@ -1,6 +1,10 @@
-* https://www.w3.org/WAI/ARIA/deliverables (accessibility)
-  * https://www.w3.org/WAI/intro/people-use-web/principles (principles)
-  * https://w3c.github.io/wai-wcag-quickref/ (principles-detailed)
-  * https://www.w3.org/TR/aria-in-html/#checklist (custom controls)
-  * https://w3c.github.io/Mobile-A11y-Extension/ (mobile)
-* https://html.spec.whatwg.org/ (html, css)
+# Accessibility
+* https://www.w3.org/standards/webdesign/accessibility
+* https://www.w3.org/TR/aria-in-html/#checklist (custom controls)
+* https://w3c.github.io/Mobile-A11y-Extension/ (mobile)
+
+# HTML, CSS, DOM
+* https://html.spec.whatwg.org/ (spec)
+
+# WebComponents
+* https://github.com/w3c/webcomponents (spec)
