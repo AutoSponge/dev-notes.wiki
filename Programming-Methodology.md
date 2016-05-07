@@ -7,6 +7,7 @@
 
 ## Dummy Data
 * [public apis](https://github.com/toddmotto/public-apis)
+* [dreamjs](https://github.com/adleroliveira/dreamjs) (generate random data)
 
 # Experimenting
 * [scientist](https://github.com/ziyasal/scientist.js)
