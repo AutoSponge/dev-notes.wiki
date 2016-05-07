@@ -16,6 +16,7 @@
 * [git-secrets](https://github.com/awslabs/git-secrets) (security)
 * [npm checklist](https://github.com/bahmutov/npm-module-checklist)
 * [npm es6](http://jamesknelson.com/writing-npm-packages-with-es6-using-the-babel-6-cli/)
+* [semantic-release](https://github.com/semantic-release/semantic-release)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
