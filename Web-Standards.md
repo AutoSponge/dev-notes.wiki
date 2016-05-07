@@ -8,3 +8,8 @@
 
 # WebComponents
 * https://github.com/w3c/webcomponents (spec)
+
+# Structured Data
+* http://schema.org/docs/schemas.html (schemas)
+  * https://developers.google.com/structured-data/?rd= (guide)
+  * https://developers.google.com/structured-data/testing-tool/ (validator)
