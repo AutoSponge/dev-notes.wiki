@@ -8,6 +8,7 @@
 * [redux-style RxJS](https://github.com/oscarduignan/rxjs-redux-react) 
 * [yolk](https://github.com/garbles/yolk) (framework, rxjs)
 * [mobx state management](https://github.com/mobxjs/mobx)
+* [incremental-dom](https://github.com/google/incremental-dom)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
