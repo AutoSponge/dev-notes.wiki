@@ -1,5 +1,6 @@
 # Capabilities
-* https://github.com/w3c/web-platform-tests - tests of various dom features 
+* https://github.com/w3c/web-platform-tests (html, dom) 
   * results at `http://w3c.github.io/test-results/<SHORTNAME>/all.html`
+* https://www.w3.org/International/tests/ (html, css, i18n)
 * https://github.com/w3c/csswg-test - css features tests
 * http://caniuse.com/ - well-documented but incomplete
