@@ -5,6 +5,7 @@
 
 # Documentation
 * https://esdoc.org/ (js)
+* http://usejsdoc.org/
 
 # Tooling
 * https://github.com/postcss/postcss-bem-linter (css, bem)
