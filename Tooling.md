@@ -11,6 +11,7 @@
 
 # Dev Tools
 * [cli es6](https://github.com/keithwhor/cmnd)
+* [interactive cli](https://github.com/jonbho/nicl)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
 
 # Presentation Tools
