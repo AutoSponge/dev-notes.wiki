@@ -3,3 +3,4 @@
 * https://developers.google.com/speed/pagespeed/insights/ (performance)
 * https://www.google.com/webmasters/tools/mobile-friendly/ (mobile)
 * https://developers.google.com/structured-data/testing-tool/ (validator: structured data)
+* https://developers.google.com/web/tools/?hl=en (browser, app, design, service worker, performance)
