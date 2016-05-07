@@ -30,3 +30,5 @@
 # Protocols
 * [mqtt](http://mqtt.org/) - machine-to-machine messaging
   * [mqtt.js](https://github.com/mqttjs/MQTT.js)
+* [RabbitMQ](https://www.rabbitmq.com/)
+  * [js](https://github.com/tjmehta/coworkers)
