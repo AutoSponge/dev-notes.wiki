@@ -22,6 +22,9 @@
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
 
+# Detection
+* [drool](https://github.com/samccone/drool) (memory leak detection)
+
 # Build Tools
 * [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
 * [fusile](https://github.com/Munter/fusile) (transpile performance)
