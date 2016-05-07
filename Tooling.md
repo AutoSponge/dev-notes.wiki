@@ -44,4 +44,5 @@
 * [jotted](https://github.com/ghinda/jotted) (self-hosted demos)
 * [rxify](https://github.com/joeycato/rxify) (marble syntax)
 * [timer bar](https://github.com/bahmutov/timer-bar)
-* [promisees](http://bevacqua.github.io/promisees/)
+* [promisees](http://bevacqua.github.io/promisees/) (promises visualization)
+* [asciinema](https://asciinema.org/) (record terminal sessions)
