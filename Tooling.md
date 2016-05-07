@@ -17,6 +17,7 @@
 * [npm checklist](https://github.com/bahmutov/npm-module-checklist)
 * [npm es6](http://jamesknelson.com/writing-npm-packages-with-es6-using-the-babel-6-cli/)
 * [semantic-release](https://github.com/semantic-release/semantic-release)
+* [madge](https://github.com/pahen/madge) (graph deps)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
