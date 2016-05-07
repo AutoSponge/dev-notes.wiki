@@ -13,6 +13,9 @@
 * [bem lint](https://github.com/postcss/postcss-bem-linter)
 * [eslint plugin:immutable](https://github.com/jhusain/eslint-plugin-immutable)
 
+## CodeMods
+* [5-to-6](https://github.com/5to6/5to6-codemod)
+
 ## Source Control
 * [git interface](http://gitup.co/)
 # Syle Guides
