@@ -3,3 +3,4 @@
 * [css async](http://filamentgroup.github.io/loadCSS/test/preload.html)
 * [todo backend](http://todobackend.com/)
 * [todo mvc](http://todomvc.com/)
+* [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
