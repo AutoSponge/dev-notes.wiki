@@ -11,6 +11,7 @@
 
 # Dev Tools
 * [cli es6](https://github.com/keithwhor/cmnd)
+* [shrink-pack](https://github.com/JamieMason/shrinkpack)
 
 # Presentation Tools
 * https://github.com/thejameskyle/spectacle-code-slide
