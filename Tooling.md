@@ -25,6 +25,7 @@
 * [npm es6](http://jamesknelson.com/writing-npm-packages-with-es6-using-the-babel-6-cli/)
 * [semantic-release](https://github.com/semantic-release/semantic-release)
 * [madge](https://github.com/pahen/madge) (graph deps)
+* [pkg quality](https://github.com/alexfernandez/package-quality)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
