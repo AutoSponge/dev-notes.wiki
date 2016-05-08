@@ -25,6 +25,9 @@
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
 
+# Testing Tools
+* [supertest](https://github.com/visionmedia/supertest) (services testing api)
+
 # Build Tools
 * [npm-scripts](https://github.com/npm-scripts/scripts)
 * [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
