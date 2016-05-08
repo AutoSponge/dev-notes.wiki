@@ -3,6 +3,9 @@
   * http://suitcss.github.io/
 * http://standardjs.com/index.html (js)
 
+# Guides
+* [airbnb](https://github.com/airbnb/javascript)
+
 # Documentation
 * [esdoc](https://esdoc.org/)
 * [jsDoc](http://usejsdoc.org/)
