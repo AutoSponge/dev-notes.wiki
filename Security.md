@@ -5,3 +5,4 @@
 * [cloudsploit](https://github.com/cloudsploit/scans) (aws scans)
 * [target=_blank](https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c)
 * [obfuscation](http://www.sitepoint.com/importance-client-side-javascript-security/)
+* [npm vulnerability](http://blog.npmjs.org/post/141702881055/package-install-scripts-vulnerability)
