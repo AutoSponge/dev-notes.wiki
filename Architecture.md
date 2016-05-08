@@ -28,6 +28,9 @@
 # Experimenting
 * [scientist](https://github.com/ziyasal/scientist.js)
 
+# Patterns
+* [sam](http://jdubray.github.io/sam/) (pure views, reactive, mv*'ish)
+
 # Logging
 * [logatim](https://github.com/sospedra/logatim)
 * [purdy](https://www.npmjs.com/package/purdy)
