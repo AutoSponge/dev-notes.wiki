@@ -9,3 +9,4 @@
 * [webreflection IE8](https://github.com/WebReflection/ie8)
 * [dom4](https://github.com/WebReflection/dom4)
 * [aight](https://github.com/shawnbot/aight) (ie89)
+* [pointer events](https://github.com/jquery/PEP)
