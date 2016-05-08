@@ -16,3 +16,6 @@
 
 # Business case
 * [starbucks asl](https://www.youtube.com/watch?v=0pcIc2zKWDQ)
+
+# Tools
+* [readability](http://www.webpagefx.com/tools/read-able/)
