@@ -26,6 +26,7 @@
 * [drool](https://github.com/samccone/drool) (memory leak detection)
 
 # Build Tools
+* [npm-scripts](https://github.com/npm-scripts/scripts)
 * [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
 * [fusile](https://github.com/Munter/fusile) (transpile performance)
 * [postHTML](https://github.com/posthtml/posthtml) (html transformer)
@@ -53,3 +54,4 @@
 * [tonic](https://tonicdev.com/) (web repl)
 * [mancy](http://mancy-re.pl/) (modern repl with electron)
 * [flowchart.js](http://flowchart.js.org/)
+* [automata](https://github.com/hokein/Automata.js) (visualize regexp)
