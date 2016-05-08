@@ -52,6 +52,7 @@
 * [testardo](https://github.com/WebReflection/testardo) (platform test runner)
 
 # Build Tools
+* [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 * [npm-scripts](https://github.com/npm-scripts/scripts)
 * [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
 * [fusile](https://github.com/Munter/fusile) (transpile performance)
