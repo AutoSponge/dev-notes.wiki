@@ -6,6 +6,7 @@
 
 # Client-side
 * [image cdn](https://www.imgix.com/)
+* [JSData](https://github.com/js-data/js-data) (model layer)
 
 # Experimenting
 * [scientist](https://github.com/ziyasal/scientist.js)
