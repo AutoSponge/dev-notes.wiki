@@ -6,6 +6,7 @@
 
 # Guides
 * [airbnb](https://github.com/airbnb/javascript)
+* [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
