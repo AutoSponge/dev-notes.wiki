@@ -39,6 +39,7 @@
 * [cli es6](https://github.com/keithwhor/cmnd)
 * [interactive cli](https://github.com/jonbho/nicl)
 * [vorpal](https://github.com/dthree/vorpal)
+* [cli applications](https://codeforgeek.com/2015/09/command-line-application-nodejs/)
 
 # Presentation and Demo Tools
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
