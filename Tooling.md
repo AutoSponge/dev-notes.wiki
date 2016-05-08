@@ -38,6 +38,7 @@
 * [postHTML](https://github.com/posthtml/posthtml) (html transformer)
 * [postcss](https://github.com/postcss/postcss) (css transpiler)
 * [gulp best practice](http://blog.rangle.io/angular-gulp-bestpractices/)
+* [sheetify](https://github.com/stackcss/sheetify) (css modules for browserify)
 
 # Dev Tools
 * [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
