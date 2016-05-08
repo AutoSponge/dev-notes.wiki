@@ -24,16 +24,17 @@
 
 # Structured Data
 * [schema.org](http://schema.org/docs/schemas.html)
-  * https://developers.google.com/structured-data/?rd= (guide)
-  * https://developers.google.com/structured-data/testing-tool/ (validator)
-  * http://blog.keithcirkel.co.uk/schema-org-the-new-generation-of-seo/ (seo)
+  * [guide](https://developers.google.com/structured-data/?rd=)
+  * [validator](https://developers.google.com/structured-data/testing-tool/)
+  * [seo implications](http://blog.keithcirkel.co.uk/schema-org-the-new-generation-of-seo/)
+  * [schema creator](http://schema-creator.org/)
+  * [nu validator](https://validator.nu/)
 * [ldp](http://w3c.github.io/ldp-testsuite/)
 * [rdf](https://www.w3.org/RDF/)
   * [validator](https://w3c.github.io/rdf-tests/)
 * [json-ld](http://json-ld.org/)
 * [hal](http://stateless.co/hal_specification.html) (hal, hal+json)
 * [microformats](http://microformats.org/wiki/microformats2)
-  * [validator](https://validator.nu/)
   * [guide](http://html5doctor.com/microformats/)
   * [microdata](http://html5doctor.com/microdata/)
 
