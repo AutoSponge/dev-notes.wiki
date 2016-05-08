@@ -10,6 +10,7 @@
 * [public apis](https://github.com/toddmotto/public-apis)
 * [dreamjs](https://github.com/adleroliveira/dreamjs) (generate random data)
 * [awesome stock](https://github.com/neutraltone/awesome-stock-resources)
+* [dyson](https://www.npmjs.com/package/dyson) (fake json)
 
 # JS All The Things
 * [css in js](https://descartes.io/)
