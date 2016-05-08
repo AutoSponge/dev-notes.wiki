@@ -6,6 +6,9 @@
 * [module server](https://github.com/google/module-server)
 * [preboot](https://github.com/jeffwhelpley/preboot) (event recording/playback for server-rendered spas)
 
+## Microservices
+* [studio](https://github.com/ericholiveira/studio) (framework)
+
 # Client-side
 * [image cdn](https://www.imgix.com/)
 * [JSData](https://github.com/js-data/js-data) (model layer)
