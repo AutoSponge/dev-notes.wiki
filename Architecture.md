@@ -13,6 +13,7 @@
 * [basket.js](https://github.com/addyosmani/basket.js) (store assets in localStorage)
 * [clusterize](http://nexts.github.io/Clusterize.js/) (display large datasets)
 * [page.js](https://github.com/visionmedia/page.js) (routing)
+* [layzr](https://github.com/callmecavs/layzr.js) (scrset img loading)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
