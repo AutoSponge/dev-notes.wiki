@@ -6,3 +6,4 @@
 * http://caniuse.com/ - well-documented but incomplete
 * [feature.js](http://featurejs.com/) (feature detection)
 * [detect everything](http://diveintohtml5.info/everything.html)
+* [lesser-known dom features](http://www.impressivewebs.com/dom-features-you-didnt-know-existed-video-slides/)
