@@ -11,12 +11,5 @@
 * [dreamjs](https://github.com/adleroliveira/dreamjs) (generate random data)
 * [awesome stock](https://github.com/neutraltone/awesome-stock-resources)
 
-# Experimenting
-* [scientist](https://github.com/ziyasal/scientist.js)
-
-# Logging
-* [logatim](https://github.com/sospedra/logatim)
-* [purdy](https://www.npmjs.com/package/purdy)
-
 # JS All The Things
 * [css in js](https://descartes.io/)
