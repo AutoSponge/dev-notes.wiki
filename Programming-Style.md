@@ -24,6 +24,7 @@
 * [remote-csp](https://github.com/getify/remote-csp-channel)
 * [irecord](https://github.com/ericelliott/irecord) (immutable store with rx observable)
 * [kefir](https://github.com/rpominov/kefir) (reactive lib)
+* [freezer](https://github.com/arqex/freezer) (data structure)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
