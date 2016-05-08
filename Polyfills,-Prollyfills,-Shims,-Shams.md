@@ -4,3 +4,4 @@
 * [setImmediate](https://github.com/YuzuJS/setImmediate)
 * [polyfill as a service](https://github.com/Financial-Times/polyfill-service)
 * [polyfill server](https://github.com/steelbrain/Smart-Polyfill)
+* [sensor](https://github.com/Rich-Harris/sensor) (normalize events)
