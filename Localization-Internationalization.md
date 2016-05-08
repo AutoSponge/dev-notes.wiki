@@ -1,2 +1,3 @@
 * [globalize](http://blog.jquery.com/2015/04/23/announcing-globalize-1-0/)
 * [insert lang spans](https://github.com/finnp/insert-i18n)
+* [flags](https://github.com/guardian/flags)
