@@ -6,8 +6,9 @@
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
 
-# Galleries
+# Galleries and Style Guides
 * [openspace](https://github.com/EverythingMe/openspace)
+* [component style guide](https://github.com/webpro/component-styleguide)
 
 # Tools
 * [pesticide](https://github.com/mrmrs/pesticide) (visualize css layouts)
