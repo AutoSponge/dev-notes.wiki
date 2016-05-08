@@ -1,0 +1,1 @@
+* [globalize](http://blog.jquery.com/2015/04/23/announcing-globalize-1-0/)
