@@ -13,6 +13,9 @@
   * [materialup](http://www.materialup.com/) (material design gallery)
   * [materialize](https://github.com/Dogfalo/materialize)
   * [icons](https://github.com/google/material-design-icons)
+  * [bootstrap](https://github.com/FezVrasta/bootstrap-material-design)
+  * [html5 material](http://daemonite.github.io/material/)
+  * [framework](http://nt1m.github.io/material-framework/#introduction)
 
 # Galleries and Style Guides
 * [openspace](https://github.com/EverythingMe/openspace)
