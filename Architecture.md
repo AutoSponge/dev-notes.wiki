@@ -15,6 +15,7 @@
 * [page.js](https://github.com/visionmedia/page.js) (routing)
 * [layzr](https://github.com/callmecavs/layzr.js) (scrset img loading)
 * [dom-handler](https://github.com/WebReflection/dom-handler) (event bus)
+* [collections](http://www.collectionsjs.com/)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
