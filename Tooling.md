@@ -1,11 +1,12 @@
-* https://www.w3.org/developers/tools/ (mobile, validator:html, validator:css, validator:rss)
-* https://www.google.com/webmasters/tools/mobile-friendly/ (mobile)
-* https://developers.google.com/structured-data/testing-tool/ (validator: structured data)
-* https://developers.google.com/web/tools/?hl=en (browser, app, design, service worker, performance)
-* http://w3c.github.io/wai-eval-tools/ (accessibility)
-* https://github.com/w3c/mobile-web-browser-emulator (mobile, screenshots)
-* https://github.com/w3c/rocket (stress, node)
-* https://validator.w3.org/i18n-checker/ (validator:i18n)
+# Validators
+* [css, html, mobile](https://www.w3.org/developers/tools/)
+* [mobile](https://www.google.com/webmasters/tools/mobile-friendly/)
+* [structured data](https://developers.google.com/structured-data/testing-tool/)
+* [browser, app, design, service worker, performance](https://developers.google.com/web/tools/?hl=en)
+* [accessibility](http://w3c.github.io/wai-eval-tools/)
+* [mobile, screenshots](https://github.com/w3c/mobile-web-browser-emulator)
+* [stress, node](https://github.com/w3c/rocket)
+* [i18n](https://validator.w3.org/i18n-checker/)
 
 # Accessibility
 * [ally](https://github.com/medialize/ally.js)
