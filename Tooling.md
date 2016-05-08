@@ -46,6 +46,7 @@
 * [robotjs](https://github.com/octalmage/robotjs)
 * [webdrivercss](https://github.com/webdriverio/webdrivercss) (css diff)
 * [parker](https://github.com/katiefenn/parker) (css complexity)
+* [testardo](https://github.com/WebReflection/testardo) (platform test runner)
 
 # Build Tools
 * [npm-scripts](https://github.com/npm-scripts/scripts)
