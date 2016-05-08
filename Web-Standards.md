@@ -32,6 +32,7 @@
   * [validator](https://w3c.github.io/rdf-tests/)
 * [json-ld](http://json-ld.org/)
 * [hal](http://stateless.co/hal_specification.html) (hal, hal+json)
+* [microformats](http://microformats.org/wiki/microformats2)
 
 # Digital Publications (DPUB)
 * https://w3c.github.io/dpub-pwp/
