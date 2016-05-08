@@ -28,6 +28,7 @@
 * [pkg quality](https://github.com/alexfernandez/package-quality)
 * [npm-check](https://github.com/dylang/npm-check) (check out-of-date pkgs)
 * [npm tag labels](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617)
+* [next-update](https://github.com/bahmutov/next-update) (local greenkeeper)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
