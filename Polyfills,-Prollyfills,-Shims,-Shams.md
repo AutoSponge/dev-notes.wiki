@@ -7,3 +7,4 @@
 * [sensor](https://github.com/Rich-Harris/sensor) (normalize events)
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
 * [webreflection IE8](https://github.com/WebReflection/ie8)
+* [dom4](https://github.com/WebReflection/dom4)
