@@ -3,6 +3,7 @@
 * [koa, redis](https://60devs.com/rapid-server-development-with-koa-js-and-redis.html)
 * [diffy](https://github.com/twitter/diffy) (diff services for new code)
 * [objection.js](https://github.com/Vincit/objection.js) (SQL ORM for node)
+* [module server](https://github.com/google/module-server)
 
 # Client-side
 * [image cdn](https://www.imgix.com/)
