@@ -12,6 +12,7 @@
 * [chrome push notifications](https://storage-cdn.realtime.co/chrome-push/index.html)
 * [basket.js](https://github.com/addyosmani/basket.js) (store assets in localStorage)
 * [clusterize](http://nexts.github.io/Clusterize.js/) (display large datasets)
+* [page.js](https://github.com/visionmedia/page.js) (routing)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
