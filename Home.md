@@ -5,3 +5,4 @@
 * [Front-end Technologies](https://uptodate.frontendrescue.org/)
 * [oss university](https://github.com/open-source-society/computer-science)
 * [webdev checklist](http://webdevchecklist.com/)
+* [app checklist](http://bitovi.github.io/checklist/)
