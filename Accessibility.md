@@ -9,6 +9,7 @@
 * [patterns](http://www.slideshare.net/LeonieWatson/developers-guide-to-accessibility-mechanics-2016)
 * [tab panel (controversial)](http://simplyaccessible.com/article/danger-aria-tabs/)
 * [seo implications](http://marketingland.com/measuring-accessibility-user-experience-ux-searcher-experience-139546)
+* [wcag checklist](https://www.wuhcag.com/wcag-checklist/)
 
 # Presentations
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
