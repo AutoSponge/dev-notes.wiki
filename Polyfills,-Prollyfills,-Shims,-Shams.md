@@ -6,3 +6,4 @@
 * [polyfill server](https://github.com/steelbrain/Smart-Polyfill)
 * [sensor](https://github.com/Rich-Harris/sensor) (normalize events)
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
+* [webreflection IE8](https://github.com/WebReflection/ie8)
