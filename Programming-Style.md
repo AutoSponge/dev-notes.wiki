@@ -28,6 +28,7 @@
 * [freezer](https://github.com/arqex/freezer) (data structure)
 * [flyd](https://github.com/paldepind/flyd) (streams, ramda, fantasy-land)
 * [webrx](https://github.com/WebRxJS/WebRx) (ie9+ rxjs framework)
+* [observable, future, promise](https://github.com/ReactiveX/RxJS/issues/752#issuecomment-161234549)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
