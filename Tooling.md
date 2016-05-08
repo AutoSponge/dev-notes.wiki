@@ -11,6 +11,7 @@
 * [pagespeed](https://www.sitespeed.io/)
 * [webpagetest](http://www.webpagetest.org/)
 * [google pagespeed](https://developers.google.com/speed/pagespeed/insights/)
+* [perf bookmarklet](https://github.com/micmro/performance-bookmarklet)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
