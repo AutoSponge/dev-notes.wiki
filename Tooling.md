@@ -54,6 +54,7 @@
 * [sheetify](https://github.com/stackcss/sheetify) (css modules for browserify)
 * [absurdjs](https://github.com/krasimir/absurd) (generic preprocessor in js)
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
+* [blink-diff](https://github.com/yahoo/blink-diff)
 
 # Dev Tools
 * [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
