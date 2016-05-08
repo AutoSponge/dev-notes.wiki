@@ -23,6 +23,9 @@
 * [semantic-release](https://github.com/semantic-release/semantic-release)
 * [madge](https://github.com/pahen/madge) (graph deps)
 
+# Workflow
+* [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
+
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
 * [percussion](https://github.com/grisendo/Percussion) (for reactive libs)
