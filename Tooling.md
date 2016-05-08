@@ -97,3 +97,4 @@
 * [treis](https://github.com/raine/treis) (instrument functions)
 * [mermaid](https://github.com/knsv/mermaid) (flowchart and diagram generator)
 * [nomnoml](http://www.nomnoml.com/) (uml diagramer)
+* [submitting a talk tips](http://js-kongress.de/tips-for-submissions/)
