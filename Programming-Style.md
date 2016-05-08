@@ -12,6 +12,7 @@
 * [mori](https://github.com/swannodette/mori) (immutable)
 
 # Reactive
+* [xstream](http://staltz.com/xstream/) (rxjs alternative)
 * [preact](http://developit.github.io/preact/) (react alternative)
 * [yo-yo](https://github.com/maxogden/yo-yo) (react alternative)
 * [inferno](https://github.com/trueadm/inferno) (react alternative)
