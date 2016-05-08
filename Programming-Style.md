@@ -21,6 +21,7 @@
 * [hyperx](https://github.com/substack/hyperx) (es6 templates to hyper script)
 * [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
 * [remote-csp](https://github.com/getify/remote-csp-channel)
+* [irecord](https://github.com/ericelliott/irecord) (immutable store with rx observable)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
