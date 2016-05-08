@@ -4,6 +4,7 @@
 
 # Frameworks
 * [lumx](http://ui.lumapps.com/) (angular, material design)
+* [tacit](https://github.com/yegor256/tacit) (classless)
 
 # Galleries
 * [openspace](https://github.com/EverythingMe/openspace)
