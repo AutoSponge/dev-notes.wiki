@@ -82,3 +82,4 @@
 * [automata](https://github.com/hokein/Automata.js) (visualize regexp)
 * [tddbin](http://tddbin.com/)
 * [loupe](http://latentflip.com/loupe/) (js execution visualization)
+* [treis](https://github.com/raine/treis) (instrument functions)
