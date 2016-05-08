@@ -8,6 +8,7 @@
 * [monadjs](https://github.com/sjsyrek/MonadJS)
 * [contra](https://github.com/bevacqua/contra) (flow control)
 * [core-decorators](https://www.npmjs.com/package/core-decorators) (fn decorators)
+* [immu](https://github.com/scottcorgan/immu) (Immutable.js alternative)
 
 # Reactive
 * [preact](http://developit.github.io/preact/) (react alternative)
