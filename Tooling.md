@@ -27,6 +27,7 @@
 
 # Testing Tools
 * [supertest](https://github.com/visionmedia/supertest) (services testing api)
+# [flow](http://flowtype.org/) (type inference checker)
 
 # Build Tools
 * [npm-scripts](https://github.com/npm-scripts/scripts)
