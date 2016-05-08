@@ -8,3 +8,4 @@
 * [detect everything](http://diveintohtml5.info/everything.html)
 * [lesser-known dom features](http://www.impressivewebs.com/dom-features-you-didnt-know-existed-video-slides/)
 * [modern event pattern](https://mathiasbynens.be/notes/oninput)
+* [caniuse-cmd](https://github.com/sgentle/caniuse-cmd)
