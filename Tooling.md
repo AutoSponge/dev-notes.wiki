@@ -92,3 +92,4 @@
 * [tddbin](http://tddbin.com/)
 * [loupe](http://latentflip.com/loupe/) (js execution visualization)
 * [treis](https://github.com/raine/treis) (instrument functions)
+* [mermaid](https://github.com/knsv/mermaid) (flowchart and diagram generator)
