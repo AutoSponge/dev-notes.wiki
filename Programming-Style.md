@@ -30,6 +30,7 @@
 * [webrx](https://github.com/WebRxJS/WebRx) (ie9+ rxjs framework)
 * [observable, future, promise](https://github.com/ReactiveX/RxJS/issues/752#issuecomment-161234549)
 * [immutable libs](https://gist.github.com/jlongster/bce43d9be633da55053f)
+* [seamless-immutable](https://github.com/rtfeldman/seamless-immutable) (backward compat immutable)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
