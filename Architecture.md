@@ -21,6 +21,7 @@
 * [dom-handler](https://github.com/WebReflection/dom-handler) (event bus)
 * [collections](http://www.collectionsjs.com/)
 * [app shell](https://medium.com/google-developers/instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73)
+* [offline versioning](https://github.com/substack/hyperboot)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
