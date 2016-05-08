@@ -20,6 +20,7 @@
 * [layzr](https://github.com/callmecavs/layzr.js) (scrset img loading)
 * [dom-handler](https://github.com/WebReflection/dom-handler) (event bus)
 * [collections](http://www.collectionsjs.com/)
+* [app shell](https://medium.com/google-developers/instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
