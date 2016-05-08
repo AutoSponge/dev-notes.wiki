@@ -29,6 +29,7 @@
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
+* [npm scripts](https://gist.github.com/addyosmani/9f10c555e32a8d06ddb0)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
