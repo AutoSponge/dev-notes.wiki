@@ -2,3 +2,4 @@
 * [isomorphic fetch](https://www.npmjs.com/package/isomorphic-fetch)
 * [http](https://github.com/mzabriskie/axios) (universal, promise-based)
 * [setImmediate](https://github.com/YuzuJS/setImmediate)
+* [polyfill as a service](https://github.com/Financial-Times/polyfill-service)
