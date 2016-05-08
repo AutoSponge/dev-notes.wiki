@@ -56,6 +56,8 @@
 * [gulp best practice](http://blog.rangle.io/angular-gulp-bestpractices/)
 * [sheetify](https://github.com/stackcss/sheetify) (css modules for browserify)
 * [absurdjs](https://github.com/krasimir/absurd) (generic preprocessor in js)
+* [restyle](https://github.com/WebReflection/restyle) (css in js)
+* [jscss](https://www.npmjs.com/package/jscss) (css in js)
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
 * [blink-diff](https://github.com/yahoo/blink-diff)
 
