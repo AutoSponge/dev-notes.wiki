@@ -23,6 +23,7 @@
 * [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
 * [remote-csp](https://github.com/getify/remote-csp-channel)
 * [irecord](https://github.com/ericelliott/irecord) (immutable store with rx observable)
+* [kefir](https://github.com/rpominov/kefir) (reactive lib)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
