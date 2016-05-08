@@ -5,6 +5,7 @@
 * [unique selector](https://github.com/yields/uniq-selector)
 * [nightmare - browser automation](https://github.com/segmentio/nightmare)
 * [sassaby](https://github.com/ryanbahniuk/sassaby) (sass unit testing)
+* [jsverify](https://github.com/jsverify/jsverify) (property-based testing)
 
 ## Dummy Data
 * [public apis](https://github.com/toddmotto/public-apis)
