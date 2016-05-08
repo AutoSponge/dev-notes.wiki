@@ -1,6 +1,7 @@
 # Guides
 * [design for accessibility - bbc](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [flexbox](http://www.slideshare.net/zomigi/enhancing-responsiveness-with-flexbox-smashing-conference)
+* [front-end style guides](https://www.nngroup.com/articles/front-end-style-guides/)
 
 # Frameworks
 * [lumx](http://ui.lumapps.com/) (angular, material design)
