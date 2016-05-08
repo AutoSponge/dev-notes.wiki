@@ -57,6 +57,7 @@
 * [ava](https://github.com/sindresorhus/ava) (parallel test runner, replace mocha, perf)
 * [testing private](https://github.com/bahmutov/describe-it)
 * [mocha promises](http://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/)
+* [argument for tape](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
