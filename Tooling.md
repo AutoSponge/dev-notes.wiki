@@ -48,3 +48,6 @@
 * [asciinema](https://asciinema.org/) (record terminal sessions)
 * [rxvision](http://jaredforsyth.com/rxvision/) (rx visualization)
 * [rx marbles](http://rxmarbles.com/)
+* [replem](https://www.npmjs.com/package/replem) (terminal repl)
+* [tonic](https://tonicdev.com/) (web repl)
+* [mancy](http://mancy-re.pl/) (modern repl with electron)
