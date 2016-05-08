@@ -22,6 +22,7 @@
 * [5-to-6](https://github.com/5to6/5to6-codemod)
 * [recast](https://github.com/benjamn/recast)
 * [jscodeshift](https://github.com/facebook/jscodeshift)
+* [lebab](https://github.com/mohebifar/lebab) (x to 6)
 
 ## Source Control
 * [git interface](http://gitup.co/)
