@@ -26,6 +26,7 @@
 * [kefir](https://github.com/rpominov/kefir) (reactive lib)
 * [freezer](https://github.com/arqex/freezer) (data structure)
 * [flyd](https://github.com/paldepind/flyd) (streams, ramda, fantasy-land)
+* [webrx](https://github.com/WebRxJS/WebRx) (ie9+ rxjs framework)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
