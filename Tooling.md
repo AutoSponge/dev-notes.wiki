@@ -94,3 +94,4 @@
 * [loupe](http://latentflip.com/loupe/) (js execution visualization)
 * [treis](https://github.com/raine/treis) (instrument functions)
 * [mermaid](https://github.com/knsv/mermaid) (flowchart and diagram generator)
+* [nomnoml](http://www.nomnoml.com/) (uml diagramer)
