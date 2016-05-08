@@ -72,6 +72,7 @@
 * [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
 * [virtual-dom hmr](https://github.com/substack/virtual-dom-starter-hmr)
 * [fb-flo](https://facebook.github.io/fb-flo/)
+* [cycle hmr](https://github.com/Widdershin/cycle-restart)
 
 # Dev Tool Authoring
 * [cli es6](https://github.com/keithwhor/cmnd)
