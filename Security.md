@@ -4,3 +4,4 @@
 * [aws inspector](https://aws.amazon.com/blogs/aws/amazon-inspector-automated-security-assessment-service/)
 * [cloudsploit](https://github.com/cloudsploit/scans) (aws scans)
 * [target=_blank](https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c)
+* [obfuscation](http://www.sitepoint.com/importance-client-side-javascript-security/)
