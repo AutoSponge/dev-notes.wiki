@@ -6,6 +6,7 @@
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
 * [matrialup](http://www.materialup.com/) (material design gallery)
+* [materialize](https://github.com/Dogfalo/materialize)
 
 # Galleries and Style Guides
 * [openspace](https://github.com/EverythingMe/openspace)
