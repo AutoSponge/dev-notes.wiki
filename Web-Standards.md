@@ -21,14 +21,15 @@
 * [amp](https://www.ampproject.org/) (performance)
 
 # Structured Data
-* http://schema.org/docs/schemas.html (schemas)
+* [schema.org](http://schema.org/docs/schemas.html)
   * https://developers.google.com/structured-data/?rd= (guide)
   * https://developers.google.com/structured-data/testing-tool/ (validator)
-* http://w3c.github.io/ldp-testsuite/ (ldp)
-* https://www.w3.org/RDF/ (rdf)
-* https://w3c.github.io/rdf-tests/ (validator:rdf)
-* http://json-ld.org/ (json-ld)
-* http://stateless.co/hal_specification.html (hal, hal+json)
+  * http://blog.keithcirkel.co.uk/schema-org-the-new-generation-of-seo/ (seo)
+* [ldp](http://w3c.github.io/ldp-testsuite/)
+* [rdf](https://www.w3.org/RDF/)
+  * [validator](https://w3c.github.io/rdf-tests/)
+* [json-ld](http://json-ld.org/)
+* [hal](http://stateless.co/hal_specification.html) (hal, hal+json)
 
 # Digital Publications (DPUB)
 * https://w3c.github.io/dpub-pwp/
