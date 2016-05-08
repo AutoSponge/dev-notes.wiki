@@ -9,8 +9,10 @@
 # Frameworks
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
-* [matrialup](http://www.materialup.com/) (material design gallery)
-* [materialize](https://github.com/Dogfalo/materialize)
+* [material design](https://github.com/google/material-design-lite)
+  * [materialup](http://www.materialup.com/) (material design gallery)
+  * [materialize](https://github.com/Dogfalo/materialize)
+  * [icons](https://github.com/google/material-design-icons)
 
 # Galleries and Style Guides
 * [openspace](https://github.com/EverythingMe/openspace)
