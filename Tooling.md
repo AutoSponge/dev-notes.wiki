@@ -81,3 +81,4 @@
 * [flowchart.js](http://flowchart.js.org/)
 * [automata](https://github.com/hokein/Automata.js) (visualize regexp)
 * [tddbin](http://tddbin.com/)
+* [loupe](http://latentflip.com/loupe/) (js execution visualization)
