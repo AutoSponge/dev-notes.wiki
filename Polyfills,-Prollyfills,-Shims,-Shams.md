@@ -12,3 +12,4 @@
 * [pointer events](https://github.com/jquery/PEP)
 * [microdata API](https://github.com/termi/Microdata-JS)
 * [picture fill](http://scottjehl.github.io/picturefill/)
+* [scrset](https://github.com/BBC-News/Imager.js)
