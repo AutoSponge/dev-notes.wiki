@@ -18,6 +18,8 @@
 * [delite](http://ibm-js.github.io/delite/) (ibm enterprise-class UI components)
 * [stamp](https://github.com/jcgregorio/stamp) (templates)
 * [html as custom elements](https://github.com/domenic/html-as-custom-elements)
+* [aws](https://www.youtube.com/watch?v=cRTko6m6U4A)
+* [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
 
 # Mobile
 * [amp](https://www.ampproject.org/) (performance)
