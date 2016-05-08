@@ -31,6 +31,7 @@
 * [flow](http://flowtype.org/) (type inference checker)
 * [popper](https://github.com/pemrouz/popper) (browserstack automation)
 * [robotjs](https://github.com/octalmage/robotjs)
+* [webdrivercss](https://github.com/webdriverio/webdrivercss) (css diff)
 
 # Build Tools
 * [npm-scripts](https://github.com/npm-scripts/scripts)
