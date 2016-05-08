@@ -14,6 +14,7 @@
 * [clusterize](http://nexts.github.io/Clusterize.js/) (display large datasets)
 * [page.js](https://github.com/visionmedia/page.js) (routing)
 * [layzr](https://github.com/callmecavs/layzr.js) (scrset img loading)
+* [dom-handler](https://github.com/WebReflection/dom-handler) (event bus)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
