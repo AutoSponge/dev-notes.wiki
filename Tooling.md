@@ -26,6 +26,7 @@
 * [semantic-release](https://github.com/semantic-release/semantic-release)
 * [madge](https://github.com/pahen/madge) (graph deps)
 * [pkg quality](https://github.com/alexfernandez/package-quality)
+* [npm-check](https://github.com/dylang/npm-check) (check out-of-date pkgs)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
