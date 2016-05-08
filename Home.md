@@ -4,3 +4,4 @@
 * [Awesome front-end development](https://github.com/sindresorhus/awesome#front-end-development)
 * [Front-end Technologies](https://uptodate.frontendrescue.org/)
 * [oss university](https://github.com/open-source-society/computer-science)
+* [webdev checklist](http://webdevchecklist.com/)
