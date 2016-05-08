@@ -1,6 +1,4 @@
 * https://www.w3.org/developers/tools/ (mobile, validator:html, validator:css, validator:rss)
-* http://www.webpagetest.org/ (performance)
-* https://developers.google.com/speed/pagespeed/insights/ (performance)
 * https://www.google.com/webmasters/tools/mobile-friendly/ (mobile)
 * https://developers.google.com/structured-data/testing-tool/ (validator: structured data)
 * https://developers.google.com/web/tools/?hl=en (browser, app, design, service worker, performance)
@@ -8,6 +6,11 @@
 * https://github.com/w3c/mobile-web-browser-emulator (mobile, screenshots)
 * https://github.com/w3c/rocket (stress, node)
 * https://validator.w3.org/i18n-checker/ (validator:i18n)
+
+# Performance
+* [pagespeed](https://www.sitespeed.io/)
+* [webpagetest](http://www.webpagetest.org/)
+* [google pagespeed](https://developers.google.com/speed/pagespeed/insights/)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
