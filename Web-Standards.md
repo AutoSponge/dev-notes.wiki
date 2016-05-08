@@ -15,6 +15,7 @@
 * [spec](https://github.com/w3c/webcomponents)
 * [skate](http://skate.js.org/)
 * [delite](http://ibm-js.github.io/delite/) (ibm enterprise-class UI components)
+* [stamp](https://github.com/jcgregorio/stamp) (templates)
 
 # Mobile
 * [amp](https://www.ampproject.org/) (performance)
