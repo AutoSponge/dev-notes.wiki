@@ -6,3 +6,4 @@
 * [oss university](https://github.com/open-source-society/computer-science)
 * [webdev checklist](http://webdevchecklist.com/)
 * [app checklist](http://bitovi.github.io/checklist/)
+* [webapp checklist](http://dhilipsiva.com/webapp-checklist/)
