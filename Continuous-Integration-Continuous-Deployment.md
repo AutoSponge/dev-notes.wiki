@@ -10,4 +10,5 @@
 * [terraform](https://segment.com/blog/rebuilding-our-infrastructure/) (aws ecs cluster manager)
  
 # Best Practice
-Generate the deployment environment on pull-request. Destroy on merge. [video](https://youtu.be/_wp8T3pu-tI?list=PLndbWGuLoHebKI8krCzJU88Rf3TwhNZvH)
+* Generate the deployment environment on pull-request. Destroy on merge. [video](https://youtu.be/_wp8T3pu-tI?list=PLndbWGuLoHebKI8krCzJU88Rf3TwhNZvH)
+* [devops](http://www.devopsbookmarks.com/)
