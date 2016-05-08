@@ -4,7 +4,7 @@
 * [diffy](https://github.com/twitter/diffy) (diff services for new code)
 * [objection.js](https://github.com/Vincit/objection.js) (SQL ORM for node)
 * [module server](https://github.com/google/module-server)
-* [preboot](https://github.com/jeffwhelpley/preboot) (event recording/playback for spas)
+* [preboot](https://github.com/jeffwhelpley/preboot) (event recording/playback for server-rendered spas)
 
 # Client-side
 * [image cdn](https://www.imgix.com/)
