@@ -4,6 +4,7 @@
 * [front-end style guides](https://www.nngroup.com/articles/front-end-style-guides/)
 * [ethics of data use](https://www.youtube.com/watch?v=znwWYR1mzzw)
 * [rail](https://www.smashingmagazine.com/2015/10/rail-user-centric-model-performance/) (performance)
+* [18f](https://18f.gsa.gov/2015/09/28/web-design-standards/)
 
 # Frameworks
 * [lumx](http://ui.lumapps.com/) (angular, material design)
