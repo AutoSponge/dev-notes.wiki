@@ -27,6 +27,7 @@
 * [recast](https://github.com/benjamn/recast)
 * [jscodeshift](https://github.com/facebook/jscodeshift)
 * [lebab](https://github.com/mohebifar/lebab) (x to 6)
+* [guide](https://medium.com/airbnb-engineering/turbocharged-javascript-refactoring-with-codemods-b0cae8b326b9)
 
 ## Source Control
 * [git interface](http://gitup.co/)
