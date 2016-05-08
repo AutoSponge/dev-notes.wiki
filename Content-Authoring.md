@@ -1,3 +1,3 @@
+# Semantics
+- [html5 doctor](http://html5doctor.com/article-archive/#semantics)
 - [dash](http://c2.com/cgi/wiki?RulesForUsingHyphensAndDashes)
-- [i b strong em](http://html5doctor.com/i-b-em-strong-element/)
-- [html5 quick ref](http://diveinto.html5doctor.com/peeks-pokes-and-pointers.html)
