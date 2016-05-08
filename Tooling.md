@@ -58,6 +58,7 @@
 * [testing private](https://github.com/bahmutov/describe-it)
 * [mocha promises](http://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/)
 * [argument for tape](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
+* [stf](https://openstf.io/) (free device testing)
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
