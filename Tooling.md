@@ -21,6 +21,7 @@
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
+* [percussion](https://github.com/grisendo/Percussion) (for reactive libs)
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
