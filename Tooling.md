@@ -27,8 +27,9 @@
 
 # Testing Tools
 * [supertest](https://github.com/visionmedia/supertest) (services testing api)
-# [flow](http://flowtype.org/) (type inference checker)
-# [popper](https://github.com/pemrouz/popper) (browserstack automation)
+* [flow](http://flowtype.org/) (type inference checker)
+* [popper](https://github.com/pemrouz/popper) (browserstack automation)
+* [robotjs](https://github.com/octalmage/robotjs)
 
 # Build Tools
 * [npm-scripts](https://github.com/npm-scripts/scripts)
