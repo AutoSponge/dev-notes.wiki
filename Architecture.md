@@ -11,6 +11,7 @@
 * [union-types](https://github.com/paldepind/union-type)
 * [chrome push notifications](https://storage-cdn.realtime.co/chrome-push/index.html)
 * [basket.js](https://github.com/addyosmani/basket.js) (store assets in localStorage)
+* [clusterize](http://nexts.github.io/Clusterize.js/) (display large datasets)
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
