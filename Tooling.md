@@ -52,6 +52,7 @@
 * [webdrivercss](https://github.com/webdriverio/webdrivercss) (css diff)
 * [parker](https://github.com/katiefenn/parker) (css complexity)
 * [testardo](https://github.com/WebReflection/testardo) (platform test runner)
+* [ava](https://github.com/sindresorhus/ava) (parallel test runner, replace mocha, perf)
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
