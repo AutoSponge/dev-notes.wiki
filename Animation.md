@@ -4,3 +4,4 @@
 * [EFfeckt](https://github.com/h5bp/Effeckt.css)
 * [ramjet](https://github.com/Rich-Harris/ramjet) (dom element morphing)
 * [anicollection](http://anicollection.github.io/#/)
+* [fastdom](https://github.com/wilsonpage/fastdom)
