@@ -11,6 +11,7 @@
 * [dreamjs](https://github.com/adleroliveira/dreamjs) (generate random data)
 * [awesome stock](https://github.com/neutraltone/awesome-stock-resources)
 * [dyson](https://www.npmjs.com/package/dyson) (fake json)
+* [canned](https://github.com/sideshowcoder/canned) (fake api)
 
 # JS All The Things
 * [css in js](https://descartes.io/)
