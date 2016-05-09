@@ -7,6 +7,7 @@
 * [microsoft toolkit](https://www.microsoft.com/en-us/design/practice)
 * [audit](http://marcysutton.com/how-i-audit-a-website-for-accessibility/)
 * [patterns](http://www.slideshare.net/LeonieWatson/developers-guide-to-accessibility-mechanics-2016)
+  * [tabpanel](https://medium.com/@LeonieWatson/danger-testing-accessibility-with-real-people-4515f72db648)
 * [tab panel (controversial)](http://simplyaccessible.com/article/danger-aria-tabs/)
 * [seo implications](http://marketingland.com/measuring-accessibility-user-experience-ux-searcher-experience-139546)
 * [wcag checklist](https://www.wuhcag.com/wcag-checklist/)
