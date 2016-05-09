@@ -1,5 +1,5 @@
 # SOLID principles
-* [inversify](https://github.com/FGRibreau/InversifyJS) (ioc container for typescript)
+* [inversify](https://github.com/FGRibreau/InversifyJS) (ioc container for typescript and vanillaJS)
 
 # Testing
 * [5 Questions Every Unit Test Must Answer](https://medium.com/javascript-scene/what-every-unit-test-needs-f6cd34d9836d#.a2dj1i2ve) (unit test)
