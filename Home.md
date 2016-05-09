@@ -7,3 +7,4 @@
 * [webdev checklist](http://webdevchecklist.com/)
 * [app checklist](http://bitovi.github.io/checklist/)
 * [webapp checklist](http://dhilipsiva.com/webapp-checklist/)
+* [optimization list](http://www.growingwiththeweb.com/2014/02/optimisation-and-validation-tools-for-web.html)
