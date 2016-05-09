@@ -69,7 +69,8 @@
 * [argument for tape](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
 * [stf](https://openstf.io/) (android device testing)
 * [leche](https://github.com/box/leche) (mocha, chai, sinon extensions)
-* [agnostic test runner](https://github.com/testem/testem)
+* [testem](https://github.com/testem/testem) (agnostic test runner)
+* [the intern](https://theintern.github.io/) (testing framework)
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
