@@ -35,6 +35,7 @@
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
 * [es6 symbols](http://www.2ality.com/2015/09/well-known-symbols-es6.html)
+* [inversify](https://github.com/FGRibreau/InversifyJS) (ioc container for typescript and vanillaJS)
 
 ## Concepts
 * [intro](https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504)
