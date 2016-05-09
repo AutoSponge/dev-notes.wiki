@@ -47,6 +47,7 @@
 * [ramda-debug](https://github.com/sebinsua/ramda-debug)
 * [IEDiag](https://github.com/Microsoft/IEDiagnosticsAdapter/) (debug IE11 with chrome)
 * [chrome timelines](http://www.nateberkopec.com/2015/10/07/frontend-performance-chrome-timeline.html) (perf)
+* [dev snippets](http://bgrins.github.io/devtools-snippets/)
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
