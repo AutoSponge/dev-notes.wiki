@@ -33,6 +33,7 @@
   * [seo implications](http://blog.keithcirkel.co.uk/schema-org-the-new-generation-of-seo/)
   * [schema creator](http://schema-creator.org/)
   * [nu validator](https://validator.nu/)
+  * [semantic extractor](https://www.w3.org/2003/12/semantic-extractor.html)
 * [ldp](http://w3c.github.io/ldp-testsuite/)
 * [rdf](https://www.w3.org/RDF/)
   * [validator](https://w3c.github.io/rdf-tests/)
