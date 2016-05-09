@@ -51,6 +51,8 @@
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
+* [phantomCSS](https://github.com/Huddle/PhantomCSS) (css regression)
+* [wraith](https://github.com/BBC-News/wraith) (spider and screenshot diff)
 
 # Testing Tools
 * [supertest](https://github.com/visionmedia/supertest) (services testing api)
