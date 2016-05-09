@@ -17,6 +17,9 @@
 
 # Tooling
 
+## IDE plugins
+* [editorconfig](http://editorconfig.org/)
+
 ## Linters
 * [bem lint](https://github.com/postcss/postcss-bem-linter)
 * [eslint plugin:immutable](https://github.com/jhusain/eslint-plugin-immutable)
