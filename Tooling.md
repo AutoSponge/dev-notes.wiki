@@ -8,6 +8,9 @@
 * [stress, node](https://github.com/w3c/rocket)
 * [i18n](https://validator.w3.org/i18n-checker/)
 
+# Utilities
+* [regexp](https://regex101.com/#javascript)
+
 # Accessibility
 * [ally](https://github.com/medialize/ally.js)
 
