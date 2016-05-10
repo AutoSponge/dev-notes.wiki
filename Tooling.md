@@ -76,6 +76,7 @@
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
+* [webpack config](http://www.linuxenko.pro/unstuck-webpack/#/?_k=x6i6dw)
 * [npm-scripts](https://github.com/npm-scripts/scripts)
 * [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
 * [fusile](https://github.com/Munter/fusile) (transpile performance)
