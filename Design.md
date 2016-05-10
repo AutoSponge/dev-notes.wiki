@@ -27,4 +27,4 @@
 * [kss](http://warpspire.com/kss/} (generate styleguide docs)
 
 # Techniques
-* [carousel](http://shred3590.github.io/HTML-CSS-Only-Carousel/)
+* [carousel](http://dancort.es/web-design/2015/05/17/how-to-make-carousel-only-html-css-no-javascript.html#target-item-1)
