@@ -10,6 +10,7 @@
 * [core-decorators](https://www.npmjs.com/package/core-decorators) (fn decorators)
 * [immu](https://github.com/scottcorgan/immu) (immutable)
 * [mori](https://github.com/swannodette/mori) (immutable)
+* [universal mixin](https://github.com/WebReflection/universal-mixin) (decorators)
 
 # Reactive
 * [xstream](http://staltz.com/xstream/) (rxjs alternative)
