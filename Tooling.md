@@ -19,6 +19,7 @@
 * [webpagetest](http://www.webpagetest.org/)
 * [google pagespeed](https://developers.google.com/speed/pagespeed/insights/)
 * [perf bookmarklet](https://github.com/micmro/performance-bookmarklet)
+* [justice.js](https://github.com/okor/justice)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
