@@ -72,6 +72,7 @@
 * [leche](https://github.com/box/leche) (mocha, chai, sinon extensions)
 * [testem](https://github.com/testem/testem) (agnostic test runner)
 * [the intern](https://theintern.github.io/) (testing framework)
+* [mirror mirror](https://github.com/matteofigus/mirror-mirror) (nightmare + screenshots)
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
