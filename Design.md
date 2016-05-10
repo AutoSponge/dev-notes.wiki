@@ -27,4 +27,4 @@
 * [kss](http://warpspire.com/kss/} (generate styleguide docs)
 
 # Techniques
-* [carosel](https://www.designernews.co/stories/49568-how-to-make-a-carousel-using-html-and-css-only-no-js)
+* [carousel](https://www.designernews.co/stories/49568-how-to-make-a-carousel-using-html-and-css-only-no-js)
