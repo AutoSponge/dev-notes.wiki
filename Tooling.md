@@ -38,6 +38,9 @@
 * [next-update](https://github.com/bahmutov/next-update) (local greenkeeper)
 * [commitizen](https://github.com/commitizen/cz-cli)
 * [gh-pages-deploy](https://github.com/meandavejustice/gh-pages-deploy)
+* [npmserve-server](https://github.com/plaid/npmserve-server)
+* [sinopia](https://www.npmjs.com/package/sinopia) (private npm server)
+* [smart-private-npm](https://www.npmjs.com/package/smart-private-npm) (npm routing proxy)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
@@ -107,6 +110,7 @@
 * [interactive cli](https://github.com/jonbho/nicl)
 * [vorpal](https://github.com/dthree/vorpal)
 * [cli applications](https://codeforgeek.com/2015/09/command-line-application-nodejs/)
+* [realist](https://github.com/boo1ean/realist)
 
 # Presentation and Demo Tools
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
