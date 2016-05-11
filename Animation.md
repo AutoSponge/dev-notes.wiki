@@ -5,3 +5,6 @@
 * [ramjet](https://github.com/Rich-Harris/ramjet) (dom element morphing)
 * [anicollection](http://anicollection.github.io/#/)
 * [fastdom](https://github.com/wilsonpage/fastdom)
+- [easing equations](http://gizma.com/easing/)
+- [easing functions](http://easings.net/)
+- [polyglot easing implementations](http://robertpenner.com/easing/)
