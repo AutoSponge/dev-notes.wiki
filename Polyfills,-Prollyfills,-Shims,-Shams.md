@@ -16,4 +16,5 @@
 - [requestIdleCallback](https://github.com/PixelsCommander/requestIdleCallback-polyfill)
 - [fetch](https://github.com/github/fetch)
 - [intl](https://github.com/andyearnshaw/Intl.js/)
-- [skip-link-focus](https://github.com/cedaro/skip-link-focus) [blocked article](https://www.nczonline.net/blog/2013/01/15/fixing-skip-to-content-links/) [unblocked article](https://www.bignerdranch.com/blog/web-accessibility-skip-navigation-links/)
+- [skip-link-focus](https://github.com/cedaro/skip-link-focus) - [article](https://www.nczonline.net/blog/2013/01/15/fixing-skip-to-content-links/), [article](https://www.bignerdranch.com/blog/web-accessibility-skip-navigation-links/)
+- [smooth scroll](https://github.com/cferdinandi/smooth-scroll)
