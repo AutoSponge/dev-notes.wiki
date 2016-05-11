@@ -11,6 +11,7 @@
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
 * [material design](https://github.com/google/material-design-lite)
+  * [movement](https://www.google.com/design/spec/motion/movement.html)
   * [materialup](http://www.materialup.com/) (material design gallery)
   * [materialize](https://github.com/Dogfalo/materialize)
   * [icons](https://github.com/google/material-design-icons)
