@@ -21,6 +21,11 @@
 
 # Tools
 * [readability](http://www.webpagefx.com/tools/read-able/)
+* [tools list](https://github.com/prettydiff/a11y-tools)
+* [paypal automated testing](https://github.com/paypal/AATT)
+* [awesome a11y](https://github.com/brunopulis/awesome-a11y)
+* [Paul J Adams resource list](http://pauljadam.com/#/resources)
+
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
