@@ -21,3 +21,6 @@
 
 # Tools
 * [readability](http://www.webpagefx.com/tools/read-able/)
+
+# Patterns/Examples
+* [practical examples](http://heydonworks.com/practical_aria_examples/)
