@@ -21,6 +21,7 @@
 * [perf bookmarklet](https://github.com/micmro/performance-bookmarklet)
 * [justice.js](https://github.com/okor/justice)
 * [perflint](https://github.com/perflint/perflint)
+* [speedline](https://github.com/paulirish/speedline)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
