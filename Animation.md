@@ -8,3 +8,9 @@
 - [easing equations](http://gizma.com/easing/)
 - [easing functions](http://easings.net/)
 - [polyglot easing implementations](http://robertpenner.com/easing/)
+
+# Performance
+- [CSS v JS](https://developer.mozilla.org/en-US/Apps/Fundamentals/Performance/CSS_JavaScript_animation_performance)
+- [reflow triggers](https://csstriggers.com/)
+- [html5 rocks: high performance](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
+- [google developers article](https://developers.google.com/web/fundamentals/design-and-ui/animations/animations-and-performance#css-vs-javascript-performance)
