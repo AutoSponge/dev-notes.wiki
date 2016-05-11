@@ -13,3 +13,7 @@
 * [microdata API](https://github.com/termi/Microdata-JS)
 * [picture fill](http://scottjehl.github.io/picturefill/)
 * [scrset](https://github.com/BBC-News/Imager.js)
+- [requestIdleCallback](https://github.com/PixelsCommander/requestIdleCallback-polyfill)
+- [fetch](https://github.com/github/fetch)
+- [intl](https://github.com/andyearnshaw/Intl.js/)
+- [skip-link-focus](https://github.com/cedaro/skip-link-focus) [blocked article](https://www.nczonline.net/blog/2013/01/15/fixing-skip-to-content-links/)
