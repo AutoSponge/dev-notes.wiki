@@ -30,3 +30,10 @@
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
+
+# References
+- [WHATWG (autofill)](https://html.spec.whatwg.org/#autofill)
+- [Nu validator open issue for autocomplete](https://github.com/validator/validator/issues/268)
+- [HTML5 Validity](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
+- [Constraint Validation](http://www.html5rocks.com/en/tutorials/forms/constraintvalidation/)
+- [Browser Support (validation)](http://caniuse.com/#feat=form-validation)
