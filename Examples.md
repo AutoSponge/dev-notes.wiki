@@ -8,3 +8,4 @@
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
 * [fit to framework](https://github.com/Mercateo/component-check)
 * [framework independence](https://github.com/elijahmanor/framework-independent-javascript-components)
+* [spiky](https://github.com/Kflash/spiky) (example rollup, babel template)
