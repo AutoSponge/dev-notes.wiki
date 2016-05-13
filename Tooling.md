@@ -101,6 +101,7 @@
 * [descartes](https://descartes.io/) (css in js)
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
 * [blink-diff](https://github.com/yahoo/blink-diff)
+* [babel-starter-kit](https://github.com/kriasoft/babel-starter-kit)
 
 # Dev Tools
 * [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
