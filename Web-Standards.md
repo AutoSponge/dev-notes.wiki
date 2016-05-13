@@ -8,6 +8,7 @@
 * [whatwg specs](https://spec.whatwg.org/)
   * [html](https://html.spec.whatwg.org/)
   * [js](https://javascript.spec.whatwg.org/)
+* [compatibility](http://www.quirksmode.org/dom/html/)
 * [w3c html](http://w3c.github.io/html-reference/)
 * [dom events](https://w3c.github.io/uievents/)
   * [key code](https://w3c.github.io/uievents-code/)
