@@ -43,7 +43,7 @@
 * [microformats](http://microformats.org/wiki/microformats2)
   * [guide](http://html5doctor.com/microformats/)
   * [microdata](http://html5doctor.com/microdata/)
-* [AMP carousel](https://developers.google.com/structured-data/carousels/top-stories#markup_specification)
+* [AMP](https://developers.google.com/structured-data/carousels/top-stories#markup_specification)
 
 # Digital Publications (DPUB)
 * https://w3c.github.io/dpub-pwp/
