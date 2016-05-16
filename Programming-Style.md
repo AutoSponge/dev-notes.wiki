@@ -11,6 +11,7 @@
 * [immu](https://github.com/scottcorgan/immu) (immutable)
 * [mori](https://github.com/swannodette/mori) (immutable)
 * [universal mixin](https://github.com/WebReflection/universal-mixin) (decorators)
+* [es6 template literals](http://www.2ality.com/2016/05/template-literal-whitespace.html)
 
 # Reactive
 * [xstream](http://staltz.com/xstream/) (rxjs alternative)
