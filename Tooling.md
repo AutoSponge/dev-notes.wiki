@@ -56,6 +56,7 @@
 * [chrome timelines](http://www.nateberkopec.com/2015/10/07/frontend-performance-chrome-timeline.html) (perf)
 * [dev snippets](http://bgrins.github.io/devtools-snippets/)
 * [breakpoint](https://github.com/mattzeunert/javascript-breakpoint-collection) (chrome plugin)
+* [media queries](http://doejo.com/blog/sniff-out-code-smells-using-media-queries/)
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
