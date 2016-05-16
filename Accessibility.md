@@ -27,7 +27,6 @@
 * [Paul J Adams resource list](http://pauljadam.com/#/resources)
 * [open dyslexic chrome plugin](https://chrome.google.com/webstore/detail/opendyslexic/cdnapgfjopgaggbmfgbiinmmbdcglnam?hl=en)
 
-
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
 
@@ -37,3 +36,4 @@
 - [HTML5 Validity](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
 - [Constraint Validation](http://www.html5rocks.com/en/tutorials/forms/constraintvalidation/)
 - [Browser Support (validation)](http://caniuse.com/#feat=form-validation)
+- [Browser Support](http://html5accessibility.com/)
