@@ -36,4 +36,4 @@
 - [HTML5 Validity](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
 - [Constraint Validation](http://www.html5rocks.com/en/tutorials/forms/constraintvalidation/)
 - [Browser Support (validation)](http://caniuse.com/#feat=form-validation)
-- [Browser Support](http://html5accessibility.com/)
+- [Browser Support w/ example](http://html5accessibility.com/)
