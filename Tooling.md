@@ -10,6 +10,7 @@
 
 # Utilities
 * [regexp](https://regex101.com/#javascript)
+* [teseve](https://github.com/teseve/teseve) static file server
 
 # Accessibility
 * [ally](https://github.com/medialize/ally.js)
