@@ -58,6 +58,7 @@
 * [dev snippets](http://bgrins.github.io/devtools-snippets/)
 * [breakpoint](https://github.com/mattzeunert/javascript-breakpoint-collection) (chrome plugin)
 * [media queries](http://doejo.com/blog/sniff-out-code-smells-using-media-queries/)
+* [respimagelint])(https://github.com/ausi/respimagelint) lint responsive images
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
