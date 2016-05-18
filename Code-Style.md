@@ -28,6 +28,7 @@
 * [scss lint](https://github.com/brigade/scss-lint)
 * [jscpd](https://github.com/kucherenko/jscpd) (copy-paste detection)
 * [stylelint](https://github.com/stylelint/stylelint) (css)
+* [markdown-doctest](https://github.com/Widdershin/markdown-doctest/) lints code examples in docs
 
 ## CodeMods
 * [5-to-6](https://github.com/5to6/5to6-codemod)
