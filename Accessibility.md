@@ -11,6 +11,7 @@
 * [tab panel (controversial)](http://simplyaccessible.com/article/danger-aria-tabs/)
 * [seo implications](http://marketingland.com/measuring-accessibility-user-experience-ux-searcher-experience-139546)
 * [wcag checklist](https://www.wuhcag.com/wcag-checklist/)
+* [visually hidden](http://snook.ca/archives/html_and_css/hiding-content-for-accessibility)
 
 # Presentations
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
