@@ -6,3 +6,4 @@
 * [target=_blank](https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c)
 * [obfuscation](http://www.sitepoint.com/importance-client-side-javascript-security/)
 * [npm vulnerability](http://blog.npmjs.org/post/141702881055/package-install-scripts-vulnerability)
+* [xss article](http://www.codeproject.com/Articles/1100429/How-to-Solve-XSS-Attack)
