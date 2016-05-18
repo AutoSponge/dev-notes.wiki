@@ -12,6 +12,7 @@
 * [seo implications](http://marketingland.com/measuring-accessibility-user-experience-ux-searcher-experience-139546)
 * [wcag checklist](https://www.wuhcag.com/wcag-checklist/)
 * [visually hidden](http://snook.ca/archives/html_and_css/hiding-content-for-accessibility)
+* [combobox web component](https://www.sitepoint.com/accessible-web-components)
 
 # Presentations
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
