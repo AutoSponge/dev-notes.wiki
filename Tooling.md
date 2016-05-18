@@ -24,6 +24,7 @@
 * [perflint](https://github.com/perflint/perflint)
 * [speedline](https://github.com/paulirish/speedline)
 * [jpg optimizer](https://medium.com/@duhroach/reducing-jpg-file-size-e5b27df3257c#.nygv36xjd)
+* [browserdiet](https://browserdiet.com/calories/)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
