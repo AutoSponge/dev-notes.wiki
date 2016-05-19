@@ -8,6 +8,7 @@
 * [airbnb](https://github.com/airbnb/javascript)
 * [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
 * [bevacqua](https://github.com/bevacqua/js/)
+* [30 CSS best practices](http://code.tutsplus.com/tutorials/30-css-best-practices-for-beginners--net-6741)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
