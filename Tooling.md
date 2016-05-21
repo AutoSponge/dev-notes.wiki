@@ -84,6 +84,18 @@
 * [testem](https://github.com/testem/testem) (agnostic test runner)
 * [the intern](https://theintern.github.io/) (testing framework)
 * [mirror mirror](https://github.com/matteofigus/mirror-mirror) (nightmare + screenshots)
+* look & feel
+  * gemini
+  * percy
+  * mogo
+  * story
+  * phantomcss
+  * huxley
+  * cactus
+  * needle
+  * csscritic
+  * quixote
+  * sikuli
 
 # Build Tools
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
