@@ -25,6 +25,7 @@
 * [app shell](https://medium.com/google-developers/instant-loading-web-apps-with-an-application-shell-architecture-7c0c2f10c73)
 * [offline versioning](https://github.com/substack/hyperboot)
 * [template for async](https://www.christianheilmann.com/2015/09/08/quick-trick-using-template-to-delay-loading-of-images/)
+* sw-toolbox, sw-precache
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
