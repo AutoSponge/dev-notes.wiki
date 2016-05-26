@@ -34,6 +34,7 @@
 * [immutable libs](https://gist.github.com/jlongster/bce43d9be633da55053f)
 * [seamless-immutable](https://github.com/rtfeldman/seamless-immutable) (backward compat immutable)
 * [most](https://github.com/cujojs/most)
+* [ogen](https://github.com/ericelliott/ogen) observable generators
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
