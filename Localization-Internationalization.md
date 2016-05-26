@@ -2,3 +2,4 @@
 * [insert lang spans](https://github.com/finnp/insert-i18n)
 * [flags](https://github.com/guardian/flags)
 * [compatibility table](http://kangax.github.io/compat-table/esintl/)
+* [messageformat.js](https://github.com/SlexAxton/messageformat.js)
