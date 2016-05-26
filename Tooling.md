@@ -26,6 +26,7 @@
 * [jpg optimizer](https://medium.com/@duhroach/reducing-jpg-file-size-e5b27df3257c#.nygv36xjd)
 * [browserdiet](https://browserdiet.com/calories/)
 * [lighthouse](https://github.com/GoogleChrome/lighthouse)
+* [snippets](http://calendar.perfplanet.com/2014/performance-measurements-using-chrome-devtools-code-snippets/)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
