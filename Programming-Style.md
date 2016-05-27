@@ -36,6 +36,7 @@
 * [most](https://github.com/cujojs/most) (rxjs alternative)
 * [flyd](https://github.com/paldepind/flyd) (rxjs alternative based on ramda)
 * [ogen](https://github.com/ericelliott/ogen) observable generators
+* [ee3](https://github.com/primus/EventEmitter3) (high-performance eventEmitter)
 
 # Object-oriented
 * [enumify](https://github.com/rauschma/enumify)
