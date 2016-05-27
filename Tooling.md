@@ -46,6 +46,7 @@
 * [npmserve-server](https://github.com/plaid/npmserve-server)
 * [sinopia](https://www.npmjs.com/package/sinopia) (private npm server)
 * [smart-private-npm](https://www.npmjs.com/package/smart-private-npm) (npm routing proxy)
+* [git hooks](https://davidwalsh.name/git-hook-npm-install-package-json-modified)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
