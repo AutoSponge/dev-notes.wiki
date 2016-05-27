@@ -33,7 +33,8 @@
 * [observable, future, promise](https://github.com/ReactiveX/RxJS/issues/752#issuecomment-161234549)
 * [immutable libs](https://gist.github.com/jlongster/bce43d9be633da55053f)
 * [seamless-immutable](https://github.com/rtfeldman/seamless-immutable) (backward compat immutable)
-* [most](https://github.com/cujojs/most)
+* [most](https://github.com/cujojs/most) (rxjs alternative)
+* [flyd](https://github.com/paldepind/flyd) (rxjs alternative based on ramda)
 * [ogen](https://github.com/ericelliott/ogen) observable generators
 
 # Object-oriented
