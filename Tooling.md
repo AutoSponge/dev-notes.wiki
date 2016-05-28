@@ -7,6 +7,7 @@
 * [mobile, screenshots](https://github.com/w3c/mobile-web-browser-emulator)
 * [stress, node](https://github.com/w3c/rocket)
 * [i18n](https://validator.w3.org/i18n-checker/)
+* [html codesniffer](https://github.com/squizlabs/HTML_CodeSniffer)
 
 # Utilities
 * [regexp](https://regex101.com/#javascript)
