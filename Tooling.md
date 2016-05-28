@@ -48,6 +48,7 @@
 * [sinopia](https://www.npmjs.com/package/sinopia) (private npm server)
 * [smart-private-npm](https://www.npmjs.com/package/smart-private-npm) (npm routing proxy)
 * [git hooks](https://davidwalsh.name/git-hook-npm-install-package-json-modified)
+* [ideal branching strategy](http://nvie.com/posts/a-successful-git-branching-model/)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
