@@ -14,6 +14,9 @@
 * [teseve](https://github.com/teseve/teseve) static file server
 * [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
 
+# Checklist
+* [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
+
 # Accessibility
 * [ally](https://github.com/medialize/ally.js)
 
