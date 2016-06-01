@@ -12,6 +12,7 @@
 # Utilities
 * [regexp](https://regex101.com/#javascript)
 * [teseve](https://github.com/teseve/teseve) static file server
+* [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
 
 # Accessibility
 * [ally](https://github.com/medialize/ally.js)
