@@ -10,3 +10,6 @@
 * [modern event pattern](https://mathiasbynens.be/notes/oninput)
 * [caniuse-cmd](https://github.com/sgentle/caniuse-cmd)
 * [es compatibility](https://kangax.github.io/compat-table/es6/)
+
+# HTML5 Forms
+* [patterns](http://html5pattern.com/)
