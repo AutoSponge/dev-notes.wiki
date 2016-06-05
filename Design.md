@@ -1,6 +1,7 @@
 # Guides
 * [design for accessibility - bbc](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [flexbox](http://www.slideshare.net/zomigi/enhancing-responsiveness-with-flexbox-smashing-conference)
+* [flexbox pres](https://estelle.github.io/flexbox/)
 * [front-end style guides](https://www.nngroup.com/articles/front-end-style-guides/)
 * [ethics of data use](https://www.youtube.com/watch?v=znwWYR1mzzw)
 * [rail](https://www.smashingmagazine.com/2015/10/rail-user-centric-model-performance/) (performance)
