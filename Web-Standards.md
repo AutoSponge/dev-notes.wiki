@@ -19,6 +19,7 @@
 * [exploring es6](http://exploringjs.com/es6/)
 * [HEAD](https://github.com/joshbuchea/HEAD) what goes in the head of a document
 * [lebab](https://github.com/mohebifar/lebab) convert es5 to es6
+* [common tags](https://github.com/declandewet/common-tags) html template literals
 
 # WebComponents
 * [spec](https://github.com/w3c/webcomponents)
