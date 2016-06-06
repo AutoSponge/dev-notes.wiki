@@ -4,6 +4,9 @@
 * https://w3c.github.io/Mobile-A11y-Extension/ (mobile)
 * http://w3c.github.io/html-aria/ (html, aria)
 
+# Universal Data
+* [const.io](https://github.com/const-io) constants
+
 # HTML, CSS, JS, DOM
 * [whatwg specs](https://spec.whatwg.org/)
   * [html](https://html.spec.whatwg.org/)
