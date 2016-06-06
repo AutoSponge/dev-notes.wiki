@@ -32,6 +32,7 @@
 * [browserdiet](https://browserdiet.com/calories/)
 * [lighthouse](https://github.com/GoogleChrome/lighthouse)
 * [snippets](http://calendar.perfplanet.com/2014/performance-measurements-using-chrome-devtools-code-snippets/)
+* [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
