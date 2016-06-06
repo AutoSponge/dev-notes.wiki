@@ -17,6 +17,7 @@
   * [key code](https://w3c.github.io/uievents-code/)
 * [css prefetch](https://css-tricks.com/prefetching-preloading-prebrowsing/)
 * [exploring es6](http://exploringjs.com/es6/)
+* [HEAD](https://github.com/joshbuchea/HEAD) what goes in the head of a document
 
 # WebComponents
 * [spec](https://github.com/w3c/webcomponents)
