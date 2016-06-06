@@ -13,6 +13,7 @@
 * [wcag checklist](https://www.wuhcag.com/wcag-checklist/)
 * [visually hidden](http://snook.ca/archives/html_and_css/hiding-content-for-accessibility)
 * [combobox web component](https://www.sitepoint.com/accessible-web-components)
+* [testing with aXe](http://www.deque.com/blog/accessibility-testing-axe-webdriverjs/)
 
 # Presentations
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
