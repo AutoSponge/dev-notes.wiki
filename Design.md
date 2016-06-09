@@ -8,6 +8,7 @@
 * [18f](https://18f.gsa.gov/2015/09/28/web-design-standards/)
 * [forms - 10 commandments](http://mono.company/journal/design-practice/the-10-commandments-of-good-form-design-on-the-web/)
 * [forms best practice](http://www.html-form-guide.com/best-practices/form-validations-definitive-guide.html)
+* [em vs rem](http://zellwk.com/blog/rem-vs-em/)
 
 # Frameworks
 * [lumx](http://ui.lumapps.com/) (angular, material design)
