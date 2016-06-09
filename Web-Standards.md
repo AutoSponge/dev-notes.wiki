@@ -20,6 +20,7 @@
 * [HEAD](https://github.com/joshbuchea/HEAD) what goes in the head of a document
 * [lebab](https://github.com/mohebifar/lebab) convert es5 to es6
 * [common tags](https://github.com/declandewet/common-tags) html template literals
+* [autofill](http://blog.cloudfour.com/autofill-what-web-devs-should-know-but-dont/)
 
 # WebComponents
 * [spec](https://github.com/w3c/webcomponents)
