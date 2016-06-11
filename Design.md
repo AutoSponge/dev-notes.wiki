@@ -30,6 +30,7 @@
 * [pesticide](https://github.com/mrmrs/pesticide) (visualize css layouts)
 * [kss](http://warpspire.com/kss/} (generate styleguide docs)
 * [centering](http://howtocenterincss.com/)
+* [icomoon](https://icomoon.io/app/#/select)
 
 # Techniques
 * [carousel](http://dancort.es/web-design/2015/05/17/how-to-make-carousel-only-html-css-no-javascript.html#target-item-1) and [part 2](http://dancort.es/web-design/2016/04/04/how-to-javascript-carousel-from-scratch.html)
