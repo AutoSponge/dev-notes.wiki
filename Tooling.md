@@ -56,6 +56,7 @@
 * [ideal branching strategy](http://nvie.com/posts/a-successful-git-branching-model/)
   * [git flow](https://github.com/nvie/gitflow)
   * [using git flow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+  * [git flow avh](https://github.com/petervanderdoes/gitflow-avh)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
