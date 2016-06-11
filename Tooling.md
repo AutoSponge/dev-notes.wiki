@@ -54,6 +54,8 @@
 * [smart-private-npm](https://www.npmjs.com/package/smart-private-npm) (npm routing proxy)
 * [git hooks](https://davidwalsh.name/git-hook-npm-install-package-json-modified)
 * [ideal branching strategy](http://nvie.com/posts/a-successful-git-branching-model/)
+  * [git flow](https://github.com/nvie/gitflow)
+  * [using git flow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
