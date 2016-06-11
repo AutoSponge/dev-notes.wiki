@@ -146,6 +146,7 @@
 * [cli applications](https://codeforgeek.com/2015/09/command-line-application-nodejs/)
 * [realist](https://github.com/boo1ean/realist)
 * [better-npm-run](https://github.com/benoror/better-npm-run) (abstract npm scripts)
+* [npm example](https://github.com/apinnecke/npm-tooling-example/blob/master/package.json)
 
 # Presentation and Demo Tools
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
