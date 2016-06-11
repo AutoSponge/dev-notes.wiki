@@ -57,6 +57,7 @@
   * [git flow](https://github.com/nvie/gitflow)
   * [using git flow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
   * [git flow avh](https://github.com/petervanderdoes/gitflow-avh)
+* [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
