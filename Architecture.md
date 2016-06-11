@@ -9,6 +9,7 @@
 * [module server](https://github.com/google/module-server)
 * [preboot](https://github.com/jeffwhelpley/preboot) (event recording/playback for server-rendered spas)
 * [prerender](https://www.smashingmagazine.com/2016/03/server-side-rendering-react-node-express/)
+* command query responsibility segregation
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
