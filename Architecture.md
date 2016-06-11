@@ -10,6 +10,8 @@
 * [preboot](https://github.com/jeffwhelpley/preboot) (event recording/playback for server-rendered spas)
 * [prerender](https://www.smashingmagazine.com/2016/03/server-side-rendering-react-node-express/)
 * command query responsibility segregation
+* [event sourcing](https://ookami86.github.io/event-sourcing-in-practice)
+  * [in react apps](http://holyjs.ru/p/2/beijer.pdf)
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
