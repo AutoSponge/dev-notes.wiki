@@ -91,6 +91,7 @@
 * [parker](https://github.com/katiefenn/parker) (css complexity)
 * [testardo](https://github.com/WebReflection/testardo) (platform test runner)
 * [ava](https://github.com/sindresorhus/ava) (parallel test runner, replace mocha, perf)
+* [grunion](https://github.com/Hypercubed/grunion) (generic parallel test runner)
 * [testing private](https://github.com/bahmutov/describe-it)
 * [mocha promises](http://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/)
 * [argument for tape](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
