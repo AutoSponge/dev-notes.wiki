@@ -12,6 +12,7 @@
 * command query responsibility segregation
 * [event sourcing](https://ookami86.github.io/event-sourcing-in-practice)
   * [in react apps](http://holyjs.ru/p/2/beijer.pdf)
+* [kalm](https://github.com/fed135/Kalm) sockets
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
