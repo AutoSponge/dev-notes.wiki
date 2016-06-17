@@ -15,6 +15,7 @@
 
 # Reactive
 * [xstream](http://staltz.com/xstream/) (rxjs alternative)
+* [preact](https://github.com/developit/preact/) (react alternative)
 * [preact](http://developit.github.io/preact/) (react alternative)
 * [yo-yo](https://github.com/maxogden/yo-yo) (react alternative)
 * [inferno](https://github.com/trueadm/inferno) (react alternative)
