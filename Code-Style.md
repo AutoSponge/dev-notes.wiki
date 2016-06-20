@@ -10,6 +10,7 @@
 * [bevacqua](https://github.com/bevacqua/js/)
 * [30 CSS best practices](http://code.tutsplus.com/tutorials/30-css-best-practices-for-beginners--net-6741)
 * [SystemJS + istanbul](http://guybedford.com/systemjs-mocha-istanbul)
+* [soundcloud with react+redux](http://www.robinwieruch.de/the-soundcloud-client-in-react-redux/)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
