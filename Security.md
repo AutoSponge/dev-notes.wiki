@@ -7,3 +7,4 @@
 * [obfuscation](http://www.sitepoint.com/importance-client-side-javascript-security/)
 * [npm vulnerability](http://blog.npmjs.org/post/141702881055/package-install-scripts-vulnerability)
 * [xss article](http://www.codeproject.com/Articles/1100429/How-to-Solve-XSS-Attack)
+* [express crsf](https://medium.com/node-security/cross-site-request-forgery-mitigation-for-express-js-apps-made-easy-using-the-same-site-cookie-flag-e19ee7d5b513#.f5wb6zms4)
