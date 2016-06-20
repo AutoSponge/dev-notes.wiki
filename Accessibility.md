@@ -1,5 +1,6 @@
 # Libraries
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
+* [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 
 # Guides
 * [required](http://usability.com.au/2013/05/accessible-forms-2-required-fields-and-extra-information/)
