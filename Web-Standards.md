@@ -21,6 +21,7 @@
 * [lebab](https://github.com/mohebifar/lebab) convert es5 to es6
 * [common tags](https://github.com/declandewet/common-tags) html template literals
 * [autofill](http://blog.cloudfour.com/autofill-what-web-devs-should-know-but-dont/)
+* [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
 * [spec](https://github.com/w3c/webcomponents)
