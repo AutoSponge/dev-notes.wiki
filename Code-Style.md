@@ -9,7 +9,7 @@
 * [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
 * [bevacqua](https://github.com/bevacqua/js/)
 * [30 CSS best practices](http://code.tutsplus.com/tutorials/30-css-best-practices-for-beginners--net-6741)
-* [es6 angular](https://github.com/toddmotto/angular-styleguide)
+* [SystemJS + istanbul](http://guybedford.com/systemjs-mocha-istanbul)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
@@ -45,3 +45,4 @@
 
 # Syle Guides
 * https://angular.io/styleguide
+* [es6 angular](https://github.com/toddmotto/angular-styleguide)
