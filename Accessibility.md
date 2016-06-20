@@ -34,6 +34,7 @@
 * [Paul J Adams resource list](http://pauljadam.com/#/resources)
 * [open dyslexic chrome plugin](https://chrome.google.com/webstore/detail/opendyslexic/cdnapgfjopgaggbmfgbiinmmbdcglnam?hl=en)
 * [html code sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
+* [google a11y](https://github.com/GoogleChrome/accessibility-developer-tools)
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
