@@ -14,6 +14,7 @@
   * [in react apps](http://holyjs.ru/p/2/beijer.pdf)
 * [kalm](https://github.com/fed135/Kalm) sockets
 * [hypernova](https://github.com/airbnb/hypernova) server rendered javascript views
+* [personal s3](https://s3.scality.com/)
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
