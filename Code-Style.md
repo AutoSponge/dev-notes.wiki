@@ -9,6 +9,7 @@
 * [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
 * [bevacqua](https://github.com/bevacqua/js/)
 * [30 CSS best practices](http://code.tutsplus.com/tutorials/30-css-best-practices-for-beginners--net-6741)
+* [es6 angular](https://github.com/toddmotto/angular-styleguide)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
