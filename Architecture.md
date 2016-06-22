@@ -36,6 +36,7 @@
 * [offline versioning](https://github.com/substack/hyperboot)
 * [template for async](https://www.christianheilmann.com/2015/09/08/quick-trick-using-template-to-delay-loading-of-images/)
 * sw-toolbox, sw-precache
+* [places](https://github.com/algolia/places) autocomplete for addresses using OpenStreetMap
 
 # Mobile
 * [tabris](https://tabrisjs.com/) (js to native)
