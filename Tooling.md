@@ -8,6 +8,7 @@
 * [stress, node](https://github.com/w3c/rocket)
 * [i18n](https://validator.w3.org/i18n-checker/)
 * [html codesniffer](https://github.com/squizlabs/HTML_CodeSniffer)
+* [doiuse](https://github.com/anandthakker/doiuse) lint against caniuse
 
 # Utilities
 * [regexp](https://regex101.com/#javascript)
