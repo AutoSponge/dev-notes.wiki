@@ -36,6 +36,7 @@
 * [html code sniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
 * [googlechrome a11y](https://github.com/GoogleChrome/accessibility-developer-tools)
 * [google a11y](https://addyosmani.com/a11y/)
+* [high contrast mode](https://chrome.google.com/webstore/detail/high-contrast/djcfdncoelnlbldjfhinnjlhdjlikmph/related?hl=en) chrome addon
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
