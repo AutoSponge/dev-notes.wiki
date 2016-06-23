@@ -9,3 +9,4 @@
 * [webapp checklist](http://dhilipsiva.com/webapp-checklist/)
 * [optimization list](http://www.growingwiththeweb.com/2014/02/optimisation-and-validation-tools-for-web.html)
 * [healthy open source](https://medium.com/the-javascript-collection/healthy-open-source-967fa8be7951#.djougfc2u)
+* [happiness optimization](https://speakerdeck.com/benbalter/optimize-for-developer-happiness)
