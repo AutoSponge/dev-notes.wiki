@@ -11,6 +11,7 @@
 * [em vs rem](http://zellwk.com/blog/rem-vs-em/)
 
 # Frameworks
+* [flexboxgrid](http://flexboxgrid.com/) bootstraps classes in a flexbox implementation
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
 * [material design](https://github.com/google/material-design-lite)
