@@ -11,6 +11,7 @@
 * [30 CSS best practices](http://code.tutsplus.com/tutorials/30-css-best-practices-for-beginners--net-6741)
 * [SystemJS + istanbul](http://guybedford.com/systemjs-mocha-istanbul)
 * [soundcloud with react+redux](http://www.robinwieruch.de/the-soundcloud-client-in-react-redux/)
+* [structure a redux app](https://medium.com/front-end-hacking/structuring-react-and-redux-applications-255361d24f84#.zcxppoamz)
 
 # Documentation
 * [esdoc](https://esdoc.org/)
