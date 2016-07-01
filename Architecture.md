@@ -16,6 +16,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server rendered javascript views
 * [personal s3](https://s3.scality.com/)
 * [simple http2](https://github.com/GoogleChrome/simplehttp2server?utm_campaign=chrome_series_ttt_061516&utm_source=chromedev&utm_medium=yt-desc)
+* [rust for node developers](https://github.com/Mercateo/rust-for-node-developers)
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
