@@ -12,3 +12,6 @@
 
 # Validation
 * [check types](https://github.com/kensho/check-more-types)
+
+# Iterable
+* [iterall](https://github.com/leebyron/iterall)
