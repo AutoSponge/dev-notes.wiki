@@ -78,6 +78,7 @@
 * [media queries](http://doejo.com/blog/sniff-out-code-smells-using-media-queries/)
 * [respimagelint])(https://github.com/ausi/respimagelint) lint responsive images
 * [debugging node](https://blog.risingstack.com/node-hero-node-js-debugging-tutorial/)
+* [stack trace](http://andreasmadsen.github.io/trace/)
 
 # Detection
 * [drool](https://github.com/samccone/drool) (memory leak detection)
