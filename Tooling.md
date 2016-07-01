@@ -64,6 +64,7 @@
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
 * [npm scripts](https://gist.github.com/addyosmani/9f10c555e32a8d06ddb0)
 * [grunion](https://github.com/Hypercubed/grunion) multi-threaded glob scripts
+* [pre-commit](http://elijahmanor.com/npm-precommit-scripts/)
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
