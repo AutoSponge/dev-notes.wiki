@@ -1,5 +1,6 @@
 # Graph
 * [jseg](https://github.com/brandonbloom/jseg)
+* [graph with topological sort](https://github.com/datavis-tech/graph-data-structure)
 
 # JSON
 * [stream json example](https://jsbin.com/kacami/quiet/edit?html,css,js,output)
