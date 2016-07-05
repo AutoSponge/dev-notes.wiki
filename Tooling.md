@@ -36,6 +36,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [maintainers-convention](https://github.com/FGRibreau/maintainers-convention)
 * [offline npm](https://addyosmani.com/blog/using-npm-offline/)
 * [shrink-pack](https://github.com/JamieMason/shrinkpack)
 * [tag-release](https://github.com/LeanKit-Labs/tag-release)
