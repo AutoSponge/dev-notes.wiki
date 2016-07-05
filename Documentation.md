@@ -1,1 +1,1 @@
-* [gitdown](https://github.com/remy/gitdown) helpers for git-flavored markdown
+* [gitdown](https://github.com/grnd/gitdown) helpers for git-flavored markdown
