@@ -26,6 +26,7 @@
 
 # Business case
 * [starbucks asl](https://www.youtube.com/watch?v=0pcIc2zKWDQ)
+* [carol school for the blind](https://www.youtube.com/watch?v=AFRBtiq_tjM&list=PLoLj5zTmdFehQFaZvHXQuk2eUVdFUMFxP&index=1 )
 
 # Tools
 * [readability](http://www.webpagefx.com/tools/read-able/)
