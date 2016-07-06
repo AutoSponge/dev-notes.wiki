@@ -35,3 +35,4 @@
 
 # Techniques
 * [carousel](http://dancort.es/web-design/2015/05/17/how-to-make-carousel-only-html-css-no-javascript.html#target-item-1) and [part 2](http://dancort.es/web-design/2016/04/04/how-to-javascript-carousel-from-scratch.html)
+* [you don't need js](https://github.com/NamPNQ/You-Dont-Need-Javascript)
