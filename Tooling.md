@@ -181,3 +181,6 @@
 * [submitting a talk tips](http://js-kongress.de/tips-for-submissions/)
 * [codelab components](https://github.com/googlecodelabs/codelab-components)
 * [esbox](https://github.com/callumlocke/esbox)
+
+# Communication Tools
+* [chatbot in AWS](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
