@@ -4,6 +4,9 @@
 * [rscss](http://rscss.io/)
 * http://standardjs.com/index.html (js)
 
+# Smells
+* [code smells](https://blog.codinghorror.com/code-smells/)
+
 # Guides
 * [airbnb](https://github.com/airbnb/javascript)
 * [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
