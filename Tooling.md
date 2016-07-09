@@ -22,6 +22,7 @@
 * [ally](https://github.com/medialize/ally.js)
 
 # Performance
+* [watson - memory tracker](https://github.com/airhorns/watson)
 * [perftool](https://github.com/devbridge/Performance)
 * [pagespeed](https://www.sitespeed.io/)
 * [webpagetest](http://www.webpagetest.org/)
