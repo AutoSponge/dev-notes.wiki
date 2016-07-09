@@ -54,3 +54,4 @@
 
 # Tutorial
 * [es6 for humans](https://github.com/metagrover/ES6-for-humans)
+* [stream adventure](https://github.com/substack/stream-adventure)
