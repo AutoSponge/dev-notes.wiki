@@ -46,6 +46,7 @@
 * [footnotes](http://www.2ality.com/2011/12/footnotes.html) and [flowto](https://www.w3.org/WAI/GL/wiki/Using_aria-flowto)
 * [axe webdriver](http://www.deque.com/blog/accessibility-testing-axe-webdriverjs/)
 * [screen reader survey](http://www.heydonworks.com/article/responses-to-the-screen-reader-strategy-survey)
+* [a11y dialog](https://github.com/edenspiekermann/a11y-dialog)
 
 # References
 - [WHATWG (autofill)](https://html.spec.whatwg.org/#autofill)
