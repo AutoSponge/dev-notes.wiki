@@ -51,3 +51,6 @@
 # Syle Guides
 * https://angular.io/styleguide
 * [es6 angular](https://github.com/toddmotto/angular-styleguide)
+
+# Tutorial
+* [es6 for humans](https://github.com/metagrover/ES6-for-humans)
