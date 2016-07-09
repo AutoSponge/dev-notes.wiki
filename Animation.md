@@ -9,6 +9,9 @@
 - [easing functions](http://easings.net/)
 - [polyglot easing implementations](http://robertpenner.com/easing/)
 
+# Animated Gif
+* [gifify](https://github.com/vvo/gifify)
+
 # Performance
 - [CSS v JS](https://developer.mozilla.org/en-US/Apps/Fundamentals/Performance/CSS_JavaScript_animation_performance)
 - [reflow triggers](https://csstriggers.com/)
