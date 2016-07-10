@@ -28,6 +28,9 @@
 * [studio](https://github.com/ericholiveira/studio) (framework)
 * [oc](https://github.com/opentable/oc) (html, css, js micro service component)
 
+## Service Aggregation
+* [cloudrail](https://github.com/CloudRail/cloudrail-si-node-sdk)
+
 # Client-side
 * [image cdn](https://www.imgix.com/)
 * [JSData](https://github.com/js-data/js-data) (model layer)
