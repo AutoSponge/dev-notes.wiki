@@ -66,6 +66,7 @@
 * [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
+* [packal](http://www.packal.org/) (alfred workflows)
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
 * [npm scripts](https://gist.github.com/addyosmani/9f10c555e32a8d06ddb0)
 * [grunion](https://github.com/Hypercubed/grunion) multi-threaded glob scripts
