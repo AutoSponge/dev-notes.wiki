@@ -7,6 +7,7 @@
 * [twitterbot on aws](https://medium.com/@emckean/create-a-simple-free-text-driven-twitterbot-with-aws-lambda-node-js-b80e26209f5#.zg9y1bywf)
 
 # Server-side
+* [holyjs](https://github.com/holyjs/holyjs) (node starter project)
 * [irc bot](https://github.com/Tennu/tennu)
 * [express microservice](https://github.com/Abdizriel/nodejs-microservice-starter)
 * [express browsable apis](https://github.com/tomchristie/express-browsable-api)
