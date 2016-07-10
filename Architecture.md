@@ -3,6 +3,8 @@
 
 # Serverless
 * [lambci](https://github.com/lambci/lambci)
+* [facebook chatbot on aws](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
+* [twitterbot on aws](https://medium.com/@emckean/create-a-simple-free-text-driven-twitterbot-with-aws-lambda-node-js-b80e26209f5#.zg9y1bywf)
 
 # Server-side
 * [express browsable apis](https://github.com/tomchristie/express-browsable-api)
