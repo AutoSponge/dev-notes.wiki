@@ -63,3 +63,6 @@
 * [logatim](https://github.com/sospedra/logatim)
 * [purdy](https://www.npmjs.com/package/purdy)
 * [winstonjs](https://github.com/winstonjs/winston) (async logging)
+
+# Data Abstraction
+* [node-data](https://github.com/ratneshsinghparihar/Node-Data)
