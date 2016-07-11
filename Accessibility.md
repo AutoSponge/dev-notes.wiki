@@ -3,6 +3,7 @@
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 
 # Guides
+* [links or buttons](https://marcysutton.com/links-vs-buttons-in-modern-web-applications/)
 * [required](http://usability.com.au/2013/05/accessible-forms-2-required-fields-and-extra-information/)
 * [18f](https://pages.18f.gov/accessibility/)
 * [microsoft toolkit](https://www.microsoft.com/en-us/design/practice)
