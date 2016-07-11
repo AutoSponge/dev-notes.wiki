@@ -14,7 +14,6 @@
 * [regexp](https://regex101.com/#javascript)
 * [teseve](https://github.com/teseve/teseve) static file server
 * [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
-* [shutit](https://github.com/ianmiell/shutit) automation tool
 
 # Checklist
 * [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
@@ -72,6 +71,7 @@
 * [npm scripts](https://gist.github.com/addyosmani/9f10c555e32a8d06ddb0)
 * [grunion](https://github.com/Hypercubed/grunion) multi-threaded glob scripts
 * [pre-commit](http://elijahmanor.com/npm-precommit-scripts/)
+* [shutit](https://github.com/ianmiell/shutit) automation tool
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
