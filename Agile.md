@@ -1,0 +1,1 @@
+* [agile without micromanagement](https://medium.com/@EdwhardT/a-way-to-be-agile-without-micromanagement-e12476e8e4f1#.3ksmc2p62)
