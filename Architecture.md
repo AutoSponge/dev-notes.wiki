@@ -1,6 +1,9 @@
 # Containers
 * [dusty](https://github.com/gamechanger/dusty)
 
+# Chrome extension
+* [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
+
 # Serverless
 * [lambci](https://github.com/lambci/lambci)
 * [facebook chatbot on aws](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
