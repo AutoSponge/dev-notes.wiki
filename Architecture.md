@@ -59,6 +59,7 @@
 
 # Patterns
 * [sam](http://jdubray.github.io/sam/) (pure views, reactive, mv*'ish)
+* [PWE progressive web enhancement](https://github.com/trungdq88/github-explorer)
 
 # Logging
 * [logatim](https://github.com/sospedra/logatim)
