@@ -1,0 +1,8 @@
+* [alexa annotations](https://github.com/cameronhunter/alexa-annotations)
+* [alexa-skills-kit-js](https://github.com/amzn/alexa-skills-kit-js)
+* [npm lambda-local](https://www.npmjs.com/package/lambda-local)
+* [skills list](http://alexa.amazon.com/spa/index.html#skills)
+* [simulator](https://echosim.io/welcome?next=%2F)
+* [alexa app framework](https://www.npmjs.com/package/alexa-app)
+* [utterances](https://github.com/mreinstein/alexa-utterances)
+* [boilerplate](https://github.com/objectiveSee/AlexaBoilerplate)
