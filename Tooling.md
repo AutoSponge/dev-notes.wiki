@@ -14,6 +14,7 @@
 * [regexp](https://regex101.com/#javascript)
 * [teseve](https://github.com/teseve/teseve) static file server
 * [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
+* [shutit](https://github.com/ianmiell/shutit) automation tool
 
 # Checklist
 * [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
