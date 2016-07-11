@@ -14,6 +14,7 @@
 * [regexp](https://regex101.com/#javascript)
 * [teseve](https://github.com/teseve/teseve) static file server
 * [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
+* [fathom](https://github.com/mozilla/fathom) find semantic meaning in DOM
 
 # Checklist
 * [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
