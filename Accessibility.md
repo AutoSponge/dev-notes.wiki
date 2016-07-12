@@ -41,6 +41,7 @@
 * [googlechrome a11y](https://github.com/GoogleChrome/accessibility-developer-tools)
 * [google a11y](https://addyosmani.com/a11y/)
 * [high contrast mode](https://chrome.google.com/webstore/detail/high-contrast/djcfdncoelnlbldjfhinnjlhdjlikmph/related?hl=en) chrome addon
+* [visual studio extension](https://github.com/madskristensen/WebAccessibilityChecker)
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
