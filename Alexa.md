@@ -6,3 +6,5 @@
 * [alexa app framework](https://www.npmjs.com/package/alexa-app)
 * [utterances](https://github.com/mreinstein/alexa-utterances)
 * [boilerplate](https://github.com/objectiveSee/AlexaBoilerplate)
+* [ssml](https://www.npmjs.com/package/alexa-ssml)
+* [alexa ability](https://www.npmjs.com/package/alexa-ability)
