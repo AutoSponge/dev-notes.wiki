@@ -11,3 +11,7 @@
 * [fit to framework](https://github.com/Mercateo/component-check)
 * [framework independence](https://github.com/elijahmanor/framework-independent-javascript-components)
 * [spiky](https://github.com/Kflash/spiky) (example rollup, babel template)
+
+# Minimalist
+* [plainjs](https://plainjs.com/javascript/plugins/)
+* [microjs](http://microjs.com/#)
