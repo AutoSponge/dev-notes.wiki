@@ -43,6 +43,7 @@
 * [high contrast mode](https://chrome.google.com/webstore/detail/high-contrast/djcfdncoelnlbldjfhinnjlhdjlikmph/related?hl=en) chrome addon
 * [visual studio extension](https://github.com/madskristensen/WebAccessibilityChecker)
 * [crawlkit + aXe](https://github.com/crawlkit/runner-axe)
+* [chai-a11y](https://github.com/pranavjha/chai-a11y)
 
 # Patterns/Examples
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
