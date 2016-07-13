@@ -32,6 +32,7 @@
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
 * [oc](https://github.com/opentable/oc) (html, css, js micro service component)
+* [rss](https://github.com/jpmonette/feed)
 
 ## Service Aggregation
 * [cloudrail](https://github.com/CloudRail/cloudrail-si-node-sdk)
