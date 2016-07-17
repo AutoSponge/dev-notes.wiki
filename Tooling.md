@@ -75,6 +75,7 @@
 * [grunion](https://github.com/Hypercubed/grunion) multi-threaded glob scripts
 * [pre-commit](http://elijahmanor.com/npm-precommit-scripts/)
 * [shutit](https://github.com/ianmiell/shutit) automation tool
+* [phoenix](https://github.com/kasper/phoenix) mac osx scripting
 
 # Debugging
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
