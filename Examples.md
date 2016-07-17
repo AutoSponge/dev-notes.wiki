@@ -6,6 +6,7 @@
 * [algorithm visualizer](https://github.com/parkjs814/AlgorithmVisualizer)
 * [infinite scroll](https://developers.google.com/web/updates/2016/07/infinite-scroller)
 * [laverna](https://github.com/Laverna/laverna) note-taking app
+* [date-picker](https://soyuka.github.io/dpicker/DPicker.html)
 
 # Components
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
