@@ -9,6 +9,9 @@
 * [facebook chatbot on aws](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
 * [twitterbot on aws](https://medium.com/@emckean/create-a-simple-free-text-driven-twitterbot-with-aws-lambda-node-js-b80e26209f5#.zg9y1bywf)
 
+# Physical web
+* [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
+
 # Server-side
 * [holyjs](https://github.com/holyjs/holyjs) (node starter project)
 * [irc bot](https://github.com/Tennu/tennu)
