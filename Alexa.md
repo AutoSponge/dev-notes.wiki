@@ -9,3 +9,4 @@
 * [ssml](https://www.npmjs.com/package/alexa-ssml)
 * [alexa ability](https://www.npmjs.com/package/alexa-ability)
 * [node-lambda](https://github.com/motdotla/node-lambda)
+* [lambda packager](https://github.com/tomdale/lambda-packager)
