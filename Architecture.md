@@ -5,6 +5,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [apex](https://medium.com/apex-serverless/introducing-apex-800824ffaa70#.wayfnz8rs)
 * [leveros](https://github.com/leveros/leveros)
 * [lambci](https://github.com/lambci/lambci)
 * [facebook chatbot on aws](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
