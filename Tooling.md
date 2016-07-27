@@ -41,6 +41,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [gitup](https://github.com/git-up/GitUp)
 * [github project inspector](https://github.com/patrick-steele-idem/github-project-inspector)
 * [better npm publish](https://github.com/sindresorhus/np)
 * [maintainers-convention](https://github.com/FGRibreau/maintainers-convention)
