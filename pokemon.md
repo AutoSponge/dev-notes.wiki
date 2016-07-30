@@ -1,3 +1,4 @@
 - [wepspoof](https://github.com/iam4x/pokemongo-webspoof)
 - [api](https://github.com/Mila432/Pokemon_Go_API)
 - [bot](https://github.com/PokemonGoF/PokemonGo-Bot-Desktop)
+- [map](https://github.com/mchristopher/PokemonGo-DesktopMap)
