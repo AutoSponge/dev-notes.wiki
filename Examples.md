@@ -9,6 +9,7 @@
 * [date-picker](https://soyuka.github.io/dpicker/DPicker.html)
 * [zingtouch](https://zingchart.github.io/zingtouch) touch events lib
 * [google web starter-kit](https://github.com/google/web-starter-kit)
+* [jets](https://github.com/NeXTs/Jets.js) use css as dom search
 
 # Components
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
