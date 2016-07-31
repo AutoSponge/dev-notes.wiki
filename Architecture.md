@@ -47,7 +47,8 @@
 * [cloudrail](https://github.com/CloudRail/cloudrail-si-node-sdk)
 
 # Client-side
-* [bottle-service](https://github.com/bahmutov/bottle-service) client-side transpile in sw
+* [bottle-service](https://github.com/bahmutov/bottle-service) client-side app cache in sw
+* [babel-service](https://github.com/bahmutov/babel-service) client-side transpile in sw
 * [image cdn](https://www.imgix.com/)
 * [JSData](https://github.com/js-data/js-data) (model layer)
 * [union-types](https://github.com/paldepind/union-type)
