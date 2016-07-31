@@ -24,6 +24,7 @@
 * [ally](https://github.com/medialize/ally.js)
 
 # Performance
+* [stresser](https://github.com/legraphista/stresser)
 * [mini-profiler](https://github.com/MiniProfiler/node)
 * [watson - memory tracker](https://github.com/airhorns/watson)
 * [perftool](https://github.com/devbridge/Performance)
