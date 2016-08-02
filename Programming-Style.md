@@ -1,3 +1,6 @@
+# Assert-style
+* [better-assert](https://github.com/tj/better-assert)
+
 # Functional
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
 * [awesome fp](https://github.com/stoeffel/awesome-fp-js)
