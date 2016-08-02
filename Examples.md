@@ -11,6 +11,9 @@
 * [google web starter-kit](https://github.com/google/web-starter-kit)
 * [jets](https://github.com/NeXTs/Jets.js) use css as dom search
 
+# Bootstrap proj
+* [front-end boilerplate](https://github.com/tj/frontend-boilerplate)
+
 # Components
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
 * [fit to framework](https://github.com/Mercateo/component-check)
