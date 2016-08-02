@@ -106,6 +106,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [nock](https://github.com/node-nock/nock) async testing mocks
 * [nockingbird](https://github.com/plaid/nockingbird) node mocks with text files
 * [supertest](https://github.com/visionmedia/supertest) (services testing api)
 * [flow](http://flowtype.org/) (type inference checker)
