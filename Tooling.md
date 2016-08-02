@@ -43,6 +43,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [transcribe](https://github.com/plaid/transcribe) generate docs in markdown
 * [dox](https://github.com/tj/dox) generate documentation in markdown
 * [compiled](https://github.com/bahmutov/compiled) targeted transpile to node version
 * [left-behind](https://github.com/bahmutov/left-behind) how many project behind dep rev
