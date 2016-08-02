@@ -11,6 +11,7 @@
 * [doiuse](https://github.com/anandthakker/doiuse) lint against caniuse
 
 # Utilities
+* [ecmascript version detector](https://github.com/azu/ecmascript-version-detector)
 * [regexp](https://regex101.com/#javascript)
 * [teseve](https://github.com/teseve/teseve) static file server
 * [metaphor](https://github.com/hueniverse/metaphor) collect page metadata
