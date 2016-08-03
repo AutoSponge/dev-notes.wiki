@@ -11,3 +11,4 @@
 * [node-lambda](https://github.com/motdotla/node-lambda)
 * [lambda packager](https://github.com/tomdale/lambda-packager)
 * [alexa-sdk](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs)
+* [hackster](https://github.com/plangdon/HacksterAlexa)
