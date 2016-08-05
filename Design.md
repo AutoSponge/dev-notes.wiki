@@ -10,6 +10,7 @@
 * [forms best practice](http://www.html-form-guide.com/best-practices/form-validations-definitive-guide.html)
 * [em vs rem](http://zellwk.com/blog/rem-vs-em/)
 * [flexbugs](https://github.com/philipwalton/flexbugs)
+* [responsive images](https://www.smashingmagazine.com/2014/05/responsive-images-done-right-guide-picture-srcset/)
 
 # Frameworks
 * [primer](http://primercss.io/) github's framework
