@@ -1,6 +1,7 @@
 # Libraries
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
+* [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
 
 # Guides
 * [focus management](https://www.sitepoint.com/learning-to-focus/)
