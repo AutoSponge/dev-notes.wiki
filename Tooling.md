@@ -25,6 +25,7 @@
 * [ally](https://github.com/medialize/ally.js)
 
 # Performance
+* [turbolinks](https://github.com/turbolinks/turbolinks) optimize follow links
 * [lazyload](https://github.com/verlok/lazyload) lazy load images
 * [stresser](https://github.com/legraphista/stresser)
 * [mini-profiler](https://github.com/MiniProfiler/node)
