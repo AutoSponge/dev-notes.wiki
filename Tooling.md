@@ -142,6 +142,7 @@
   * sikuli
 
 # Build Tools
+* [webpack dashboard](https://github.com/FormidableLabs/webpack-dashboard)
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 * [webpack config](http://www.linuxenko.pro/unstuck-webpack/#/?_k=x6i6dw)
   * [webpack-isomorphic-tools](https://github.com/halt-hammerzeit/webpack-isomorphic-tools)
