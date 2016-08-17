@@ -30,6 +30,9 @@
 * [openspace](https://github.com/EverythingMe/openspace)
 * [component style guide](https://github.com/webpro/component-styleguide)
 
+# Icons
+* [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
+
 # Tools
 * [pesticide](https://github.com/mrmrs/pesticide) (visualize css layouts)
 * [kss](http://warpspire.com/kss/} (generate styleguide docs)
