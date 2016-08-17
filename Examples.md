@@ -25,3 +25,6 @@
 * [plainjs](https://plainjs.com/javascript/plugins/)
 * [microjs](http://microjs.com/#)
 * [just](https://github.com/angus-c/just) no dep functions
+
+# REST
+* [express rest api](https://github.com/KunalKapadia/express-mongoose-es6-rest-api)
