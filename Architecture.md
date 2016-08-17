@@ -15,6 +15,7 @@
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
 # Server-side
+* [thorin](https://thorinjs.com/) static html server (redux?)
 * [es6-rws](https://github.com/voidabhi/es6-rws) es6 web sockets
 * [holyjs](https://github.com/holyjs/holyjs) (node starter project)
 * [irc bot](https://github.com/Tennu/tennu)
