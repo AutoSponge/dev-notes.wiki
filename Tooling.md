@@ -46,6 +46,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [lerna](https://www.npmjs.com/package/lerna) manage monorepos (multiple packages)
 * [transcribe](https://github.com/plaid/transcribe) generate docs in markdown
 * [dox](https://github.com/tj/dox) generate documentation in markdown
 * [compiled](https://github.com/bahmutov/compiled) targeted transpile to node version
