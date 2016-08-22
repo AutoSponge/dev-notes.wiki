@@ -31,3 +31,4 @@
 * [express rest api](https://github.com/KunalKapadia/express-mongoose-es6-rest-api)
 * [webmachine flow diagram](https://raw.githubusercontent.com/wiki/webmachine/webmachine/images/http-headers-status-v3.png)
 * [restful cookbook](http://restcookbook.com/)
+* [rest strategy](https://github.com/restfulapi/api-strategy)
