@@ -33,3 +33,4 @@
 * [restful cookbook](http://restcookbook.com/)
 * [rest strategy](https://github.com/restfulapi/api-strategy)
 * [version media type parameters](http://liddellj.com/2014/01/08/using-media-type-parameters-to-version-an-http-api)
+* [12-factor](https://12factor.net/)
