@@ -9,6 +9,7 @@
 * [i18n](https://validator.w3.org/i18n-checker/)
 * [html codesniffer](https://github.com/squizlabs/HTML_CodeSniffer)
 * [doiuse](https://github.com/anandthakker/doiuse) lint against caniuse
+* [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
 # Utilities
 * [fbjs](https://github.com/facebook/fbjs) utilities for facebook apps
