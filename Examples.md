@@ -21,6 +21,7 @@
 * [framework independence](https://github.com/elijahmanor/framework-independent-javascript-components)
 * [spiky](https://github.com/Kflash/spiky) (example rollup, babel template)
 * [swiper](https://github.com/nolimits4web/Swiper)
+* [base-element](https://github.com/shama/base-element)
 
 # Minimalist
 * [plainjs](https://plainjs.com/javascript/plugins/)
