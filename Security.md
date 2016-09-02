@@ -1,3 +1,7 @@
+# Resources
+* [OWASP](https://www.owasp.org/index.php/Main_Page)
+
+# Topics
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
 * [helmet](https://github.com/helmetjs/helmet) (express middleware)
   * [csp](https://github.com/helmetjs/csp)
