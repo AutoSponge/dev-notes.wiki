@@ -16,6 +16,7 @@
 * [front-end boilerplate](https://github.com/tj/frontend-boilerplate)
 
 # Components
+* [nx](http://nx-framework.com/) es6 components (and proxies)
 * [library export formats](http://tech.trivago.com/2015/12/17/export-multiple-javascript-module-formats/)
 * [fit to framework](https://github.com/Mercateo/component-check)
 * [framework independence](https://github.com/elijahmanor/framework-independent-javascript-components)
