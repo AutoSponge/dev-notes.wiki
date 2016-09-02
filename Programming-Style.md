@@ -2,6 +2,7 @@
 * [better-assert](https://github.com/tj/better-assert)
 
 # Functional
+* [Fluture](https://github.com/Avaq/Fluture) fantasy-land futures
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
 * [awesome fp](https://github.com/stoeffel/awesome-fp-js)
 * [folktale](https://github.com/folktale)
