@@ -15,6 +15,7 @@
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
 # Server-side
+* [10 things for production node](https://hashnode.com/post/10-things-you-shouldnt-do-while-running-nodejs-in-production-cisab2fyu0s9oth5341faywcw)
 * [micro](https://github.com/zeit/micro) es6 async/await microservices
 * [thorin](https://thorinjs.com/) static html server (redux?)
 * [es6-rws](https://github.com/voidabhi/es6-rws) es6 web sockets
