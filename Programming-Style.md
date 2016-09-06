@@ -5,6 +5,7 @@
 * [LogicJS](https://github.com/mcsoto/LogicJS)
 
 # Functional
+* [static-land](https://github.com/rpominov/static-land) fantasy-land with static methods
 * [Fluture](https://github.com/Avaq/Fluture) fantasy-land futures
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
 * [awesome fp](https://github.com/stoeffel/awesome-fp-js)
