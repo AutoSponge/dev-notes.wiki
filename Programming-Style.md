@@ -1,6 +1,9 @@
 # Assert-style
 * [better-assert](https://github.com/tj/better-assert)
 
+# Logic
+* [LogicJS](https://github.com/mcsoto/LogicJS)
+
 # Functional
 * [Fluture](https://github.com/Avaq/Fluture) fantasy-land futures
 * [definitions](https://github.com/hemanth/functional-programming-jargon)
