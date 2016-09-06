@@ -1,5 +1,8 @@
 # Containers
 * [dusty](https://github.com/gamechanger/dusty)
+* mesos
+* kubernetes
+* docker swarm
 
 # Chrome extension
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
