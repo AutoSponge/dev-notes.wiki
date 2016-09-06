@@ -12,6 +12,7 @@
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
 # Utilities
+* [dotenv-parse](https://github.com/niftylettuce/dotenv-parse-variables)
 * [fbjs](https://github.com/facebook/fbjs) utilities for facebook apps
 * [ecmascript version detector](https://github.com/azu/ecmascript-version-detector)
 * [regexp](https://regex101.com/#javascript)
