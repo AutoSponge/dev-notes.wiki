@@ -14,6 +14,9 @@
 * [queryl](https://github.com/jviotti/queryl) (query obj)
 * [ajv](https://www.npmjs.com/package/ajv) json schema validation
 
+# Format
+* [edn](https://github.com/edn-format/edn)
+
 # ImmutableJS
 * [immutable-js-patch](https://github.com/intelie/immutable-js-patch)
 * [modern-diff](https://github.com/zerkalica/modern-diff)
