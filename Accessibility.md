@@ -35,6 +35,7 @@
 * [caroll center for the blind](https://www.youtube.com/watch?v=AFRBtiq_tjM&list=PLoLj5zTmdFehQFaZvHXQuk2eUVdFUMFxP&index=1 )
 
 # Tools
+* [readability cli](https://github.com/Heydon/readabilityCheckerCLI)
 * [readability](http://www.webpagefx.com/tools/read-able/)
 * [tools list](https://github.com/prettydiff/a11y-tools)
 * [paypal automated testing](https://github.com/paypal/AATT)
