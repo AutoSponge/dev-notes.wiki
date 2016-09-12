@@ -20,6 +20,7 @@
 * [flexboxgrid](http://flexboxgrid.com/) bootstraps classes in a flexbox implementation
 * [lumx](http://ui.lumapps.com/) (angular, material design)
 * [tacit](https://github.com/yegor256/tacit) (classless)
+* [post future animations](http://jxnblk.com/vhs/)
 * [material design](https://github.com/google/material-design-lite)
   * [movement](https://www.google.com/design/spec/motion/movement.html)
   * [materialup](http://www.materialup.com/) (material design gallery)
