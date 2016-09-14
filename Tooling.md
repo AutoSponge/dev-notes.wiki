@@ -96,6 +96,7 @@
 * [phoenix](https://github.com/kasper/phoenix) mac osx scripting
 
 # Debugging
+* [debugger.html](https://github.com/devtools-html/debugger.html)
 * [pino](https://github.com/mcollina/pino) fast node logger
 * [Chrome devtools for node apps](https://github.com/Jam3/devtool)
 * [percussion](https://github.com/grisendo/Percussion) (for reactive libs)
