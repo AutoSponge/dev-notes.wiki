@@ -4,6 +4,7 @@
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
 
 # Guides
+* [dos and donts](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 * [focus management](https://www.sitepoint.com/learning-to-focus/)
 * [links or buttons](https://marcysutton.com/links-vs-buttons-in-modern-web-applications/)
 * [required](http://usability.com.au/2013/05/accessible-forms-2-required-fields-and-extra-information/)
