@@ -30,6 +30,7 @@
 * [ally](https://github.com/medialize/ally.js)
 
 # Performance
+* [optimize-js](https://github.com/nolanlawson/optimize-js) speed up JIT parsing
 * [boomerang](https://github.com/SOASTA/boomerang) beacon, perf monitor
 * [turbolinks](https://github.com/turbolinks/turbolinks) optimize follow links
 * [lazyload](https://github.com/verlok/lazyload) lazy load images
