@@ -14,3 +14,6 @@
 
 # Needs Category
 - [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
+
+# Other KB
+* [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
