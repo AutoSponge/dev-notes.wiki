@@ -26,3 +26,6 @@
 
 # Iterable
 * [iterall](https://github.com/leebyron/iterall)
+
+# Algorithm
+* [samples](https://github.com/kahneraja/algorithm-samples)
