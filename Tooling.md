@@ -154,6 +154,7 @@
   * sikuli
 
 # Build Tools
+* [lasso](https://github.com/lasso-js/lasso)
 * [rollupify](https://github.com/nolanlawson/rollupify) rollup + babel + browserify
 * [webpack dashboard](https://github.com/FormidableLabs/webpack-dashboard)
 * [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
