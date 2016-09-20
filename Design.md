@@ -36,6 +36,7 @@
 
 # Icons
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
+* [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
 * [force feed](https://github.com/Heydon/forceFeed) generative testing for layouts
