@@ -119,6 +119,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [easy-fix](https://github.com/walmartlabs/easy-fix) integration testing tool
 * [zuul](https://github.com/defunctzombie/zuul) cross-browser test runner
 * [nock](https://github.com/node-nock/nock) async testing mocks
 * [nockingbird](https://github.com/plaid/nockingbird) node mocks with text files
