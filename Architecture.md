@@ -56,6 +56,9 @@
 ## Service Aggregation
 * [cloudrail](https://github.com/CloudRail/cloudrail-si-node-sdk)
 
+# CMS (static site generator)
+* [jekyll-admin](https://github.com/jekyll/jekyll-admin)
+
 # Client-side
 * [bottle-service](https://github.com/bahmutov/bottle-service) client-side app cache in sw
 * [babel-service](https://github.com/bahmutov/babel-service) client-side transpile in sw
