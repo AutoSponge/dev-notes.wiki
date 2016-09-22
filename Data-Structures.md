@@ -20,6 +20,7 @@
 # ImmutableJS
 * [immutable-js-patch](https://github.com/intelie/immutable-js-patch)
 * [modern-diff](https://github.com/zerkalica/modern-diff)
+* [remutable](https://github.com/elierotenberg/remutable) serialize and patch immutable data
 
 # Validation
 * [check types](https://github.com/kensho/check-more-types)
