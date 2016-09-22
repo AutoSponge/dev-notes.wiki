@@ -22,6 +22,7 @@
 * es6 template literals - [whitespace](http://www.2ality.com/2016/05/template-literal-whitespace.html), [html](http://www.2ality.com/2015/01/template-strings-html.html), [regexp](http://www.2ality.com/2012/12/template-strings-xregexp.html)
 
 # Reactive
+* [redux-observable](https://github.com/redux-observable/redux-observable) RxJS + redux
 * [xstream](http://staltz.com/xstream/) (rxjs alternative)
 * [preact](https://github.com/developit/preact/) (react alternative)
 * [preact](http://developit.github.io/preact/) (react alternative)
