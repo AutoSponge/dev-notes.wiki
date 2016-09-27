@@ -2,3 +2,5 @@
 * [git training repo](https://github.com/githubteacher/sep-27-developers)
 * [try git](https://try.github.io/)
 * [learn git branching](http://learngitbranching.js.org/)
+* [git classroom](https://classroom.github.com/)
+* [git tutorials](http://www.cssauthor.com/resources-for-learning-git-and-github#Tutorials)
