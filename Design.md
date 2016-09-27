@@ -39,6 +39,7 @@
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
+* [turbolinks](https://github.com/turbolinks/turbolinks)
 * [force feed](https://github.com/Heydon/forceFeed) generative testing for layouts
 * [pesticide](https://github.com/mrmrs/pesticide) (visualize css layouts)
 * [kss](http://warpspire.com/kss/} (generate styleguide docs)
