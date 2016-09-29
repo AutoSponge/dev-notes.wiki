@@ -13,7 +13,8 @@
 * [front-end stuff](https://github.com/moklick/frontend-stuff)
 
 # Needs Category
-- [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
+* [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
+* [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
