@@ -4,6 +4,9 @@
 # Logic
 * [LogicJS](https://github.com/mcsoto/LogicJS)
 
+# Async
+* [async-co](https://github.com/131/async-co)
+
 # Functional
 * [poly-f](https://github.com/poly/f) functional microservice lib
 * [static-land](https://github.com/rpominov/static-land) fantasy-land with static methods
