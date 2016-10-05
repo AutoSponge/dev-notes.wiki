@@ -15,6 +15,7 @@
 # Needs Category
 * [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
 * [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
+* [art of readme](https://github.com/noffle/art-of-readme)
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
