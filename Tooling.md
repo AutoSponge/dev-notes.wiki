@@ -12,6 +12,7 @@
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
 # Utilities
+* [gron](https://github.com/FGRibreau/gron) grep for json
 * [cors-now](https://github.com/hemanth/cors-now) reverse proxy with cors
 * [dotenv-parse](https://github.com/niftylettuce/dotenv-parse-variables)
 * [fbjs](https://github.com/facebook/fbjs) utilities for facebook apps
