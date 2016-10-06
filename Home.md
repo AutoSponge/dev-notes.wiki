@@ -11,6 +11,7 @@
 * [healthy open source](https://medium.com/the-javascript-collection/healthy-open-source-967fa8be7951#.djougfc2u)
 * [happiness optimization](https://speakerdeck.com/benbalter/optimize-for-developer-happiness)
 * [front-end stuff](https://github.com/moklick/frontend-stuff)
+* [google interview university](https://github.com/jwasham/google-interview-university)
 
 # Needs Category
 * [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
