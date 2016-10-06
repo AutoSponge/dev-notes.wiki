@@ -1,6 +1,9 @@
 # Resources
 * [OWASP](https://www.owasp.org/index.php/Main_Page)
 
+# Dependencies
+* [snyk](https://github.com/Snyk/snyk) security for npm packages
+
 # Topics
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
 * [helmet](https://github.com/helmetjs/helmet) (express middleware)
