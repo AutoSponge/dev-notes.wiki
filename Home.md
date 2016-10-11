@@ -13,6 +13,11 @@
 * [front-end stuff](https://github.com/moklick/frontend-stuff)
 * [google interview university](https://github.com/jwasham/google-interview-university)
 
+# Based on morphdom
+* [choo](https://github.com/yoshuawuyts/choo)
+* [yo-yo](https://github.com/maxogden/yo-yo)
+* [vomit](https://github.com/bredele/vomit)
+
 # Needs Category
 * [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
 * [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
