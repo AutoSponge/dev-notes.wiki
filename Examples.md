@@ -11,6 +11,7 @@
 * [google web starter-kit](https://github.com/google/web-starter-kit)
 * [jets](https://github.com/NeXTs/Jets.js) use css as dom search
 * [html5 history api](http://diveintohtml5.info/history.html)
+* [rest countries](https://restcountries.eu/)
 
 # Bootstrap proj
 * [front-end boilerplate](https://github.com/tj/frontend-boilerplate)
