@@ -120,6 +120,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [horseman](https://github.com/johntitus/node-horseman) node api for phantomJS
 * [easy-fix](https://github.com/walmartlabs/easy-fix) integration testing tool
 * [zuul](https://github.com/defunctzombie/zuul) cross-browser test runner
 * [nock](https://github.com/node-nock/nock) async testing mocks
