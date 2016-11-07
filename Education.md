@@ -6,3 +6,6 @@
 * [git classroom](https://classroom.github.com/)
 * [git tutorials](http://www.cssauthor.com/resources-for-learning-git-and-github#Tutorials)
 * [git workshopper](https://github.com/jlord/git-it)
+
+# Algorithms
+* [big-O](http://bigocheatsheet.com/)
