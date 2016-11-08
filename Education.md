@@ -10,3 +10,7 @@
 # Algorithms
 * [big-O](http://bigocheatsheet.com/)
 * [algorithms](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+* [compare sorts](https://www.toptal.com/developers/sorting-algorithms/)
+
+# Interviewing
+* [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
