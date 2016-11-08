@@ -11,6 +11,7 @@
 * [big-O](http://bigocheatsheet.com/)
 * [algorithms](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 * [compare sorts](https://www.toptal.com/developers/sorting-algorithms/)
+* [cs in js](https://github.com/nzakas/computer-science-in-javascript)
 
 # Interviewing
 * [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
