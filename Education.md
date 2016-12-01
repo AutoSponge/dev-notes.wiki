@@ -15,3 +15,4 @@
 
 # Interviewing
 * [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
+* [awesome questions](https://github.com/MaximAbramchuck/awesome-interview-questions)
