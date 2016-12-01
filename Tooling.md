@@ -186,6 +186,7 @@
 * [babel-starter-kit](https://github.com/kriasoft/babel-starter-kit) [article](https://medium.com/@tarkus/how-to-build-and-publish-es6-modules-today-with-babel-and-rollup-4426d9c7ca71)
 
 # Dev Tools
+* [JSON-splora](https://github.com/wellsjo/JSON-Splora)
 * [systemjs hot-loader](https://github.com/capaj/systemjs-hot-reloader)
 * [virtual-dom hmr](https://github.com/substack/virtual-dom-starter-hmr)
 * [fb-flo](https://facebook.github.io/fb-flo/)
