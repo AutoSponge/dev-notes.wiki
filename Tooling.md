@@ -160,6 +160,7 @@
   * sikuli
 
 # Build Tools
+* [splittable](https://github.com/cramforce/splittable)
 * [lasso](https://github.com/lasso-js/lasso)
 * [rollupify](https://github.com/nolanlawson/rollupify) rollup + babel + browserify
 * [webpack dashboard](https://github.com/FormidableLabs/webpack-dashboard)
