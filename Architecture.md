@@ -12,6 +12,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [iron-io](https://github.com/iron-io/functions) OS lambda architecture
 * [apex](https://medium.com/apex-serverless/introducing-apex-800824ffaa70#.wayfnz8rs)
 * [leveros](https://github.com/leveros/leveros)
 * [lambci](https://github.com/lambci/lambci)
