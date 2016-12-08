@@ -26,6 +26,7 @@
 * [mobile-friendly accessible](https://medium.com/shopify-ux/lessons-from-building-mobile-friendly-accessible-data-tables-1e05c6924eaf#.h9jc37alc)
 
 # Presentations
+* [dealing with dyslexia](https://accessibility.blog.gov.uk/2016/11/15/accessibility-and-me-dealing-with-dyslexia/)
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
   * [move to svg](https://github.com/blog/2112-delivering-octicons-with-svg)
 * [a11y matters](http://product.voxmedia.com/2016/5/11/11612516/accessibility-matters-and-heres-what-were-doing-about-it)
