@@ -55,6 +55,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [prebuid-ci](https://github.com/juliangruber/prebuild-ci)
 * [knit](https://github.com/knitjs/knit) monorepo for yarn
 * [svelt](https://github.com/sveltejs/svelte) minimal module compiler
 * [lerna](https://www.npmjs.com/package/lerna) manage monorepos (multiple packages)
