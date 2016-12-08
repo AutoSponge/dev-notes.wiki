@@ -26,3 +26,6 @@
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
+
+# Presentations
+* [youtube channels for front-end](https://github.com/andrew--r/channels)
