@@ -2,6 +2,7 @@
 * [awesome design](https://github.com/gztchan/awesome-design)
 
 # Guides
+* [CSS inheritance (Heydon Pickering)](https://www.smashingmagazine.com/2016/11/css-inheritance-cascade-global-scope-new-old-worst-best-friends/)
 * [design for accessibility - bbc](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [flexbox](http://www.slideshare.net/zomigi/enhancing-responsiveness-with-flexbox-smashing-conference)
 * [flexbox pres](https://estelle.github.io/flexbox/)
