@@ -25,6 +25,9 @@
 # Validation
 * [check types](https://github.com/kensho/check-more-types)
 
+# Reactive
+* [rxdb](https://github.com/pubkey/rxdb)
+
 # Iterable
 * [iterall](https://github.com/leebyron/iterall)
 
