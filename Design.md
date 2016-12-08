@@ -37,6 +37,7 @@
 * [cssreference](http://cssreference.io/)
 * [openspace](https://github.com/EverythingMe/openspace)
 * [component style guide](https://github.com/webpro/component-styleguide)
+* [smashing mag design guide](https://www.smashingmagazine.com/style-guide/)
 
 # Icons
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
