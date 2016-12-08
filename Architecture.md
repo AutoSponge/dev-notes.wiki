@@ -50,6 +50,7 @@
 * [rust for node developers](https://github.com/Mercateo/rust-for-node-developers)
 * [server-components](https://github.com/pimterry/server-components)
 * [domino](https://www.npmjs.com/package/domino) server-side dom
+* [super-socket](https://github.com/kerryjiang/SuperSocket)
 
 ## Microservices
 * [studio](https://github.com/ericholiveira/studio) (framework)
