@@ -1,6 +1,9 @@
 # A/B
 * [alephbet](https://github.com/Alephbet/alephbet)
 
+# Compression
+* [comparison](https://quixdb.github.io/squash-benchmark/)
+
 # Containers
 * [docker ebook series](https://github.com/thenewstack/docker-and-containers-ebooks)
 * [dusty](https://github.com/gamechanger/dusty)
