@@ -47,6 +47,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server rendered javascript views
 * [personal s3](https://s3.scality.com/)
 * [simple http2](https://github.com/GoogleChrome/simplehttp2server?utm_campaign=chrome_series_ttt_061516&utm_source=chromedev&utm_medium=yt-desc)
+* [http2 with express](https://webapplog.com/http2-server-push-node-express/)
 * [express http2](http://webapplog.com/http2-node/)
 * [rust for node developers](https://github.com/Mercateo/rust-for-node-developers)
 * [server-components](https://github.com/pimterry/server-components)
