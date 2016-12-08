@@ -4,6 +4,9 @@
 # Compression
 * [comparison](https://quixdb.github.io/squash-benchmark/)
 
+# Optimization
+* [pkglink](https://github.com/jeffbski/pkglink) hard link duplicate packages
+
 # Containers
 * [docker ebook series](https://github.com/thenewstack/docker-and-containers-ebooks)
 * [dusty](https://github.com/gamechanger/dusty)
