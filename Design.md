@@ -14,6 +14,7 @@
 * [em vs rem](http://zellwk.com/blog/rem-vs-em/)
 * [flexbugs](https://github.com/philipwalton/flexbugs)
 * [responsive images](https://www.smashingmagazine.com/2014/05/responsive-images-done-right-guide-picture-srcset/)
+* [layzr for lazy images](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
 # Frameworks
 * [ant-design](https://github.com/ant-design/ant-design)
