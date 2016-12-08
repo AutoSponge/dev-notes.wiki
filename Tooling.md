@@ -164,6 +164,7 @@
   * sikuli
 
 # Build Tools
+* [bankai](https://github.com/yoshuawuyts/bankai) streaming assets pipeline
 * [splittable](https://github.com/cramforce/splittable)
 * [lasso](https://github.com/lasso-js/lasso)
 * [rollupify](https://github.com/nolanlawson/rollupify) rollup + babel + browserify
