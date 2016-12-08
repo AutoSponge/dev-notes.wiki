@@ -17,6 +17,7 @@
 * [layzr for lazy images](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
 
 # Frameworks
+* [tufte](https://edwardtufte.github.io/tufte-css/) readable typography
 * [ant-design](https://github.com/ant-design/ant-design)
 * [styled components](https://github.com/styled-components/styled-components) react with css in template literals
 * [primer](http://primercss.io/) github's framework
