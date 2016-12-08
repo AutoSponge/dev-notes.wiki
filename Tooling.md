@@ -12,6 +12,7 @@
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
 # Utilities
+* [proxy-middleware](https://github.com/chimurai/http-proxy-middleware) express, connect, browsersync proxy
 * [gron](https://github.com/FGRibreau/gron) grep for json
 * [cors-now](https://github.com/hemanth/cors-now) reverse proxy with cors
 * [dotenv-parse](https://github.com/niftylettuce/dotenv-parse-variables)
