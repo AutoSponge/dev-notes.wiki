@@ -25,6 +25,7 @@
 * [spiky](https://github.com/Kflash/spiky) (example rollup, babel template)
 * [swiper](https://github.com/nolimits4web/Swiper)
 * [base-element](https://github.com/shama/base-element)
+* [medium-draft](https://github.com/brijeshb42/medium-draft) editor component like medium
 
 # Minimalist
 * [plainjs](https://plainjs.com/javascript/plugins/)
