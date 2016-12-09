@@ -11,6 +11,9 @@
 * [doiuse](https://github.com/anandthakker/doiuse) lint against caniuse
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
+# Performance
+* [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
+
 # Utilities
 * [proxy-middleware](https://github.com/chimurai/http-proxy-middleware) express, connect, browsersync proxy
 * [gron](https://github.com/FGRibreau/gron) grep for json
