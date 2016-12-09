@@ -1,5 +1,7 @@
 # Resources
 * [OWASP](https://www.owasp.org/index.php/Main_Page)
+* [feminist guide to cybersecurity](https://hackblossom.org/cybersecurity/)
+* [eff](https://www.eff.org/)
 
 # Dependencies
 * [snyk](https://github.com/Snyk/snyk) security for npm packages
