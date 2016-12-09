@@ -120,5 +120,6 @@
 # Tools
 * [ascii to svg](https://ivanceras.github.io/elm-examples/elm-bot-lines/)
 
-# Parallelization
+# Parallelization/Distribution
 * [turbojs](https://github.com/turbo/js)
+* [zeromq](http://zeromq.org/)
