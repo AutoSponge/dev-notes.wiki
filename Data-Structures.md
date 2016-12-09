@@ -34,6 +34,7 @@
 
 # Algorithm
 * [samples](https://github.com/kahneraja/algorithm-samples)
+* [fuse.js](https://github.com/krisk/Fuse) fuzzy search
 
 # Date/Time
 * [date-fns](https://date-fns.org/docs/)
