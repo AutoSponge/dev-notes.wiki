@@ -13,6 +13,7 @@
 * [html5 history api](http://diveintohtml5.info/history.html)
 * [rest countries](https://restcountries.eu/)
 * [pdf in node](https://edgecoders.com/generating-a-pdf-with-express-in-node-js-d3ff5107dff1#.hanmsqbip)
+* [computing es6 template literals](http://www.2ality.com/2016/11/computing-tag-functions.html)
 
 # Bootstrap proj
 * [front-end boilerplate](https://github.com/tj/frontend-boilerplate)
