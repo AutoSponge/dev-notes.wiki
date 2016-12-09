@@ -16,6 +16,7 @@
 * [flexbugs](https://github.com/philipwalton/flexbugs)
 * [responsive images](https://www.smashingmagazine.com/2014/05/responsive-images-done-right-guide-picture-srcset/)
 * [layzr for lazy images](https://photography.tutsplus.com/tutorials/who-needs-amp-how-to-lazy-load-responsive-images-quick-and-easy-with-layzr--cms-27221)
+* [collection of guides](https://www.usertesting.com/blog/2015/09/15/29-user-interface-design-resources-the-ultimate-list/?utm_source=twitter&utm_medium=social&utm_content=Edgar&utm_campaign=UI+Ultimate+Resource+List)
 
 # Frameworks
 * [tufte](https://edwardtufte.github.io/tufte-css/) readable typography
