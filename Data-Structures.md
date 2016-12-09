@@ -39,3 +39,6 @@
 
 # Date/Time
 * [date-fns](https://date-fns.org/docs/)
+
+# Replicating
+* [rebridge](https://www.npmjs.com/package/rebridge) redis to object bridge
