@@ -14,6 +14,7 @@
 * [queryl](https://github.com/jviotti/queryl) (query obj)
 * [ajv](https://www.npmjs.com/package/ajv) json schema validation
 * [json templates](https://github.com/datavis-tech/json-templates)
+* [json logic](http://jsonlogic.com/operations.html)
 
 # Format
 * [edn](https://github.com/edn-format/edn)
