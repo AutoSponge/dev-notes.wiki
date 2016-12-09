@@ -121,6 +121,7 @@
 * [stack trace](http://andreasmadsen.github.io/trace/)
 
 # Detection
+* [logging errors client-side](https://www.sitepoint.com/logging-errors-client-side-apps/)
 * [drool](https://github.com/samccone/drool) (memory leak detection)
 * [phantomCSS](https://github.com/Huddle/PhantomCSS) (css regression)
 * [wraith](https://github.com/BBC-News/wraith) (spider and screenshot diff)
