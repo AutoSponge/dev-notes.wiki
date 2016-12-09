@@ -164,6 +164,7 @@
   * sikuli
 
 # Build Tools
+* [splittable](https://github.com/cramforce/splittable)
 * [bankai](https://github.com/yoshuawuyts/bankai) streaming assets pipeline
 * [splittable](https://github.com/cramforce/splittable)
 * [lasso](https://github.com/lasso-js/lasso)
