@@ -97,6 +97,7 @@
 * [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
+* [runjs](https://github.com/pawelgalazka/runjs)
 * [gh wiki with pr](http://www.growingwiththeweb.com/2016/07/enabling-pull-requests-on-github-wikis.html)
 * [packal](http://www.packal.org/) (alfred workflows)
 * [git-land](https://github.com/bazaarvoice/git-land) (rebase merge tool)
