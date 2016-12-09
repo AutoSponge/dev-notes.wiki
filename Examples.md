@@ -12,6 +12,7 @@
 * [jets](https://github.com/NeXTs/Jets.js) use css as dom search
 * [html5 history api](http://diveintohtml5.info/history.html)
 * [rest countries](https://restcountries.eu/)
+* [pdf in node](https://edgecoders.com/generating-a-pdf-with-express-in-node-js-d3ff5107dff1#.hanmsqbip)
 
 # Bootstrap proj
 * [front-end boilerplate](https://github.com/tj/frontend-boilerplate)
