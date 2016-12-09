@@ -127,6 +127,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [stonemason](https://www.npmjs.com/package/stonemason) microservice stubs
 * [plato-es6](https://www.npmjs.com/package/es6-plato)
 * [horseman](https://github.com/johntitus/node-horseman) node api for phantomJS
 * [easy-fix](https://github.com/walmartlabs/easy-fix) integration testing tool
