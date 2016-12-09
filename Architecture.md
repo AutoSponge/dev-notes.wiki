@@ -123,3 +123,6 @@
 # Parallelization/Distribution
 * [turbojs](https://github.com/turbo/js)
 * [zeromq](http://zeromq.org/)
+
+# Socket
+* [µWebSockets](https://github.com/uWebSockets/uWebSockets)
