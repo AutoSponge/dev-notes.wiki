@@ -32,6 +32,7 @@
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
 # Server-side
+* [merry](https://github.com/yoshuawuyts/merry) micro http framework
 * [hyperserv](https://github.com/bcomnes/hyperserv) "framework-free" server
 * [SPF Express](https://github.com/Arthelon/spf-express) structured page fragments
 * [10 things for production node](https://hashnode.com/post/10-things-you-shouldnt-do-while-running-nodejs-in-production-cisab2fyu0s9oth5341faywcw)
