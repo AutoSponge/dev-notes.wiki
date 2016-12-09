@@ -39,6 +39,7 @@
 # Business case
 * [starbucks asl](https://www.youtube.com/watch?v=0pcIc2zKWDQ)
 * [caroll center for the blind](https://www.youtube.com/watch?v=AFRBtiq_tjM&list=PLoLj5zTmdFehQFaZvHXQuk2eUVdFUMFxP&index=1 )
+* [inclusive (microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 
 # Tools
 * [css error property](https://github.com/Heydon/css-error-property-style)
