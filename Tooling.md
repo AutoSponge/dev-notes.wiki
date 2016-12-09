@@ -166,6 +166,9 @@
   * quixote
   * sikuli
 
+# HeadlessBrowsers
+* [list](https://github.com/dhamaniasad/HeadlessBrowsers)
+
 # Build Tools
 * [splittable](https://github.com/cramforce/splittable)
 * [bankai](https://github.com/yoshuawuyts/bankai) streaming assets pipeline
