@@ -131,6 +131,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [testcafe](https://github.com/DevExpress/testcafe) e2e/browser testing
 * [css-selector-test](https://github.com/rodneyrehm/css-selector-test) unit tests for css
 * [stonemason](https://www.npmjs.com/package/stonemason) microservice stubs
 * [plato-es6](https://www.npmjs.com/package/es6-plato)
