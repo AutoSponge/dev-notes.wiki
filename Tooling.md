@@ -15,7 +15,7 @@
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
 
 # Utilities
-* [superdom](https://github.com/franciscop/superdom.js) dom utility using es6 accessor notation
+* [superdom](https://github.com/franciscop/superdom.js) dom utility using es6 proxy object
 * [proxy-middleware](https://github.com/chimurai/http-proxy-middleware) express, connect, browsersync proxy
 * [gron](https://github.com/FGRibreau/gron) grep for json
 * [cors-now](https://github.com/hemanth/cors-now) reverse proxy with cors
