@@ -2,6 +2,7 @@
 * [awesome design](https://github.com/gztchan/awesome-design)
 
 # Guides
+* [rethinking design](http://blog.invisionapp.com/rethinking-design-austin-knight/)
 * [8 rules for css architecture](https://github.com/jareware/css-architecture/blob/master/README.md)
 * [CSS inheritance (Heydon Pickering)](https://www.smashingmagazine.com/2016/11/css-inheritance-cascade-global-scope-new-old-worst-best-friends/)
 * [design for accessibility - bbc](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
