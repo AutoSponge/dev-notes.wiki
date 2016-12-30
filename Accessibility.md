@@ -4,6 +4,7 @@
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
 
 # Guides
+* [usability testing with screen readers](http://www.deque.com/blog/real-time-remote-usability-testing-screen-reader-users-part-1-practical-overview/)
 * [simple words](http://www.plainlanguage.gov/howto/wordsuggestions/simplewords.cfm) list of simple word conversions
 * [learn accessibility (mozilla)](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
 * [mobile accessibility](https://youtu.be/Wuc1I5409d0)
