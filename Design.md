@@ -2,6 +2,7 @@
 * [awesome design](https://github.com/gztchan/awesome-design)
 
 # Guides
+* [resilient web design](https://resilientwebdesign.com/)
 * [modal no js](https://codepen.io/chriscoyier/post/a-closeable-noscript-warning-modal)
 * [rethinking design](http://blog.invisionapp.com/rethinking-design-austin-knight/)
 * [8 rules for css architecture](https://github.com/jareware/css-architecture/blob/master/README.md)
