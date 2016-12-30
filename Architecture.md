@@ -77,6 +77,7 @@
 * [jekyll-admin](https://github.com/jekyll/jekyll-admin)
 
 # Client-side
+* [idb keyval](https://github.com/jakearchibald/idb-keyval) db for service worker
 * [duet](https://github.com/colingourlay/duet) multithread apps with web workers
 * [bottle-service](https://github.com/bahmutov/bottle-service) client-side app cache in sw
 * [babel-service](https://github.com/bahmutov/babel-service) client-side transpile in sw
