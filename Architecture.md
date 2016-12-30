@@ -129,3 +129,6 @@
 
 # CDN
 * [comparison](http://cdncomparison.com/)
+
+# P2P
+- [awesome-p2p](https://github.com/mafintosh/awesome-p2p)
