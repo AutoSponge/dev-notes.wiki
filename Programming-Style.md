@@ -8,6 +8,7 @@
 * [async-co](https://github.com/131/async-co)
 
 # Functional
+* [Mostly Adequate Guide to FP](https://www.gitbook.com/book/drboolean/mostly-adequate-guide/details)
 * [intro to lenses](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5#.w0m3ad5qe)
 * [poly-f](https://github.com/poly/f) functional microservice lib
 * [static-land](https://github.com/rpominov/static-land) fantasy-land with static methods
