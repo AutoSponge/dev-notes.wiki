@@ -13,6 +13,7 @@
 
 # Performance
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
+* [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 
 # Utilities
 * [regenerate](https://github.com/mathiasbynens/regenerate) create regexp from list of strings
