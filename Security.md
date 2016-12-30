@@ -5,6 +5,7 @@
 
 # Dependencies
 * [snyk](https://github.com/Snyk/snyk) security for npm packages
+* [serialize-javascript](https://github.com/yahoo/serialize-javascript)
 
 # Topics
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
