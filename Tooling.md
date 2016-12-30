@@ -59,6 +59,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [es-module-loader](https://www.npmjs.com/package/node-es-module-loader) es modules for node
 * [gitql](https://github.com/cloudson/gitql) git query language
 * [np](https://github.com/sindresorhus/np#interactive-ui) a better npm publish
 * [prebuid-ci](https://github.com/juliangruber/prebuild-ci)
