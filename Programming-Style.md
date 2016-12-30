@@ -28,6 +28,7 @@
 * es6 template literals - [whitespace](http://www.2ality.com/2016/05/template-literal-whitespace.html), [html](http://www.2ality.com/2015/01/template-strings-html.html), [regexp](http://www.2ality.com/2012/12/template-strings-xregexp.html)
 
 # Reactive
+* ["redux in rxjs"](https://github.com/code-n-beer/juicy-red-tracker/blob/master/vue-rx/src/util/state.js)
 * [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
 * [cycle style guide](http://staltz.com/code-style-in-cyclejs.html)
 * [react-most](https://github.com/reactive-react/react-most)
