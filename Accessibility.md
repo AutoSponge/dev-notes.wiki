@@ -66,6 +66,7 @@
 * [chai-a11y](https://github.com/pranavjha/chai-a11y)
 
 # Patterns/Examples
+* [change fonts](http://www.bbc.co.uk/accessibility/guides/change_fonts/)
 * [practical examples](http://heydonworks.com/practical_aria_examples/)
 * [footnotes](http://www.2ality.com/2011/12/footnotes.html) and [flowto](https://www.w3.org/WAI/GL/wiki/Using_aria-flowto)
 * [axe webdriver](http://www.deque.com/blog/accessibility-testing-axe-webdriverjs/)
