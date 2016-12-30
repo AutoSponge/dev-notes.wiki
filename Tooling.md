@@ -30,6 +30,7 @@
 * [fathom](https://github.com/mozilla/fathom) find semantic meaning in DOM
 * [fs-extra](https://github.com/jprichardson/node-fs-extra)
 * [babili](https://github.com/babel/babili) minify ES6/babel
+* [babel-preset-env](https://github.com/babel/babel-preset-env) dynamic preset loader
 
 # Checklist
 * [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
