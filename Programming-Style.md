@@ -7,6 +7,9 @@
 # Async
 * [async-co](https://github.com/131/async-co)
 
+# Streams
+* [syncthrough](https://github.com/mcollina/syncthrough)
+
 # Functional
 * [Mostly Adequate Guide to FP](https://www.gitbook.com/book/drboolean/mostly-adequate-guide/details)
 * [intro to lenses](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5#.w0m3ad5qe)
