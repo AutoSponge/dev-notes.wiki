@@ -12,7 +12,7 @@
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 
 # Performance
-* [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/)
+* [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 
