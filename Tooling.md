@@ -10,6 +10,7 @@
 * [html codesniffer](https://github.com/squizlabs/HTML_CodeSniffer)
 * [doiuse](https://github.com/anandthakker/doiuse) lint against caniuse
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
+* [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Performance
 * [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
