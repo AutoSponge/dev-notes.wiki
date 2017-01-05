@@ -66,6 +66,7 @@
 * [super-socket](https://github.com/kerryjiang/SuperSocket)
 
 ## Microservices
+* [hydra-express](https://github.com/flywheelsports/fwsp-hydra)
 * [studio](https://github.com/ericholiveira/studio) (framework)
 * [oc](https://github.com/opentable/oc) (html, css, js micro service component)
 * [rss](https://github.com/jpmonette/feed)
