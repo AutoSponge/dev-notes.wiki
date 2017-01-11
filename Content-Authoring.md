@@ -4,6 +4,7 @@
 - [dash](http://c2.com/cgi/wiki?RulesForUsingHyphensAndDashes)
 - [tinymce plugin](https://www.tinymce.com/docs/plugins/a11ychecker/)
 - [emoji](https://github.com/twitter/twemoji)
+- [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 
 # Tools
 - [paragrabbr](http://paragrabbr.heydonworks.com/)
