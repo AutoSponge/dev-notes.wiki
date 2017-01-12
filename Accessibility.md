@@ -3,6 +3,9 @@
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
 
+# Frameworks
+* [figuration](http://figuration.org/) a11y framework based on Bootstrap
+
 # Guides
 * [a11y modal dialogs](https://egghead.io/lessons/html-5-accessible-modal-dialogs) @marcysutton
 * [usability testing with screen readers](http://www.deque.com/blog/real-time-remote-usability-testing-screen-reader-users-part-1-practical-overview/)
