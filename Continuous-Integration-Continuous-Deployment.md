@@ -11,6 +11,9 @@
 * [convox](https://convox.com/) (aws deploy manager)
 * [blue/gree](http://martinfowler.com/bliki/BlueGreenDeployment.html)
 * [cf platform](https://github.com/push2cloud)
+
+# Service Virtualization
+* [montebank](https://github.com/bbyars/mountebank)
  
 # Best Practice
 * Generate the deployment environment on pull-request. Destroy on merge. [video](https://youtu.be/_wp8T3pu-tI?list=PLndbWGuLoHebKI8krCzJU88Rf3TwhNZvH)
