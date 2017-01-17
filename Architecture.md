@@ -136,3 +136,4 @@
 
 # P2P
 - [awesome-p2p](https://github.com/mafintosh/awesome-p2p)
+- [awesome hyper](https://github.com/bnb/awesome-hyper)
