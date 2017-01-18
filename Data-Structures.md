@@ -12,6 +12,7 @@
 * [graph with topological sort](https://github.com/datavis-tech/graph-data-structure)
 
 # JSON
+* [json browse](https://github.com/jorilallo/jsonbrowse)
 * [stream json example](https://jsbin.com/kacami/quiet/edit?html,css,js,output)
 * [redisfire](https://github.com/althjs/redisfire)
 * [queryl](https://github.com/jviotti/queryl) (query obj)
