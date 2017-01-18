@@ -3,3 +3,4 @@
 * [flags](https://github.com/guardian/flags)
 * [compatibility table](http://kangax.github.io/compat-table/esintl/)
 * [messageformat.js](https://github.com/SlexAxton/messageformat.js)
+* [parrot](https://github.com/anthonynsimon/parrot) service build on go and angular2
