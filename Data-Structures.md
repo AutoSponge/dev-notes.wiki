@@ -46,3 +46,6 @@
 
 # Replicating
 * [rebridge](https://www.npmjs.com/package/rebridge) redis to object bridge
+
+# Tree
+* [freezer](https://github.com/arqex/freezer) emitting tree
