@@ -3,6 +3,7 @@
   * [suitcss](http://suitcss.github.io/)
 * [rscss](http://rscss.io/)
 * http://standardjs.com/index.html (js)
+* [yosh tiny guide](https://github.com/yoshuawuyts/tiny-guide-to-non-fancy-node)
 
 # Smells
 * [code smells](https://blog.codinghorror.com/code-smells/)
