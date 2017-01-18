@@ -1,3 +1,4 @@
+* [streama](https://github.com/dularion/streama) self-hosted netflix
 * [simpl](https://github.com/samdutton/simpl) simple examples of HTML, CSS, JS
 * https://www.w3.org/blog/wai-components-gallery/ (accessibility)
 * https://developers.google.com/web/fundamentals/?hl=en (design, architecture)
