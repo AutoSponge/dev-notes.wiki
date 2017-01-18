@@ -233,6 +233,7 @@
 * [npm example](https://github.com/apinnecke/npm-tooling-example/blob/master/package.json)
 
 # Presentation and Demo Tools
+* [webslides](https://github.com/jlantunez/webslides)
 * [aperture](https://github.com/wulkano/aperture.js) screen capture
 * [kap](https://github.com/wulkano/kap) screen capture
 * [spectacle code viewer](https://github.com/thejameskyle/spectacle-code-slide)
