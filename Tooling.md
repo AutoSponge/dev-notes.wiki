@@ -119,6 +119,7 @@
 * [phoenix](https://github.com/kasper/phoenix) mac osx scripting
 
 # Debugging
+* [requestbin](https://requestb.in/)
 * [nodejs devtools](https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools)
 * [debugger.html](https://github.com/devtools-html/debugger.html)
 * [pino](https://github.com/mcollina/pino) fast node logger
