@@ -9,6 +9,7 @@
 * [code smells](https://blog.codinghorror.com/code-smells/)
 
 # Guides
+* [clean-code js](https://github.com/ryanmcdermott/clean-code-javascript) wtf's per minute
 * [airbnb](https://github.com/airbnb/javascript)
 * [google webcomponents](https://github.com/GoogleWebComponents/style-guide)
 * [bevacqua](https://github.com/bevacqua/js/)
