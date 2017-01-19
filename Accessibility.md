@@ -7,7 +7,8 @@
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
 # Guides
-* [aria-current]
+* [aria-current](http://tink.uk/using-the-aria-current-attribute/)
+* [a11y cast audit](https://youtu.be/cOmehxAU_4s?list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g)
 * [a11y modal dialogs](https://egghead.io/lessons/html-5-accessible-modal-dialogs) @marcysutton
 * [usability testing with screen readers](http://www.deque.com/blog/real-time-remote-usability-testing-screen-reader-users-part-1-practical-overview/)
 * [simple words](http://www.plainlanguage.gov/howto/wordsuggestions/simplewords.cfm) list of simple word conversions
