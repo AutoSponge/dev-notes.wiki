@@ -8,7 +8,7 @@
 
 # Guides
 * [aria-current](http://tink.uk/using-the-aria-current-attribute/)
-* [a11y cast audit](https://youtu.be/cOmehxAU_4s?list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g)
+* [a11y cast audit](https://youtu.be/cOmehxAU_4s?list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g) video
 * [a11y modal dialogs](https://egghead.io/lessons/html-5-accessible-modal-dialogs) @marcysutton
 * [usability testing with screen readers](http://www.deque.com/blog/real-time-remote-usability-testing-screen-reader-users-part-1-practical-overview/)
 * [simple words](http://www.plainlanguage.gov/howto/wordsuggestions/simplewords.cfm) list of simple word conversions
@@ -35,6 +35,7 @@
 * [mobile-friendly accessible](https://medium.com/shopify-ux/lessons-from-building-mobile-friendly-accessible-data-tables-1e05c6924eaf#.h9jc37alc)
 
 # Presentations
+* [barclays design for difference](https://youtu.be/sIGTC1iJmnk) video
 * [Test-driven HTML (Heydon Pickering)](https://t.co/L4fOthDnfi)
 * [dealing with dyslexia](https://accessibility.blog.gov.uk/2016/11/15/accessibility-and-me-dealing-with-dyslexia/)
 * [death to icon fonts](https://speakerdeck.com/ninjanails/death-to-icon-fonts)
