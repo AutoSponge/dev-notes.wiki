@@ -38,6 +38,7 @@
 
 # Bootstrappers
 * [brunch](http://brunch.io/skeletons)
+* [create react app](https://github.com/tuchk4/awesome-create-react-app)
 
 # Checklist
 * [HEAD](https://github.com/joshbuchea/HEAD) everything that goes in the HEAD
