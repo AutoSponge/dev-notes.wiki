@@ -7,6 +7,9 @@
 # Async
 * [async-co](https://github.com/131/async-co)
 
+## Promises
+* [promise-limit](https://github.com/featurist/promise-limit)
+
 # Streams
 * [syncthrough](https://github.com/mcollina/syncthrough)
 
