@@ -45,6 +45,9 @@
 * [jscodeshift](https://github.com/facebook/jscodeshift)
 * [lebab](https://github.com/mohebifar/lebab) (x to 6)
 * [guide](https://medium.com/airbnb-engineering/turbocharged-javascript-refactoring-with-codemods-b0cae8b326b9)
+* [prettier](https://github.com/jlongster/prettier)
+ - [prettier-eslint](https://github.com/kentcdodds/prettier-eslint)
+ - [prettier-eslint-cli](https://www.npmjs.com/package/prettier-eslint-cli)
 
 ## Source Control
 * [git interface](http://gitup.co/)
