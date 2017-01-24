@@ -20,6 +20,7 @@
 * [xss article](http://www.codeproject.com/Articles/1100429/How-to-Solve-XSS-Attack)
 * [express crsf](https://medium.com/node-security/cross-site-request-forgery-mitigation-for-express-js-apps-made-easy-using-the-same-site-cookie-flag-e19ee7d5b513#.f5wb6zms4)
 * [offline first security](https://medium.com/offline-camp/offline-first-security-59bf4800e82a#.2idrnvc6a)
+* [regexp dos attack](https://snyk.io/blog/redos-and-catastrophic-backtracking/)
 
 # CSP
 * [csp on spa](https://corner.squareup.com/2016/05/content-security-policy-single-page-app.html)
