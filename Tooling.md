@@ -148,6 +148,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [zora](https://github.com/lorenzofox3/zora)
 * [big list of naughty strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [tressa](https://github.com/WebReflection/tressa) tiny test framework
 * [vanilla code coverage](https://github.com/WebReflection/vanilla-code-coverage) coverage for tressa
