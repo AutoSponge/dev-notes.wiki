@@ -1,2 +1,10 @@
 # Guides
 * [optimize for google pagespeed](https://moz.com/blog/how-to-achieve-100100-with-the-google-page-speed-test-tool)
+
+# Tools
+* [nightmare-har](https://www.npmjs.com/package/nightmare-har-plugin) collect har files using nightmare/electron
+* [pwmetrics](https://github.com/paulirish/pwmetrics)
+* [marky](https://github.com/nolanlawson/marky) high resolution timer with labels
+* [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
+* [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
+* [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
