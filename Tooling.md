@@ -149,6 +149,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [eshost-cli](https://github.com/bterlson/eshost-cli) host various runtimes in parallel
 * [zora](https://github.com/lorenzofox3/zora)
 * [big list of naughty strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [tressa](https://github.com/WebReflection/tressa) tiny test framework
