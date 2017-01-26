@@ -13,6 +13,9 @@
 # Streams
 * [syncthrough](https://github.com/mcollina/syncthrough)
 
+# Object-oriented
+* [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
+
 # Functional
 * [mitt](https://github.com/developit/mitt) functional event emitter
 * [Mostly Adequate Guide to FP](https://www.gitbook.com/book/drboolean/mostly-adequate-guide/details)
