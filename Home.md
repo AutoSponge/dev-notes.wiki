@@ -19,6 +19,7 @@
 * [vomit](https://github.com/bredele/vomit)
 
 # Needs Category
+* 📓 [go-live checklist](https://github.com/spatie/checklist-going-live)
 * [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
 * [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
 * [art of readme](https://github.com/noffle/art-of-readme)
