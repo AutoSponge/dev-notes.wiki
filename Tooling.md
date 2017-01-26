@@ -13,6 +13,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Performance
+* [pwmetrics](https://github.com/paulirish/pwmetrics)
 * [marky](https://github.com/nolanlawson/marky) high resolution timer with labels
 * [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
