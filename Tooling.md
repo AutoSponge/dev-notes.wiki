@@ -12,13 +12,6 @@
 * [clean-js](https://github.com/bodil/eslint-config-cleanjs) eslint config
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
-# Performance
-* [pwmetrics](https://github.com/paulirish/pwmetrics)
-* [marky](https://github.com/nolanlawson/marky) high resolution timer with labels
-* [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
-* [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
-* [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
-
 # Utilities
 * [expired](https://github.com/lukechilds/expired) calculate expired http headers
 * [regenerate](https://github.com/mathiasbynens/regenerate) create regexp from list of strings
