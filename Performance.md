@@ -8,3 +8,4 @@
 * [marky](https://github.com/nolanlawson/marky) high resolution timer with labels
 * [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
+* [appmetrics](https://github.com/ebidel/appmetrics.js) collect timing info and send to google analytics
