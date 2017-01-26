@@ -3,6 +3,9 @@
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
 
+# Examples
+* [date pickers](http://www.webaxe.org/accessible-date-pickers/)
+
 # Frameworks
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
