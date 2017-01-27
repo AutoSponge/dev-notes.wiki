@@ -87,6 +87,7 @@
 * [a11y dialog](https://github.com/edenspiekermann/a11y-dialog)
 
 # References
+- [cognitive accessibility gap analysis](https://w3c.github.io/coga/gap-analysis/)
 - [WHATWG (autofill)](https://html.spec.whatwg.org/#autofill)
 - [Nu validator open issue for autocomplete](https://github.com/validator/validator/issues/268)
 - [HTML5 Validity](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
