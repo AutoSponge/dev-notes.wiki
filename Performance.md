@@ -11,3 +11,4 @@
 * [progressive jpegs](http://yuiblog.com/blog/2008/12/05/imageopt-4/) and [this](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
 * [appmetrics](https://github.com/ebidel/appmetrics.js) collect timing info and send to google analytics
+* [os-utils](https://github.com/oscmejia/os-utils) perf metrics for node.js
