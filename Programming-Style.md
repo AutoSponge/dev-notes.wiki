@@ -47,7 +47,6 @@
 * [redux-observable](https://github.com/redux-observable/redux-observable) RxJS + redux
 * [xstream](http://staltz.com/xstream/) (rxjs alternative)
 * [preact](https://github.com/developit/preact/) (react alternative)
-* [preact](http://developit.github.io/preact/) (react alternative)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
 * [yo-yo](https://github.com/maxogden/yo-yo) (react alternative)
 * [inferno](https://github.com/trueadm/inferno) (react alternative)
