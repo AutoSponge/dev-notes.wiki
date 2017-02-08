@@ -3,6 +3,9 @@
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
 
+# Benchmarks/Comparisons
+* [stefan krause front-end frameworks](http://www.stefankrause.net/wp/?p=392)
+
 # Tools
 * [artillery.io](https://github.com/shoreditch-ops/artillery)
 * [step](http://step.exense.ch/)
