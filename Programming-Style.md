@@ -36,6 +36,7 @@
 * [mori](https://github.com/swannodette/mori) (immutable)
 * [universal mixin](https://github.com/WebReflection/universal-mixin) (decorators)
 * es6 template literals - [whitespace](http://www.2ality.com/2016/05/template-literal-whitespace.html), [html](http://www.2ality.com/2015/01/template-strings-html.html), [regexp](http://www.2ality.com/2012/12/template-strings-xregexp.html)
+* [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
 * [inferno + ramda](https://medium.com/javascript-inside/introduction-to-functional-front-ends-with-inferno-side-effects-and-routing-a8b226c47b0f#.8c545zrh0)
