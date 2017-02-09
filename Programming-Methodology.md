@@ -22,3 +22,6 @@
 
 ## Network Proxy
 * [toxiproxy](https://github.com/Shopify/toxiproxy)
+
+#HTTP REST
+* [flow diagram](https://github.com/for-GET/http-decision-diagram)
