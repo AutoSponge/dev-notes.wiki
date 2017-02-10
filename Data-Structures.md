@@ -5,6 +5,9 @@
 * [bigo](http://bigoref.com/)
 * [algorithm visualizer](https://github.com/skidding/illustrated-algorithms)
 
+# Browser
+* [store.js](https://github.com/marcuswestin/store.js)
+
 # Distributed
 * [noms](https://github.com/attic-labs/noms) versioned, forkable, syncable database
 
