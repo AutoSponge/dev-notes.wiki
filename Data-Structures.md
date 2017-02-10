@@ -5,6 +5,9 @@
 * [bigo](http://bigoref.com/)
 * [algorithm visualizer](https://github.com/skidding/illustrated-algorithms)
 
+# Blockchain
+* [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
+
 # Browser
 * [store.js](https://github.com/marcuswestin/store.js)
 
