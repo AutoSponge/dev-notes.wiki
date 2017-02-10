@@ -57,3 +57,6 @@
 
 # Tree
 * [freezer](https://github.com/arqex/freezer) emitting tree
+
+# Reporting
+* [redash](https://github.com/getredash/redash) Connect to any data source, easily visualize and share your data.
