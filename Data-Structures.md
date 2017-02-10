@@ -40,6 +40,7 @@
 
 # Reactive
 * [rxdb](https://github.com/pubkey/rxdb)
+* [pure state](https://github.com/MaiaVictor/PureState) The stupidest state management library that works.
 
 # Iterable
 * [iterall](https://github.com/leebyron/iterall)
