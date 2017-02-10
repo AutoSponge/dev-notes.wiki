@@ -24,6 +24,7 @@
 * [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
 * [art of readme](https://github.com/noffle/art-of-readme)
 * [git-svn bridge](https://github.com/mrts/git-svn-bridge)
+* [libraries.io](https://libraries.io/) The Open Source Discovery Service.
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
