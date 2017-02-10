@@ -3,7 +3,7 @@
 
 # Reference
 * [bigo](http://bigoref.com/)
-* [algorithm visualizer)[https://github.com/skidding/illustrated-algorithms]
+* [algorithm visualizer](https://github.com/skidding/illustrated-algorithms)
 
 # Distributed
 * [noms](https://github.com/attic-labs/noms) versioned, forkable, syncable database
