@@ -9,3 +9,4 @@
 # Tools
 - [paragrabbr](http://paragrabbr.heydonworks.com/)
 - [content clarifier](http://ageandability.com/2016/09/21/simplifying-content-for-people-with-cognitive-disabilities/)
+- [breakdance](https://github.com/breakdance/breakdance) HTML to markdown converter
