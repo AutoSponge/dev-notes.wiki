@@ -5,6 +5,8 @@
 
 # Benchmarks/Comparisons
 * [stefan krause front-end frameworks](http://www.stefankrause.net/wp/?p=392)
+* [repaint challenge](http://mathieuancelin.github.io/js-repaint-perfs/)
+* [virtual-dom benchmarks](https://vdom-benchmark.github.io/vdom-benchmark/)
 
 # Tools
 * [artillery.io](https://github.com/shoreditch-ops/artillery)
