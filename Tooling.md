@@ -65,6 +65,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [whalebrew](https://github.com/bfirsh/whalebrew) homebrew for docker
 * [comment-value](https://github.com/bahmutov/comment-value) variables for documentation
 * [es-module-loader](https://www.npmjs.com/package/node-es-module-loader) es modules for node
 * [gitql](https://github.com/cloudson/gitql) git query language
