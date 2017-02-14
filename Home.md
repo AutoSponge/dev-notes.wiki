@@ -1,3 +1,4 @@
+* [open source guide](https://opensource.guide/)
 * [Front-end Handbook](https://github.com/FrontendMasters/front-end-handbook)
 * [Awesome frontend](https://github.com/syaning/awesome-frontend)
 * [Awesome frontend dev](https://github.com/dypsilon/frontend-dev-bookmarks)
