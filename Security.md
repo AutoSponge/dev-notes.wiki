@@ -9,6 +9,7 @@
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript)
 
 # Topics
+* [awesome pentest](https://github.com/enaqx/awesome-pentest)
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
 * [helmet](https://github.com/helmetjs/helmet) (express middleware)
   * [csp](https://github.com/helmetjs/csp)
