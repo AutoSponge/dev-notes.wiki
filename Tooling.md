@@ -13,6 +13,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Utilities
+* [api-mock](https://www.npmjs.com/package/api-mock) uses API Blueprint definition format
 * [wuzz](https://github.com/asciimoo/wuzz) Interactive cli tool for HTTP inspection
 * [expired](https://github.com/lukechilds/expired) calculate expired http headers
 * [regenerate](https://github.com/mathiasbynens/regenerate) create regexp from list of strings
