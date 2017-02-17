@@ -272,6 +272,9 @@
 * [codelab components](https://github.com/googlecodelabs/codelab-components)
 * [esbox](https://github.com/callumlocke/esbox)
 
+# Deployment tools
+* [github release](https://github.com/c4milo/github-release)
+
 # Communication Tools
 * [chatbot in AWS](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
 * [mattermost](https://github.com/mattermost/platform) slack alternative
