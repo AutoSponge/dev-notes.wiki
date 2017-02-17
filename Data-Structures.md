@@ -4,6 +4,7 @@
 # Reference
 * [bigo](http://bigoref.com/)
 * [algorithm visualizer](https://github.com/skidding/illustrated-algorithms)
+* [awesome-json](https://github.com/jdorfman/awesome-json-datasets)
 
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
