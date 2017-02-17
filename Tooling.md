@@ -200,6 +200,7 @@
 * [netdata](https://github.com/firehol/netdata)
 
 # Build Tools
+* [happypack](https://github.com/amireh/happypack) webpack build config
 * [splittable](https://github.com/cramforce/splittable)
 * [bankai](https://github.com/yoshuawuyts/bankai) streaming assets pipeline
 * [splittable](https://github.com/cramforce/splittable)
