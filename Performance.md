@@ -9,6 +9,9 @@
 * [virtual-dom benchmarks](https://vdom-benchmark.github.io/vdom-benchmark/)
 * [ui bench](https://localvoid.github.io/uibench/)
 
+# Graphics
+* [sharp](https://github.com/lovell/sharp) image processing
+
 # Tools
 * [artillery.io](https://github.com/shoreditch-ops/artillery)
 * [step](http://step.exense.ch/)
