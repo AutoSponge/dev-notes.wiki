@@ -13,6 +13,7 @@
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
+* [nodejs dashboard](https://github.com/FormidableLabs/nodejs-dashboard) telemetry graphs in terminal
 * [artillery.io](https://github.com/shoreditch-ops/artillery)
 * [step](http://step.exense.ch/)
 * [nightmare-har](https://www.npmjs.com/package/nightmare-har-plugin) collect har files using nightmare/electron
