@@ -1,3 +1,4 @@
+* [svelte](https://github.com/sveltejs/svelte) disappearing front-end framework
 * [replit](https://repl.it/)
 * [open source guide](https://opensource.guide/)
 * [Front-end Handbook](https://github.com/FrontendMasters/front-end-handbook)
