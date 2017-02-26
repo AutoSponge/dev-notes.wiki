@@ -88,6 +88,7 @@
 * [a11y dialog](https://github.com/edenspiekermann/a11y-dialog)
 
 # References
+- [aria matrices](http://whatsock.com/training/matrices/)
 - [cognitive accessibility gap analysis](https://w3c.github.io/coga/gap-analysis/)
 - [WHATWG (autofill)](https://html.spec.whatwg.org/#autofill)
 - [Nu validator open issue for autocomplete](https://github.com/validator/validator/issues/268)
