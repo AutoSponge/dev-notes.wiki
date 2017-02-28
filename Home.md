@@ -1,4 +1,4 @@
-* [mosaic](https://www.mosaic9.org/)
+* [mosaic](https://www.mosaic9.org/) front-end microservices
 * [svelte](https://github.com/sveltejs/svelte) disappearing front-end framework
 * [replit](https://repl.it/)
 * [open source guide](https://opensource.guide/)
