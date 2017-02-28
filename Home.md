@@ -1,3 +1,4 @@
+* [mosaic](https://www.mosaic9.org/)
 * [svelte](https://github.com/sveltejs/svelte) disappearing front-end framework
 * [replit](https://repl.it/)
 * [open source guide](https://opensource.guide/)
