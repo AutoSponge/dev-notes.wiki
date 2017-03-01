@@ -33,6 +33,7 @@
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
 # Server-side
+* [zeit/micro](https://github.com/zeit/micro)
 * [http2 in express and koa](http://ivanjov.com/running-express-koa-and-hapi-on-http-2/)
 * [streamable router middleware](https://github.com/rook2pawn/router-middleware)
 * [http2 + progressive jpg](http://calendar.perfplanet.com/2016/even-faster-images-using-http2-and-progressive-jpegs/)
