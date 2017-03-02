@@ -13,6 +13,7 @@
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
+* [optimize-js](https://github.com/nolanlawson/optimize-js)
 * [nodejs dashboard](https://github.com/FormidableLabs/nodejs-dashboard) telemetry graphs in terminal
 * [artillery.io](https://github.com/shoreditch-ops/artillery)
 * [step](http://step.exense.ch/)
