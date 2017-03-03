@@ -8,6 +8,7 @@
 * [async-co](https://github.com/131/async-co)
 * [async-throttle](https://github.com/zeit/async-throttle)
 * [async-retry](https://github.com/zeit/async-retry)
+* [async-to-gen](https://github.com/leebyron/async-to-gen)
 
 ## Promises
 * [promise-limit](https://github.com/featurist/promise-limit)
