@@ -1,3 +1,4 @@
+* [sanmitize html](https://github.com/punkave/sanitize-html)
 * [skate val](https://github.com/skatejs/val) wrapper for virtual-dom/hyperscript implementations
 * [mosaic](https://www.mosaic9.org/) front-end microservices
 * [svelte](https://github.com/sveltejs/svelte) disappearing front-end framework
