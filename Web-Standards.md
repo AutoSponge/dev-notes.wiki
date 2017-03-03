@@ -24,6 +24,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [time elements](https://github.com/github/time-elements)
 * [spec](https://github.com/w3c/webcomponents)
 * [skate](http://skate.js.org/)
 * [delite](http://ibm-js.github.io/delite/) (ibm enterprise-class UI components)
