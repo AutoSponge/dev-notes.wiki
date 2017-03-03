@@ -2,3 +2,4 @@
 - [awesome analytics](https://github.com/onurakpolat/awesome-analytics)
 - [google-autotrack](https://github.com/googleanalytics/autotrack)
 - [google data-layer helper](https://github.com/google/data-layer-helper)
+- [offline analytics](https://github.com/GoogleChrome/sw-helpers/tree/master/packages/sw-offline-google-analytics) powered by service worker
