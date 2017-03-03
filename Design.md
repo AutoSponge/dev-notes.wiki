@@ -53,6 +53,7 @@
 * [smashing mag design guide](https://www.smashingmagazine.com/style-guide/)
 
 # Icons
+* [svg icons as a service](https://icon.now.sh/)
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
