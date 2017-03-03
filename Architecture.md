@@ -33,6 +33,7 @@
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
 # Server-side
+* [zeit/next.js](https://github.com/zeit/next.js) server-rendered react apps
 * [zeit/micro](https://github.com/zeit/micro)
     * [micro-router](https://github.com/pedronauck/micro-router)
     * [micro-cluster](https://github.com/zeit/micro-cluster)
