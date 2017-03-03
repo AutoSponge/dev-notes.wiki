@@ -68,6 +68,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+* [standard labels](https://github.com/yoshuawuyts/github-standard-labels) labels for github issues
 * [release](https://github.com/zeit/release) generate changelogs
 * [peer-npm](https://github.com/noffle/peer-npm)
 * [whalebrew](https://github.com/bfirsh/whalebrew) homebrew for docker
