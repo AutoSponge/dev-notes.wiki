@@ -86,6 +86,7 @@
 * [axe webdriver](http://www.deque.com/blog/accessibility-testing-axe-webdriverjs/)
 * [screen reader survey](http://www.heydonworks.com/article/responses-to-the-screen-reader-strategy-survey)
 * [a11y dialog](https://github.com/edenspiekermann/a11y-dialog)
+* [text detection api](https://paul.kinlan.me/detecting-text-in-an-image/)
 
 # References
 - [aria matrices](http://whatsock.com/training/matrices/)
