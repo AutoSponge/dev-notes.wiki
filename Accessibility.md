@@ -57,6 +57,7 @@
 
 # Tools
 * [axe-cli](https://github.com/dequelabs/axe-cli)
+* [eslint-jsx-a11y](https://github.com/evcohen/eslint-plugin-jsx-a11y)
 * [accesslint](https://github.com/accesslint/accesslint.js) ❓ 
 * [accessible color finder](https://toolness.github.io/accessible-color-matrix/)
 * [aws polly](https://medium.com/@anaptfox/getting-started-with-amazon-polly-using-node-js-345e84dbd23d#.j3007cf3k) text to speech api
