@@ -1,3 +1,6 @@
+# Future
+* [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
+
 # Lists
 * [awesome design](https://github.com/gztchan/awesome-design)
 
