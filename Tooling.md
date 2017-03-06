@@ -253,6 +253,7 @@
 * [npm example](https://github.com/apinnecke/npm-tooling-example/blob/master/package.json)
 
 # Presentation and Demo Tools
+* [gomix](https://gomix.com/community/) full stack examples
 * [rxjs diagrams](https://github.com/philpl/rxjs-diagrams)
 * [webslides](https://github.com/jlantunez/webslides)
 * [aperture](https://github.com/wulkano/aperture.js) screen capture
