@@ -33,6 +33,7 @@
 * [collection of guides](https://www.usertesting.com/blog/2015/09/15/29-user-interface-design-resources-the-ultimate-list/?utm_source=twitter&utm_medium=social&utm_content=Edgar&utm_campaign=UI+Ultimate+Resource+List)
 
 # Frameworks
+* [propeller](https://github.com/digicorp/propeller)
 * [muuri](https://github.com/haltu/muuri) Responsive, sortable, filterable and draggable grid layouts
 * [tufte](https://edwardtufte.github.io/tufte-css/) readable typography
 * [ant-design](https://github.com/ant-design/ant-design)
