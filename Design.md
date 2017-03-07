@@ -8,6 +8,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [typography for developers](https://csswizardry.com/2017/02/typography-for-developers/)
 * [css grid](http://gridbyexample.com/examples/)
 * [styled components](https://www.smashingmagazine.com/2017/01/styled-components-enforcing-best-practices-component-based-systems/)
 * [design forms do's and don'ts](https://uxdesign.cc/design-better-forms-96fadca0f49c#.qu3zaze2z)
