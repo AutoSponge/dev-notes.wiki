@@ -3,3 +3,6 @@
 - [google-autotrack](https://github.com/googleanalytics/autotrack)
 - [google data-layer helper](https://github.com/google/data-layer-helper)
 - [offline analytics](https://github.com/GoogleChrome/sw-helpers/tree/master/packages/sw-offline-google-analytics) powered by service worker
+
+# Guides
+* [complete ga setup](https://philipwalton.com/articles/the-google-analytics-setup-i-use-on-every-site-i-build/)
