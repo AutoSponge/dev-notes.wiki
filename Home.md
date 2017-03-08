@@ -1,3 +1,5 @@
+investigate kafka, samza and log projections (event source db?)
+
 * [caporal](https://github.com/mattallty/Caporal.js) build cli apps
 * [sanmitize html](https://github.com/punkave/sanitize-html)
 * [skate val](https://github.com/skatejs/val) wrapper for virtual-dom/hyperscript implementations
