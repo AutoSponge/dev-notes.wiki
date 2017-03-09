@@ -5,6 +5,7 @@
 
 ## Service Worker
 * [twilio offline](https://www.twilio.com/blog/2017/02/send-messages-when-youre-back-online-with-service-workers-and-background-sync.html)
+* [pinterest/service worker toolbox](https://github.com/pinterest/service-workers)
 
 # Benchmarks/Comparisons
 * [stefan krause front-end frameworks](http://www.stefankrause.net/wp/?p=392)
