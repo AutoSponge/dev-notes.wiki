@@ -11,6 +11,7 @@
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 
 # Virtual element
+* [vel](https://github.com/yoshuawuyts/vel)
 * [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
 * [react-most](https://github.com/reactive-react/react-most)
 * [preact](https://github.com/developit/preact/) (react alternative)
