@@ -11,6 +11,7 @@
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 
 # Virtual element
+* [vdom-to-html](https://github.com/nthtran/vdom-to-html/) vdom -> html
 * [virtual-html](https://github.com/yoshuawuyts/virtual-html) html -> vdom
 * [vel](https://github.com/yoshuawuyts/vel)
 * [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
