@@ -1,5 +1,19 @@
 # Virtual document
-- [undom](https://github.com/developit/undom) minimalist
-- [jsdom](https://github.com/tmpvar/jsdom)
+* [undom](https://github.com/developit/undom) minimalist
+* [jsdom](https://github.com/tmpvar/jsdom)
+
+# Diffing
+* [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
+* [incremental-dom](https://github.com/google/incremental-dom) (google's dom diffing)
+* [nanomorph](https://github.com/yoshuawuyts/nanomorph) (yoshua's diffing lib)
+* [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
+* [virtual-dom](https://github.com/Matt-Esch/virtual-dom)
+* [hyperHTML](https://github.com/WebReflection/hyperHTML)
 
 # Virtual element
+* [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
+* [react-most](https://github.com/reactive-react/react-most)
+* [preact](https://github.com/developit/preact/) (react alternative)
+* [inferno](https://github.com/trueadm/inferno) (react alternative)
+* [hyperx](https://github.com/substack/hyperx) (es6 templates to hyper script)
+* [hyperapp](https://www.npmjs.com/package/hyperapp)
