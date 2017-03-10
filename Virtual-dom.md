@@ -11,6 +11,7 @@
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 
 # Virtual element
+* [base-element](https://github.com/shama/base-element)
 * [vdom-to-html](https://github.com/nthtran/vdom-to-html/) vdom -> html
 * [virtual-html](https://github.com/yoshuawuyts/virtual-html) html -> vdom
 * [vel](https://github.com/yoshuawuyts/vel)
