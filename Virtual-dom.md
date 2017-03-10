@@ -15,6 +15,7 @@
 * [vdom-to-html](https://github.com/nthtran/vdom-to-html/) vdom -> html
 * [virtual-html](https://github.com/yoshuawuyts/virtual-html) html -> vdom
 * [vel](https://github.com/yoshuawuyts/vel)
+* [hyperscript](https://github.com/hyperhype/hyperscript)
 * [bel](https://github.com/shama/bel) html from template literals
 * [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
 * [react-most](https://github.com/reactive-react/react-most)
