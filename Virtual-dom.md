@@ -9,6 +9,7 @@
 * [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
 * [virtual-dom](https://github.com/Matt-Esch/virtual-dom)
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
+* [viperHTML](https://github.com/WebReflection/viperHTML)
 
 # Virtual element
 * [base-element](https://github.com/shama/base-element)
