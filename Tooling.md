@@ -150,6 +150,7 @@
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
 # Testing Tools
+* [spok](https://github.com/thlorenz/spok) deep equal with matchers
 * [snap-shot](https://github.com/bahmutov/snap-shot) capture complex values (like DOM trees) during test
 * [roast.it](https://www.npmjs.com/package/roast.it) minimal test runner
 * [taper](https://www.npmjs.com/package/taper) tap test runner
