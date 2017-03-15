@@ -7,6 +7,9 @@
 * [awesome-json](https://github.com/jdorfman/awesome-json-datasets)
 * [mnemonist](https://yomguithereal.github.io/mnemonist) collection of data structures in js
 
+# GraphQL
+* [apollo](https://github.com/apollographql/apollo-client) graphQL clients
+
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
 
