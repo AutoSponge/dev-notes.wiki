@@ -14,6 +14,7 @@
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
 
 # Browser
+* [rxdb](https://github.com/pubkey/rxdb) db for browser based on rxjs
 * [store.js](https://github.com/marcuswestin/store.js)
 
 # Distributed
