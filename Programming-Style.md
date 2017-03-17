@@ -9,12 +9,18 @@
 * [async-throttle](https://github.com/zeit/async-throttle)
 * [async-retry](https://github.com/zeit/async-retry)
 * [async-to-gen](https://github.com/leebyron/async-to-gen)
+## Guides
+* [co patterns](http://thecodebarbarian.com/3-common-co-design-patterns)
+* [async await patterns](http://thecodebarbarian.com/common-async-await-design-patterns-in-node.js.html)
+* [csp vs. async gen](http://2ality.com/2017/03/csp-vs-async-generators.html)
+
 
 ## Promises
 * [promise-limit](https://github.com/featurist/promise-limit)
 
 # Streams
 * [syncthrough](https://github.com/mcollina/syncthrough)
+* [substack/stream handbook](https://github.com/substack/stream-handbook)
 
 # Object-oriented
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
