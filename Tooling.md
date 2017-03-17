@@ -45,6 +45,7 @@
 * [ally](https://github.com/medialize/ally.js)
 
 # Performance
+* [guetzli](https://github.com/google/guetzli) jpg compressor from google
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output for benchmarks
 * [optimize-js](https://github.com/nolanlawson/optimize-js) speed up JIT parsing
 * [boomerang](https://github.com/SOASTA/boomerang) beacon, perf monitor
