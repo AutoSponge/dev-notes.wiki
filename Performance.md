@@ -17,6 +17,7 @@
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
+* [zipkin](http://zipkin.io/) distributed tracing system
 * [fast-memoize](https://github.com/caiogondim/fast-memoize.js)
 * [optimize-js](https://github.com/nolanlawson/optimize-js)
 * [nodejs dashboard](https://github.com/FormidableLabs/nodejs-dashboard) telemetry graphs in terminal
