@@ -4,3 +4,7 @@
 - [lazy-router](https://www.npmjs.com/package/lazy-router)
 - [nanorouter](https://github.com/yoshuawuyts/nanorouter)
 - [router5](https://www.npmjs.com/package/router5)
+- [navigation](https://github.com/grahammendick/navigation)
+- [routility](https://github.com/d6u/routility)
+- [junctions](https://github.com/jamesknelson/junctions)
+- [prouter](https://github.com/rogerpadilla/prouter)
