@@ -6,6 +6,7 @@
 # Examples
 * [date pickers](http://www.webaxe.org/accessible-date-pickers/)
 * [dotjay lab](http://lab.dotjay.co.uk/) UK a11y expert's lab site
+* [react a11y](https://marcysutton.github.io/react-a11y-presentation/#/)
 
 # Frameworks
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
