@@ -8,3 +8,4 @@
 - [routility](https://github.com/d6u/routility)
 - [junctions](https://github.com/jamesknelson/junctions)
 - [prouter](https://github.com/rogerpadilla/prouter)
+- [navigo](https://github.com/krasimir/navigo)
