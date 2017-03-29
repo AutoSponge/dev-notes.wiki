@@ -49,6 +49,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [reactIDE](https://github.com/reactide/reactide) IDE for react
 * [inferno + ramda](https://medium.com/javascript-inside/introduction-to-functional-front-ends-with-inferno-side-effects-and-routing-a8b226c47b0f#.8c545zrh0)
 * ["redux in rxjs"](https://github.com/code-n-beer/juicy-red-tracker/blob/master/vue-rx/src/util/state.js)
 * [hypercycle](https://www.npmjs.com/package/hypercycle) hyperx shim for cyclejs
