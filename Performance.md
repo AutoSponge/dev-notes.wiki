@@ -3,6 +3,9 @@
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
 
+# Servers
+* [fastify](https://github.com/fastify/fastify)
+
 # Garbage Collection
 * [node-weak](https://github.com/TooTallNate/node-weak)
 
