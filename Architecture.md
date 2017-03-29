@@ -39,6 +39,7 @@
 * [localstack](https://github.com/atlassian/localstack) aws stack on your local
 
 # Server-side
+* [fastify](https://github.com/fastify/fastify)
 * [zeit/next.js](https://github.com/zeit/next.js) server-rendered react apps
 * [zeit/micro](https://github.com/zeit/micro)
     * [micro-router](https://github.com/pedronauck/micro-router)
