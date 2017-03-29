@@ -20,6 +20,7 @@
 * [ui bench](https://localvoid.github.io/uibench/)
 
 # Graphics
+* [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
