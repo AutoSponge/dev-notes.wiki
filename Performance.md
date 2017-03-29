@@ -3,6 +3,9 @@
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
 
+# Garbage Collection
+* [node-weak](https://github.com/TooTallNate/node-weak)
+
 ## Service Worker
 * [twilio offline](https://www.twilio.com/blog/2017/02/send-messages-when-youre-back-online-with-service-workers-and-background-sync.html)
 * [pinterest/service worker toolbox](https://github.com/pinterest/service-workers)
