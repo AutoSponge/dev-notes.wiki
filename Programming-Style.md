@@ -26,6 +26,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [:book:functional-light-js](https://github.com/getify/Functional-Light-JS)
 * [mitt](https://github.com/developit/mitt) functional event emitter
 * [Mostly Adequate Guide to FP](https://www.gitbook.com/book/drboolean/mostly-adequate-guide/details)
 * [intro to lenses](https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5#.w0m3ad5qe)
