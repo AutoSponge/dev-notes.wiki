@@ -257,6 +257,9 @@
 * [better-npm-run](https://github.com/benoror/better-npm-run) (abstract npm scripts)
 * [npm example](https://github.com/apinnecke/npm-tooling-example/blob/master/package.json)
 
+# documentation generators
+* [indoc](https://github.com/zlsa/indoc/)
+
 # Presentation and Demo Tools
 * [eagle](https://github.com/Zulko/eagle.js) presentation framework in vue js
 * [gomix](https://gomix.com/community/) full stack examples
