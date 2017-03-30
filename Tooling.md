@@ -1,5 +1,5 @@
 # Validators
-* [spok](https://github.com/thlorenz/spok) spec-based testing of objects
+* [spok](https://github.com/thlorenz/spok) spec-based testing of objects for TAP
 * [css, html, mobile](https://www.w3.org/developers/tools/)
 * [mobile](https://www.google.com/webmasters/tools/mobile-friendly/)
 * [structured data](https://developers.google.com/structured-data/testing-tool/)
