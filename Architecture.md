@@ -1,3 +1,6 @@
+# Examples
+* [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
+
 # A/B
 * [alephbet](https://github.com/Alephbet/alephbet)
 
