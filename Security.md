@@ -5,6 +5,9 @@
 * [security headers](https://blog.appcanary.com/2017/http-security-headers.html) article
 * [retire.js](https://retirejs.github.io/retire.js/) javascript package vulnerabilities
 
+# Tools
+* [eslint rules](https://github.com/nodesecurity/eslint-plugin-security)
+
 # Dependencies
 * [snyk](https://github.com/Snyk/snyk) security for npm packages
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript)
