@@ -4,6 +4,7 @@ investigate kafka, samza and log projections (event source db?)
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 
 # Other
+* [bash guide](https://github.com/Idnan/bash-guide)
 * [caporal](https://github.com/mattallty/Caporal.js) build cli apps
 * [sanmitize html](https://github.com/punkave/sanitize-html)
 * [skate val](https://github.com/skatejs/val) wrapper for virtual-dom/hyperscript implementations
