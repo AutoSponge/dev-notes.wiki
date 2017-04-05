@@ -26,6 +26,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [fantasy land series](http://www.tomharding.me/2017/03/03/fantas-eel-and-specification/)
 * [:book:functional-light-js](https://github.com/getify/Functional-Light-JS)
 * [mitt](https://github.com/developit/mitt) functional event emitter
 * [Mostly Adequate Guide to FP](https://www.gitbook.com/book/drboolean/mostly-adequate-guide/details)
