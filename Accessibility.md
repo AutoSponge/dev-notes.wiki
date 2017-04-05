@@ -2,6 +2,7 @@
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
+* [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
 * [date pickers](http://www.webaxe.org/accessible-date-pickers/)
