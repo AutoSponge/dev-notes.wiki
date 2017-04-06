@@ -1,3 +1,4 @@
+* [starter kit](https://github.com/AlexSapoznikov/node-alexa-starter-kit)
 * [alexa annotations](https://github.com/cameronhunter/alexa-annotations)
 * [alexa-skills-kit-js](https://github.com/amzn/alexa-skills-kit-js)
 * [npm lambda-local](https://www.npmjs.com/package/lambda-local)
