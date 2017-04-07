@@ -209,37 +209,6 @@
 # Monitoring
 * [netdata](https://github.com/firehol/netdata)
 
-# Build Tools
-* [neutrino](https://neutrino.js.org/) zero-config modern build setups
-* [happypack](https://github.com/amireh/happypack) webpack build config
-* [splittable](https://github.com/cramforce/splittable)
-* [bankai](https://github.com/yoshuawuyts/bankai) streaming assets pipeline
-* [splittable](https://github.com/cramforce/splittable)
-* [lasso](https://github.com/lasso-js/lasso)
-* [rollupify](https://github.com/nolanlawson/rollupify) rollup + babel + browserify
-* [webpack dashboard](https://github.com/FormidableLabs/webpack-dashboard)
-* [webpack analyzer](https://github.com/th0r/webpack-bundle-analyzer)
-* [webpack v2](https://gist.github.com/sokra/27b24881210b56bbaff7)
-* [webpack config](http://www.linuxenko.pro/unstuck-webpack/#/?_k=x6i6dw)
-  * [webpack-isomorphic-tools](https://github.com/halt-hammerzeit/webpack-isomorphic-tools)
-* [npm-scripts](https://github.com/npm-scripts/scripts)
-* [rollup-babel](https://github.com/rollup/rollup-plugin-babel)
-* [fusile](https://github.com/Munter/fusile) (transpile performance)
-* [postHTML](https://github.com/posthtml/posthtml) (html transformer)
-* [postcss](https://github.com/postcss/postcss) (css transpiler)
-  * [css next](http://cssnext.io/)
-  * [precss](https://github.com/jonathantneal/precss) (sass syntax)
-* [gulp best practice](http://blog.rangle.io/angular-gulp-bestpractices/)
-* [sheetify](https://github.com/stackcss/sheetify) (css modules for browserify)
-* [absurdjs](https://github.com/krasimir/absurd) (generic preprocessor in js)
-* [restyle](https://github.com/WebReflection/restyle) (css in js)
-* [jscss](https://www.npmjs.com/package/jscss) (css in js)
-* [jss](https://github.com/jsstyles/jss) (css in js)
-* [descartes](https://descartes.io/) (css in js)
-* [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
-* [blink-diff](https://github.com/yahoo/blink-diff)
-* [babel-starter-kit](https://github.com/kriasoft/babel-starter-kit) [article](https://medium.com/@tarkus/how-to-build-and-publish-es6-modules-today-with-babel-and-rollup-4426d9c7ca71)
-
 # Dev Tools
 * [blisk](https://blisk.io/) integrated browser for testing
 * [JSON-splora](https://github.com/wellsjo/JSON-Splora)
