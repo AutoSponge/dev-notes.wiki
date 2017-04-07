@@ -83,6 +83,7 @@
 * [super-socket](https://github.com/kerryjiang/SuperSocket)
 
 ## Microservices
+* [verification of distributed systems](https://github.com/CaitieM20/TheVerificationOfDistributedSystem)
 * [servify](https://github.com/MaiaVictor/servify) simple micro services
 * [hydra-express](https://github.com/flywheelsports/fwsp-hydra)
 * [studio](https://github.com/ericholiveira/studio) (framework)
