@@ -65,6 +65,7 @@
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
+* [material.io](https://material.io/)
 * [aphrodite](https://github.com/Khan/aphrodite) inline styles for react-like apps
 * [colorguard](https://github.com/SlexAxton/css-colorguard)
 * [css2less](https://www.css2less.net/)
