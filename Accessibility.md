@@ -5,6 +5,9 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [todo-list](https://inclusive-components.design/a-todo-list/)
+* [toggle-button](https://inclusive-components.design/toggle-button/)
+* [a11y-dialog](https://github.com/Munter/a11y-dialog)
 * [date pickers](http://www.webaxe.org/accessible-date-pickers/)
 * [dotjay lab](http://lab.dotjay.co.uk/) UK a11y expert's lab site
 * [react a11y](https://marcysutton.github.io/react-a11y-presentation/#/)
