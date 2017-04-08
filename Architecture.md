@@ -1,3 +1,6 @@
+# API design
+* [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
+
 # Examples
 * [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
 
