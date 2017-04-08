@@ -152,57 +152,6 @@
 * [wraith](https://github.com/BBC-News/wraith) (spider and screenshot diff)
 * [piwik example](http://piwik.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/)
 
-# Testing Tools
-* [html-looks-like](https://github.com/staltz/html-looks-like)
-* [spok](https://github.com/thlorenz/spok) deep equal with matchers
-* [snap-shot](https://github.com/bahmutov/snap-shot) capture complex values (like DOM trees) during test
-* [roast.it](https://www.npmjs.com/package/roast.it) minimal test runner
-* [taper](https://www.npmjs.com/package/taper) tap test runner
-* [eshost-cli](https://github.com/bterlson/eshost-cli) host various runtimes in parallel
-* [zora](https://github.com/lorenzofox3/zora)
-* [big list of naughty strings](https://github.com/minimaxir/big-list-of-naughty-strings)
-* [tressa](https://github.com/WebReflection/tressa) tiny test framework
-* [vanilla code coverage](https://github.com/WebReflection/vanilla-code-coverage) coverage for tressa
-* [testcafe](https://github.com/DevExpress/testcafe) e2e/browser testing
-* [css-selector-test](https://github.com/rodneyrehm/css-selector-test) unit tests for css
-* [stonemason](https://www.npmjs.com/package/stonemason) microservice stubs
-* [plato-es6](https://www.npmjs.com/package/es6-plato)
-* [horseman](https://github.com/johntitus/node-horseman) node api for phantomJS
-* [easy-fix](https://github.com/walmartlabs/easy-fix) integration testing tool
-* [zuul](https://github.com/defunctzombie/zuul) cross-browser test runner
-* [nock](https://github.com/node-nock/nock) async testing mocks
-* [nockingbird](https://github.com/plaid/nockingbird) node mocks with text files
-* [supertest](https://github.com/visionmedia/supertest) (services testing api)
-* [flow](http://flowtype.org/) (type inference checker)
-* [popper](https://github.com/pemrouz/popper) (browserstack automation)
-* [robotjs](https://github.com/octalmage/robotjs)
-* [webdrivercss](https://github.com/webdriverio/webdrivercss) (css diff)
-* [parker](https://github.com/katiefenn/parker) (css complexity)
-* [testardo](https://github.com/WebReflection/testardo) (platform test runner)
-* [ava](https://github.com/sindresorhus/ava) (parallel test runner, replace mocha, perf)
-* [grunion](https://github.com/Hypercubed/grunion) (generic parallel test runner)
-* [suman](https://github.com/ORESoftware/suman) (replace mocha, tape, ava...)
-* [testing private](https://github.com/bahmutov/describe-it)
-* [mocha promises](http://www.sitepoint.com/promises-in-javascript-unit-tests-the-definitive-guide/)
-* [argument for tape](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4)
-* [stf](https://openstf.io/) (android device testing)
-* [leche](https://github.com/box/leche) (mocha, chai, sinon extensions)
-* [testem](https://github.com/testem/testem) (agnostic test runner)
-* [the intern](https://theintern.github.io/) (testing framework)
-* [mirror mirror](https://github.com/matteofigus/mirror-mirror) (nightmare + screenshots)
-* look & feel
-  * gemini
-  * percy
-  * mogo
-  * story
-  * phantomcss
-  * huxley
-  * cactus
-  * needle
-  * csscritic
-  * quixote
-  * sikuli
-
 # HeadlessBrowsers
 * [list](https://github.com/dhamaniasad/HeadlessBrowsers)
 
