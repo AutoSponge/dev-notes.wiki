@@ -36,6 +36,7 @@
 * [babel-preset-env](https://github.com/babel/babel-preset-env) dynamic preset loader
 
 # Bootstrappers
+* [next](https://github.com/zeit/next.js) server-rendered react
 * [jyt](https://github.com/NYTimes/kyt) babel + jest + webpack
 * [brunch](http://brunch.io/skeletons)
 * [create react app](https://github.com/tuchk4/awesome-create-react-app)
