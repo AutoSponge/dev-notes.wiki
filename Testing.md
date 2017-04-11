@@ -1,6 +1,9 @@
 # Guides
 * [tested curl](https://glebbahmutov.com/blog/tested-curl/)
 
+# Data Generators
+* [fony](https://github.com/captainsafia/fony)
+
 # Testing Tools
 * [html-looks-like](https://github.com/staltz/html-looks-like)
 * [spok](https://github.com/thlorenz/spok) deep equal with matchers
