@@ -1,9 +1,6 @@
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
-# Streams!!!!
-* [hyperquest](https://github.com/substack/hyperquest)
-
 # RPC
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 
