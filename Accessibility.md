@@ -17,6 +17,9 @@
 # Frameworks
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
+# Reference
+* [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
+
 # Guides
 * [aria-current](http://tink.uk/using-the-aria-current-attribute/)
 * 📹 [a11y cast audit](https://youtu.be/cOmehxAU_4s?list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g)
