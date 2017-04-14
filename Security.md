@@ -10,6 +10,7 @@
 
 # Tools
 * [eslint rules](https://github.com/nodesecurity/eslint-plugin-security)
+* [jose](https://github.com/square/js-jose) Web Crypto (JWT, JWE, JWS)
 
 # Dependencies
 * [snyk](https://github.com/Snyk/snyk) security for npm packages
