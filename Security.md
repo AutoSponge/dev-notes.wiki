@@ -5,6 +5,9 @@
 * [security headers](https://blog.appcanary.com/2017/http-security-headers.html) article
 * [retire.js](https://retirejs.github.io/retire.js/) javascript package vulnerabilities
 
+# Container
+* [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
+
 # Tools
 * [eslint rules](https://github.com/nodesecurity/eslint-plugin-security)
 
