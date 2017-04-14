@@ -5,6 +5,7 @@
 * [optimize for google pagespeed](https://moz.com/blog/how-to-achieve-100100-with-the-google-page-speed-test-tool)
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
+* [cluster express](http://stackabuse.com/setting-up-a-node-js-cluster/)
 
 # Servers
 * [fastify](https://github.com/fastify/fastify)
@@ -30,6 +31,8 @@
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
+* [seige](https://github.com/JoeDog/siege) request benchmarking
+* [autocannon](https://github.com/mcollina/autocannon) request benchmarking
 * [zipkin](http://zipkin.io/) distributed tracing system
 * [fast-memoize](https://github.com/caiogondim/fast-memoize.js)
 * [optimize-js](https://github.com/nolanlawson/optimize-js)
