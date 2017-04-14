@@ -67,6 +67,7 @@
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
+* [crossfilter](https://github.com/crossfilter/crossfilter) data filtering and grouping
 * [material.io](https://material.io/)
 * [aphrodite](https://github.com/Khan/aphrodite) inline styles for react-like apps
 * [colorguard](https://github.com/SlexAxton/css-colorguard)
