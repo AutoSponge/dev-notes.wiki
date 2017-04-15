@@ -9,6 +9,7 @@
 
 # GraphQL
 * [apollo](https://github.com/apollographql/apollo-client) graphQL clients
+* [create graphql](https://github.com/tmeasday/create-graphql-server) codegen
 
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
