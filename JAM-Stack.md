@@ -5,3 +5,4 @@
 * [neutrino](https://github.com/mozilla-neutrino/neutrino-dev) Create and build modern JavaScript applications
 * [browsersync-recipes](https://github.com/Browsersync/recipes)
 * [http-server](https://www.npmjs.com/package/http-server) static server
+* [webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server)
