@@ -25,6 +25,7 @@
 # Graph
 * [jseg](https://github.com/brandonbloom/jseg)
 * [graph with topological sort](https://github.com/datavis-tech/graph-data-structure)
+* [graflow](https://github.com/pmros/graflow) streams as a graph structure
 
 # JSON
 * [json browse](https://github.com/jorilallo/jsonbrowse)
