@@ -10,3 +10,7 @@
 * [virtual-dom-starter-hmr](https://github.com/substack/virtual-dom-starter-hmr)
 * [jspm-server](https://www.npmjs.com/package/jspm-server) jspm hot-reload
 * [jspm-dev-server](https://www.npmjs.com/package/jspm-dev-server) jspm hot-reload h2
+* [pundle](https://github.com/motion/pundle) bundler with hot-reload
+* [live-server](https://github.com/tapio/live-server)
+* [browser-refresh](https://github.com/patrick-steele-idem/browser-refresh)
+* [livereload](https://github.com/livereload/LiveReload)
