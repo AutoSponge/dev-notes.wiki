@@ -14,3 +14,4 @@
 * [live-server](https://github.com/tapio/live-server)
 * [browser-refresh](https://github.com/patrick-steele-idem/browser-refresh)
 * [livereload](https://github.com/livereload/LiveReload)
+* [atom-live-server](https://atom.io/packages/atom-live-server) atom IDE plugin
