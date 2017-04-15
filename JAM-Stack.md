@@ -1,3 +1,7 @@
 # Servers
 * [kyt](https://github.com/NYTimes/kyt) Build, test and run advanced apps with kyt
 * [budo](https://www.npmjs.com/package/budo) browserify development server
+* [next](https://github.com/zeit/next.js) server-rendered React apps
+* [neutrino](https://github.com/mozilla-neutrino/neutrino-dev) Create and build modern JavaScript applications
+* [browsersync-recipes](https://github.com/Browsersync/recipes)
+* [http-server](https://www.npmjs.com/package/http-server) static server
