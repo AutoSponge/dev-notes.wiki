@@ -8,3 +8,5 @@
 * [webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server)
 * [lite-server](https://github.com/johnpapa/lite-server) development server wrapping browsersync
 * [virtual-dom-starter-hmr](https://github.com/substack/virtual-dom-starter-hmr)
+* [jspm-server](https://www.npmjs.com/package/jspm-server) jspm hot-reload
+* [jspm-dev-server](https://www.npmjs.com/package/jspm-dev-server) jspm hot-reload h2
