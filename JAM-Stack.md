@@ -15,7 +15,7 @@
 * [livereload](https://github.com/livereload/LiveReload)
 * [atom-live-server](https://atom.io/packages/atom-live-server) atom IDE plugin
 * [glitch.com](https://glitch.com/) online dev server
-* [brunch](https://www.npmjs.com/package/brunch)
+* [brunch](http://brunch.io/skeletons)
 
 # Static Builders
 * [spike](https://github.com/static-dev/spike) webpack-based
