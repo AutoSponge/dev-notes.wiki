@@ -7,3 +7,4 @@
 * [http-server](https://www.npmjs.com/package/http-server) static server
 * [webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server)
 * [lite-server](https://github.com/johnpapa/lite-server) development server wrapping browsersync
+* [virtual-dom-starter-hmr](https://github.com/substack/virtual-dom-starter-hmr)
