@@ -16,6 +16,9 @@
 * [atom-live-server](https://atom.io/packages/atom-live-server) atom IDE plugin
 * [glitch.com](https://glitch.com/) online dev server
 * [brunch](https://www.npmjs.com/package/brunch)
+
+# Static Builders
+* [spike](https://github.com/static-dev/spike) webpack-based
 * [phenomic](https://www.npmjs.com/package/phenomic) React + webpack static site generator
 
 # Bundlers
