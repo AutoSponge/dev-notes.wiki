@@ -56,6 +56,7 @@
 * [iterall](https://github.com/leebyron/iterall)
 
 # Algorithm
+* [elasticlunr](http://elasticlunr.com/) full-text search in browser
 * [samples](https://github.com/kahneraja/algorithm-samples)
 * [fuse.js](https://github.com/krisk/Fuse) fuzzy search
 
