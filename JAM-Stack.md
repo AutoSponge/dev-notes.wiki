@@ -16,6 +16,7 @@
 * [atom-live-server](https://atom.io/packages/atom-live-server) atom IDE plugin
 * [glitch.com](https://glitch.com/) online dev server
 * [brunch](http://brunch.io/skeletons)
+* [rapscallion](https://github.com/FormidableLabs/rapscallion) streaming React server
 
 # Static Builders
 * [spike](https://github.com/static-dev/spike) webpack-based
