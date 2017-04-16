@@ -1,3 +1,4 @@
+* [ci-watch](https://github.com/juliangruber/ci-watch) stream ci status (travis) to console
 * [webpack-blocks](https://github.com/andywer/webpack-blocks)
 * [neutrino](https://neutrino.js.org/) zero-config modern build setups
 * [happypack](https://github.com/amireh/happypack) webpack build config
