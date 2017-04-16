@@ -17,6 +17,7 @@
 * [glitch.com](https://glitch.com/) online dev server
 * [brunch](http://brunch.io/skeletons)
 * [rapscallion](https://github.com/FormidableLabs/rapscallion) streaming React server
+* [bankai](https://github.com/yoshuawuyts/bankai) browserify wrapper
 
 # Static Builders
 * [spike](https://github.com/static-dev/spike) webpack-based
