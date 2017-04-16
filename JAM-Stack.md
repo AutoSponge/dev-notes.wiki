@@ -1,3 +1,12 @@
+1. SSR required?
+1. Re-render required?
+1. Additional DOM-scripting?
+1. Favorite build tool/pipeline?
+1. HMR required?
+1. Preferred template syntax
+1. Preferred state management
+
+
 # Servers
 * [kyt](https://github.com/NYTimes/kyt) Build, test and run advanced apps
 * [budo](https://www.npmjs.com/package/budo) browserify development server
