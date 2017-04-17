@@ -70,6 +70,7 @@
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
+* [specificity](https://github.com/Munter/specificity) calculate css selector specificity
 * [griddy](http://www.griddy.io/) css grid 
 * [crossfilter](https://github.com/crossfilter/crossfilter) data filtering and grouping
 * [material.io](https://material.io/)
