@@ -14,6 +14,7 @@
 
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
+* [ethFP](https://github.com/MaiaVictor/EthFP) etherium lightweight FP-style
 
 # Browser
 * [rxdb](https://github.com/pubkey/rxdb) db for browser based on rxjs
