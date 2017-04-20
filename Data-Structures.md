@@ -11,6 +11,7 @@
 * [apollo](https://github.com/apollographql/apollo-client) graphQL clients
 * [create graphql](https://github.com/tmeasday/create-graphql-server) codegen
 * [graphql reference app](https://github.com/graphql/graphql-js)
+* [graphql docs](https://github.com/gjtorikian/graphql-docs) generate docs from schema
 
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
