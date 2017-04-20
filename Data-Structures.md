@@ -29,6 +29,7 @@
 * [graflow](https://github.com/pmros/graflow) streams as a graph structure
 
 # JSON
+* [json editor](https://github.com/jdorn/json-editor) schema-based WYSIWYG editor
 * [json browse](https://github.com/jorilallo/jsonbrowse)
 * [stream json example](https://jsbin.com/kacami/quiet/edit?html,css,js,output)
 * [redisfire](https://github.com/althjs/redisfire)
