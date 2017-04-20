@@ -47,6 +47,9 @@
 # AWS'ish
 * [localstack](https://github.com/atlassian/localstack) aws stack on your local
 
+# SSR
+* [ssr vs csr](https://medium.com/walmartlabs/the-benefits-of-server-side-rendering-over-client-side-rendering-5d07ff2cefe8)
+
 # Server-side
 * [fastify](https://github.com/fastify/fastify)
 * [zeit/next.js](https://github.com/zeit/next.js) server-rendered react apps
