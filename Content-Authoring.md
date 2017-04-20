@@ -7,6 +7,7 @@
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 
 # Tools
+- [smartypants](https://www.npmjs.com/package/smartypants) fixes html entities in markup
 - [paragrabbr](http://paragrabbr.heydonworks.com/)
 - [content clarifier](http://ageandability.com/2016/09/21/simplifying-content-for-people-with-cognitive-disabilities/)
 - [breakdance](https://github.com/breakdance/breakdance) HTML to markdown converter
