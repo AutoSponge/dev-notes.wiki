@@ -8,6 +8,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [semantic vs atomic](https://dev.to/adambsilver/the-problem-with-atomiccss)
 * [typography for developers](https://csswizardry.com/2017/02/typography-for-developers/)
 * [css grid](http://gridbyexample.com/examples/)
 * [styled components](https://www.smashingmagazine.com/2017/01/styled-components-enforcing-best-practices-component-based-systems/)
