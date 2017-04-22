@@ -44,6 +44,7 @@ jspm
 
 # Render
 - [f(time)](http://blog.thomasbelin.fr/talks/cycleconf-ui-function-time)
+- [why react](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome)
 
 # CSS
 
