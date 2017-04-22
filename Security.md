@@ -36,6 +36,7 @@
 
 #CSRF
 * [using same-site cookie](https://medium.com/node-security/cross-site-request-forgery-mitigation-for-express-js-apps-made-easy-using-the-same-site-cookie-flag-e19ee7d5b513#.n08fv6nk5)
+* [defense against CSRF](https://dev.to/rtfeldman/defense-against-the-dark-arts-csrf-attacks)
 
 # Express
 * [csurf](https://www.npmjs.com/package/csurf) CRSF protection
