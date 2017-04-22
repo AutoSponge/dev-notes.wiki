@@ -120,6 +120,7 @@
 * [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
+* [labels](https://github.com/dwyl/labels) copy issue labels across github repos
 * [runjs](https://github.com/pawelgalazka/runjs)
 * [gh wiki with pr](http://www.growingwiththeweb.com/2016/07/enabling-pull-requests-on-github-wikis.html)
 * [packal](http://www.packal.org/) (alfred workflows)
