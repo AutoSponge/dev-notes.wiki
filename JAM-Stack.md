@@ -43,6 +43,7 @@ babel
 jspm
 
 # Render
+- [f(time)](http://blog.thomasbelin.fr/talks/cycleconf-ui-function-time)
 
 # CSS
 
