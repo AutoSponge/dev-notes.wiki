@@ -9,6 +9,8 @@
 * [async-throttle](https://github.com/zeit/async-throttle)
 * [async-retry](https://github.com/zeit/async-retry)
 * [async-to-gen](https://github.com/leebyron/async-to-gen)
+* [awaiting](https://github.com/hunterloftis/awaiting) utilities for async/await pattern
+
 ## Guides
 * [co patterns](http://thecodebarbarian.com/3-common-co-design-patterns)
 * [async await patterns](http://thecodebarbarian.com/common-async-await-design-patterns-in-node.js.html)
