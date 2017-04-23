@@ -8,6 +8,7 @@
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [browser-monkey](https://github.com/featurist/browser-monkey) DOM testing assertion lib
 * [html-looks-like](https://github.com/staltz/html-looks-like)
 * [spok](https://github.com/thlorenz/spok) deep equal with matchers
 * [snap-shot](https://github.com/bahmutov/snap-shot) capture complex values (like DOM trees) during test
