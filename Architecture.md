@@ -6,6 +6,7 @@
 
 # Examples
 * [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
+* [realworld express](https://github.com/gothinkster/node-express-realworld-example-app)
 
 # A/B
 * [alephbet](https://github.com/Alephbet/alephbet)
