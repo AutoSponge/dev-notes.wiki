@@ -1,6 +1,9 @@
 # Tools
 - [hyperid](https://github.com/mcollina/hyperid)
 
+# Examples
+- [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
+
 # benchmarker
 - [esbench](https://esbench.com/)
 
