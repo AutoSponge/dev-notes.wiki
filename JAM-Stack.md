@@ -5,7 +5,7 @@
 1. HMR required?
 1. Preferred template syntax
 1. Preferred state management
-
+1. PWA?
 
 # Servers
 * [bedrock](https://tilomitra.github.io/bedrock/) sails + webpack + react
@@ -46,6 +46,9 @@ jspm
 # Render
 - [f(time)](http://blog.thomasbelin.fr/talks/cycleconf-ui-function-time)
 - [why react](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome)
+
+# PWA
+- [webpack pwa](https://github.com/webpack/webpack-pwa) app-shell or page-shell
 
 # CSS
 
