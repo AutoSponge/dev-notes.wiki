@@ -4,6 +4,9 @@
 # Examples
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
 
+# Multi-threading
+* [crypto-async](https://github.com/ronomon/crypto-async)
+
 # benchmarker
 - [esbench](https://esbench.com/)
 
