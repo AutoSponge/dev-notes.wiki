@@ -1,3 +1,4 @@
+* [lint-staged](https://github.com/okonet/lint-staged) lint git staged files
 * [disc](https://github.com/yoshuawuyts/disc) display deps of browserify module
 * [ci-watch](https://github.com/juliangruber/ci-watch) stream ci status (travis) to console
 * [webpack-blocks](https://github.com/andywer/webpack-blocks)
