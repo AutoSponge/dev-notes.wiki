@@ -1,3 +1,4 @@
+* [disc](https://github.com/yoshuawuyts/disc) display deps of browserify module
 * [ci-watch](https://github.com/juliangruber/ci-watch) stream ci status (travis) to console
 * [webpack-blocks](https://github.com/andywer/webpack-blocks)
 * [neutrino](https://neutrino.js.org/) zero-config modern build setups
