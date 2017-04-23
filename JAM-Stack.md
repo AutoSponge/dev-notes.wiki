@@ -49,6 +49,9 @@ jspm
 
 # PWA
 - [webpack pwa](https://github.com/webpack/webpack-pwa) app-shell or page-shell
+- [intro](https://developers.google.com/web/progressive-web-apps/)
+- [beginner guide](https://www.smashingmagazine.com/2016/08/a-beginners-guide-to-progressive-web-apps/)
+- [pwa.rocks](https://pwa.rocks/) examples
 
 # CSS
 
