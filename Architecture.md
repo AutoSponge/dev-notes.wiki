@@ -3,6 +3,7 @@
 
 # RPC
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
+* [JSON-RPC](https://github.com/qaap/rpc-websockets)
 
 # Examples
 * [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
