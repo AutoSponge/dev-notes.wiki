@@ -133,6 +133,7 @@
 * [phoenix](https://github.com/kasper/phoenix) mac osx scripting
 
 # Debugging
+* [chrome remote debugging](https://github.com/cyrus-and/chrome-remote-interface)
 * [requestbin](https://requestb.in/)
 * [nodejs devtools](https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools)
 * [debugger.html](https://github.com/devtools-html/debugger.html)
