@@ -24,6 +24,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [v1 polyfill](https://github.com/WebReflection/document-register-element)
 * [time elements](https://github.com/github/time-elements)
 * [spec](https://github.com/w3c/webcomponents)
 * [skate](http://skate.js.org/)
