@@ -1,3 +1,6 @@
+# Tools
+- [hyperid](https://github.com/mcollina/hyperid)
+
 # benchmarker
 - [esbench](https://esbench.com/)
 
