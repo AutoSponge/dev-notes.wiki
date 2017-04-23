@@ -1,3 +1,4 @@
+* [boilerplate](http://www.boilrplate.com/)
 * [express-babel](https://github.com/vmasto/express-babel)
 * [streama](https://github.com/dularion/streama) self-hosted netflix
 * [simpl](https://github.com/samdutton/simpl) simple examples of HTML, CSS, JS
