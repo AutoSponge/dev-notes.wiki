@@ -3,3 +3,4 @@
 * [hyperform](https://hyperform.js.org/) HTML5 compliant validation
 * [LGTM](https://github.com/square/lgtm) promise-based object validation
 * [structure](https://github.com/talyssonoc/structure)
+* [hyperform](https://hyperform.js.org/) html5 form validation polyfill
