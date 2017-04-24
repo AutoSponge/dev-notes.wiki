@@ -8,6 +8,7 @@
 * [const.io](https://github.com/const-io) constants
 
 # HTML, CSS, JS, DOM
+* [pup](https://github.com/ericchiang/pup) parsing HTML at the command line
 * [whatwg specs](https://spec.whatwg.org/)
   * [html](https://html.spec.whatwg.org/)
   * [js](https://javascript.spec.whatwg.org/)
