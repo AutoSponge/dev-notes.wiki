@@ -7,6 +7,7 @@
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 
 # Tools
+- [eme](https://github.com/egoist/eme) markdown editor
 - [wooorm](https://github.com/wooorm) basically anything this user makes
 - [marky-markdown](https://revin.github.io/marky-markdown/) markdown previewer
 - [smartypants](https://www.npmjs.com/package/smartypants) fixes html entities in markup
