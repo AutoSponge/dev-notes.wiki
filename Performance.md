@@ -26,6 +26,7 @@
 * [fetch-inject](https://github.com/jhabdas/fetch-inject)
 
 ## Service Worker
+* [service mocker](https://github.com/service-mocker/service-mocker) mock services inside service worker
 * [swivel](https://github.com/bevacqua/swivel) pass messages between page and service worker
 * [dynamic service worker](https://github.com/NascHQ/dsw) pwa helper
 * [twilio offline](https://www.twilio.com/blog/2017/02/send-messages-when-youre-back-online-with-service-workers-and-background-sync.html)
