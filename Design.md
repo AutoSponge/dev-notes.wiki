@@ -55,6 +55,7 @@
 * [tacit](https://github.com/yegor256/tacit) (classless)
 * [post future animations](http://jxnblk.com/vhs/)
 * [material design](https://github.com/google/material-design-lite)
+  * [material components web](https://github.com/material-components/material-components-web)
   * [movement](https://www.google.com/design/spec/motion/movement.html)
   * [materialup](http://www.materialup.com/) (material design gallery)
   * [materialize](https://github.com/Dogfalo/materialize)
