@@ -1,3 +1,4 @@
+* [preact-starter](https://github.com/lukeed/preact-starter) preact + webpack2
 * [boilerplate](http://www.boilrplate.com/)
 * [express-babel](https://github.com/vmasto/express-babel)
 * [streama](https://github.com/dularion/streama) self-hosted netflix
