@@ -78,3 +78,6 @@
 
 # Searching
 * [faltu](https://github.com/moinism/faltu)
+
+# ORM
+* [redbridge](https://www.npmjs.com/package/rebridge) obj -> redis 
