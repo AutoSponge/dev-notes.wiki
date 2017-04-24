@@ -75,3 +75,6 @@
 
 # Reporting
 * [redash](https://github.com/getredash/redash) Connect to any data source, easily visualize and share your data.
+
+# Searching
+* [faltu](https://github.com/moinism/faltu)
