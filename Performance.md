@@ -3,6 +3,7 @@
 
 # Examples
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
+- [newline json streaming](https://jakearchibald.com/2016/fun-hacks-faster-content/)
 
 # Multi-threading
 * [crypto-async](https://github.com/ronomon/crypto-async)
