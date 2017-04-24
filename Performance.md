@@ -61,3 +61,6 @@
 * [nanobench](https://github.com/mafintosh/nanobench) TAP-like output
 * [appmetrics](https://github.com/ebidel/appmetrics.js) collect timing info and send to google analytics
 * [os-utils](https://github.com/oscmejia/os-utils) perf metrics for node.js
+
+# Native interface
+* [fastcall](https://github.com/cmake-js/fastcall) call C fns
