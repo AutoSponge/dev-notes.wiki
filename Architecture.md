@@ -4,6 +4,7 @@
 # RPC
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
+* [hemera](https://hemerajs.github.io/hemera-site/) microservices built on nats
 
 # Examples
 * [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
