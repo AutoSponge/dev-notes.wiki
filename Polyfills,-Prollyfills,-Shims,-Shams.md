@@ -1,5 +1,5 @@
 * [polyfill strategy](https://philipwalton.com/articles/loading-polyfills-only-when-needed/)
-
+* [document-promises](https://github.com/jonathantneal/document-promises)
 * [json (es7)](https://github.com/Kikobeats/json-future)
 * [isomorphic fetch](https://www.npmjs.com/package/isomorphic-fetch)
 * [http](https://github.com/mzabriskie/axios) (universal, promise-based)
