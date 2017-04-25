@@ -19,6 +19,7 @@
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
 # Reference
+* [screen-reader punctuation](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/)
 * [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
 
 # Guides
