@@ -10,6 +10,7 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* [tamper-chrome](https://github.com/google/tamperchrome) extension for manipulating requests
 * [eslint rules](https://github.com/nodesecurity/eslint-plugin-security)
 * [jose](https://github.com/square/js-jose) Web Crypto (JWT, JWE, JWS)
 
