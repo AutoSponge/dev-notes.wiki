@@ -5,6 +5,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [a11y-menu-button](https://github.com/Heydon/inclusive-menu-button)
 * [IBM-va11y](https://github.com/IBMa/Va11yS)
 * [sweet alert](https://limonte.github.io/sweetalert2/)
 * [todo-list](https://inclusive-components.design/a-todo-list/)
