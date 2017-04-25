@@ -47,6 +47,7 @@ jspm
 - [f(time)](http://blog.thomasbelin.fr/talks/cycleconf-ui-function-time)
 - [why react](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome)
 - [ssr shootout](https://hackernoon.com/server-side-rendering-shootout-with-marko-preact-rax-react-and-vue-25e1ae17800f)
+- [pelo](https://github.com/shuhei/pelo) ssr for template literals
 
 # PWA
 - [webpack pwa](https://github.com/webpack/webpack-pwa) app-shell or page-shell
