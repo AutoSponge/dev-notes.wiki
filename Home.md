@@ -1,8 +1,5 @@
 investigate kafka, samza and log projections (event source db?)
 
-# virtual dom
-* [hyperHTML](https://github.com/WebReflection/hyperHTML)
-
 # Modules
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
 
