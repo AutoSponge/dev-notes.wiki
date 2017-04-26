@@ -7,6 +7,9 @@
 # Universal Data
 * [const.io](https://github.com/const-io) constants
 
+# FileAPI
+* [FileAPI](https://github.com/mailru/FileAPI) utilities
+
 # HTML, CSS, JS, DOM
 * [pup](https://github.com/ericchiang/pup) parsing HTML at the command line
 * [whatwg specs](https://spec.whatwg.org/)
