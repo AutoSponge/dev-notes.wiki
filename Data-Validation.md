@@ -4,3 +4,4 @@
 * [LGTM](https://github.com/square/lgtm) promise-based object validation
 * [structure](https://github.com/talyssonoc/structure)
 * [hyperform](https://hyperform.js.org/) html5 form validation polyfill
+* [api blueprint boilerplate](https://github.com/jsynowiec/api-blueprint-boilerplate)
