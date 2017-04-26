@@ -37,7 +37,7 @@
 # CSP
 * [csp on spa](https://corner.squareup.com/2016/05/content-security-policy-single-page-app.html)
 
-#CSRF
+# CSRF
 * [using same-site cookie](https://medium.com/node-security/cross-site-request-forgery-mitigation-for-express-js-apps-made-easy-using-the-same-site-cookie-flag-e19ee7d5b513#.n08fv6nk5)
 * [defense against CSRF](https://dev.to/rtfeldman/defense-against-the-dark-arts-csrf-attacks)
 
