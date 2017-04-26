@@ -64,3 +64,6 @@ jspm
 
 # Guides
 * [js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch)
+
+# virtual dom
+* [hyperHTML](https://github.com/WebReflection/hyperHTML)
