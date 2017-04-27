@@ -3,12 +3,13 @@
 
 # Data Generators
 * [fony](https://github.com/captainsafia/fony)
-* [test-check](https://github.com/leebyron/testcheck-js) Generative testing for JavaScript
 
 # Automation/scripting
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [test-check](https://github.com/leebyron/testcheck-js) Generative testing for JavaScript
+* [assert-match](https://github.com/rmdm/assert-match) assert with matchers
 * [browser-monkey](https://github.com/featurist/browser-monkey) DOM testing assertion lib
 * [html-looks-like](https://github.com/staltz/html-looks-like)
 * [spok](https://github.com/thlorenz/spok) deep equal with matchers
