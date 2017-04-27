@@ -5,6 +5,7 @@
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
 * [hemera](https://hemerajs.github.io/hemera-site/) microservices built on nats
+* [grpc example](https://spatialos.improbable.io/games/grpc-web-moving-past-restjson-towards-type-safe-web-apis)
 
 # Examples
 * [flows.nodered](http://flows.nodered.org/) flows and nodes for node-red
