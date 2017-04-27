@@ -35,6 +35,7 @@
 * [regexp dos attack](https://snyk.io/blog/redos-and-catastrophic-backtracking/)
 
 # CSP
+* [referrer-policy](https://scotthelme.co.uk/a-new-security-header-referrer-policy/)
 * [csp on spa](https://corner.squareup.com/2016/05/content-security-policy-single-page-app.html)
 
 # CSRF
