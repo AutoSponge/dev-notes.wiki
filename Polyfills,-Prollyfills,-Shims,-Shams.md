@@ -1,3 +1,4 @@
+* [flexbugs](https://github.com/philipwalton/flexbugs) community curated fixes for flexbox issues
 * [polyfill strategy](https://philipwalton.com/articles/loading-polyfills-only-when-needed/)
 * [document-promises](https://github.com/jonathantneal/document-promises)
 * [json (es7)](https://github.com/Kikobeats/json-future)
