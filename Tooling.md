@@ -14,6 +14,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Utilities
+* [stmux](https://github.com/rse/stmux) terminal mux for node
 * [pnpm](https://github.com/pnpm/pnpm) fast, local, cached npm install
 * [httplab](https://github.com/gchaincl/httplab) send and edit http request/responses
 * [have-it](https://github.com/bahmutov/have-it) get local copies instead of npm install
