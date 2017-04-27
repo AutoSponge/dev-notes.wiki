@@ -54,6 +54,7 @@ jspm
 - [intro](https://developers.google.com/web/progressive-web-apps/)
 - [beginner guide](https://www.smashingmagazine.com/2016/08/a-beginners-guide-to-progressive-web-apps/)
 - [pwa.rocks](https://pwa.rocks/) examples
+- [Hacker News PWA Showdown](https://github.com/tastejs/hacker-news-pwas)
 
 # CSS
 
