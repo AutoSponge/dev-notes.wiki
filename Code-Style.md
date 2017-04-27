@@ -7,6 +7,7 @@
 
 # Smells
 * [code smells](https://blog.codinghorror.com/code-smells/)
+* [clean code js](https://github.com/ryanmcdermott/clean-code-javascript)
 
 # Guides
 * [clean-code js](https://github.com/ryanmcdermott/clean-code-javascript) wtf's per minute
