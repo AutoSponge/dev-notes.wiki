@@ -1,3 +1,6 @@
+# Examples
+* [tree-shaking](https://github.com/thelgevold/tree-shaking)
+
 # Validators
 * [spok](https://github.com/thlorenz/spok) spec-based testing of objects for TAP
 * [css, html, mobile](https://www.w3.org/developers/tools/)
