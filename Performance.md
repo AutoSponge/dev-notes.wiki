@@ -7,6 +7,7 @@
 # Streaming JSON
 * [oboe.js](https://github.com/jimhigson/oboe.js/) (built using [clarinet](https://github.com/dscape/clarinet))
 * [nano-json-stream-parser](https://github.com/MaiaVictor/nano-json-stream-parser)
+* [jsonparser](https://github.com/creationix/jsonparse)
 
 # Examples
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
