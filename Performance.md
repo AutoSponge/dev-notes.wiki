@@ -1,6 +1,10 @@
 # Tools
 - [hyperid](https://github.com/mcollina/hyperid)
 
+# Streaming JSON
+* [oboe.js](https://github.com/jimhigson/oboe.js/)
+* [nano-json-stream-parser](https://github.com/MaiaVictor/nano-json-stream-parser)
+
 # Examples
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
 - [newline json streaming](https://jakearchibald.com/2016/fun-hacks-faster-content/)
