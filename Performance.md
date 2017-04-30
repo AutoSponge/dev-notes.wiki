@@ -1,3 +1,6 @@
+# V8 optimizations
+* [fast properties](https://github.com/sindresorhus/to-fast-properties)
+
 # Tools
 - [hyperid](https://github.com/mcollina/hyperid)
 
