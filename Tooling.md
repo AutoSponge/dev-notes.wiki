@@ -17,6 +17,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Utilities
+* [pkg](https://github.com/zeit/pkg) create executable from node app
 * [stmux](https://github.com/rse/stmux) terminal mux for node
 * [pnpm](https://github.com/pnpm/pnpm) fast, local, cached npm install
 * [httplab](https://github.com/gchaincl/httplab) send and edit http request/responses
