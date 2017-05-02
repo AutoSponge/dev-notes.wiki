@@ -3,6 +3,7 @@
 
 # Tools
 - [hyperid](https://github.com/mcollina/hyperid)
+- [speedracer](https://github.com/ngryman/speedracer)
 
 # Streaming JSON
 * [oboe.js](https://github.com/jimhigson/oboe.js/) (built using [clarinet](https://github.com/dscape/clarinet))
