@@ -1,6 +1,9 @@
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
+# JSON-Pure API (aka Web API)
+- [JSON-Pure](https://mmikowski.github.io/json-pure/)
+
 # RPC
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
