@@ -11,6 +11,8 @@
 * [jsonparser](https://github.com/creationix/jsonparse)
 
 # Examples
+- [socket perf benchmarks](http://drewww.github.io/socket.io-benchmarking/)
+- [1m socket connections](http://blog.caustik.com/2012/08/19/node-js-w1m-concurrent-connections/)
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
 - [newline json streaming](https://jakearchibald.com/2016/fun-hacks-faster-content/)
 - [PRPL](https://developers.google.com/web/fundamentals/performance/prpl-pattern/) pattern for pwas
