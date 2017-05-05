@@ -10,6 +10,9 @@
 # FileAPI
 * [FileAPI](https://github.com/mailru/FileAPI) utilities
 
+# Forms
+* [ppk on native validations](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
+
 # HTML, CSS, JS, DOM
 * [pup](https://github.com/ericchiang/pup) parsing HTML at the command line
 * [whatwg specs](https://spec.whatwg.org/)
