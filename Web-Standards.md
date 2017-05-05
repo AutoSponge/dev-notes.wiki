@@ -28,6 +28,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [building modern components](https://medium.com/@senthil_hi/building-a-ui-component-in-2017-and-beyond-1f6d5c4d464)
 * [register element polyfill](https://github.com/WebReflection/document-register-element)
 * [time elements](https://github.com/github/time-elements)
 * [spec](https://github.com/w3c/webcomponents)
