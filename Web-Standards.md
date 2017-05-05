@@ -31,6 +31,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [predix](https://github.com/PredixDev/predix-seed) GE charting UI for iot
 * [building modern components](https://medium.com/@senthil_hi/building-a-ui-component-in-2017-and-beyond-1f6d5c4d464)
 * [register element polyfill](https://github.com/WebReflection/document-register-element)
 * [time elements](https://github.com/github/time-elements)
