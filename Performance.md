@@ -2,6 +2,7 @@
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
 
 # Tools
+- [wrk](https://github.com/wg/wrk) http testing tool
 - [hyperid](https://github.com/mcollina/hyperid)
 - [speedracer](https://github.com/ngryman/speedracer)
 
@@ -11,6 +12,7 @@
 * [jsonparser](https://github.com/creationix/jsonparse)
 
 # Examples
+- [frameworks-bench](https://github.com/hbakhtiyor/node-frameworks-benchmark) benchmark frameworks with wrk
 - [socket perf benchmarks](http://drewww.github.io/socket.io-benchmarking/)
 - [1m socket connections](http://blog.caustik.com/2012/08/19/node-js-w1m-concurrent-connections/)
 - [unordered array remove](https://github.com/mafintosh/unordered-array-remove)
