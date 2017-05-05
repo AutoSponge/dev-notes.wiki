@@ -5,6 +5,7 @@
 * [LogicJS](https://github.com/mcsoto/LogicJS)
 
 # Async
+* [async/await lessons](https://egghead.io/courses/asynchronous-javascript-with-async-await)
 * [async-co](https://github.com/131/async-co)
 * [async-throttle](https://github.com/zeit/async-throttle)
 * [async-retry](https://github.com/zeit/async-retry)
