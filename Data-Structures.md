@@ -58,6 +58,7 @@
 * [derivablejs](https://github.com/ds300/derivablejs)
 
 # Iterable
+* [@iterables](https://www.npmjs.com/org/iterables)
 * [iterall](https://github.com/leebyron/iterall)
 
 # Algorithm
