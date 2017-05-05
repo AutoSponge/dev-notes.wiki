@@ -20,6 +20,7 @@
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript)
 
 # Topics
+* [strict-transport-security header](https://jvns.ca/blog/2017/04/30/using-strict-transport-security/)
 * [awesome pentest](https://github.com/enaqx/awesome-pentest)
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
 * [helmet](https://github.com/helmetjs/helmet) (express middleware)
