@@ -29,6 +29,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [maybe with an array lesson](https://egghead.io/lessons/javascript-use-a-javascript-array-to-construct-a-maybe)
 * [learn fp with react](https://jaysoo.ca/2017/04/30/learn-fp-with-react-part-1/)
 * [FPO](https://github.com/getify/fpo) named arguments-style FP lib
 * [fantasy land series](http://www.tomharding.me/2017/03/03/fantas-eel-and-specification/)
