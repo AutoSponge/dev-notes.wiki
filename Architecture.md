@@ -168,6 +168,7 @@
 
 # Socket
 * [µWebSockets](https://github.com/uWebSockets/uWebSockets)
+* [deepstream.io](https://github.com/deepstreamIO/deepstream.io)
 
 # CDN
 * [comparison](http://cdncomparison.com/)
