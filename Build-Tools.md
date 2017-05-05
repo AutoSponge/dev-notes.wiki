@@ -1,4 +1,5 @@
 * [prepack-webpack-plugin](https://github.com/gajus/prepack-webpack-plugin)
+  - [exampe](https://github.com/kay-is/prepack-webpack-plugin-example/blob/master/webpack.config.js)
 * [nps](https://github.com/kentcdodds/nps) move npm scripts to js file
 * [lint-staged](https://github.com/okonet/lint-staged) lint git staged files
 * [disc](https://github.com/yoshuawuyts/disc) display deps of browserify module
