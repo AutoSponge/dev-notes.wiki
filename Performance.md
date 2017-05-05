@@ -59,6 +59,7 @@
 * [sharp](https://github.com/lovell/sharp) image processing
 
 # Tools
+* [server-timing](https://github.com/yosuke-furukawa/server-timing) middleware
 * [seige](https://github.com/JoeDog/siege) request benchmarking
 * [autocannon](https://github.com/mcollina/autocannon) request benchmarking
 * [zipkin](http://zipkin.io/) distributed tracing system
