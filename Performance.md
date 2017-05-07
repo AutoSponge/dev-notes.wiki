@@ -1,5 +1,6 @@
 # V8 optimizations
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
+* [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
 
 # Tools
 - [wrk](https://github.com/wg/wrk) http testing tool
