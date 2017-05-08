@@ -117,6 +117,7 @@
 * [jekyll-admin](https://github.com/jekyll/jekyll-admin)
 
 # Client-side
+* [gio](https://gonzalo123.com/2014/12/01/enclosing-socket-io-websocket-connection-inside-a-html5-sharedworker/) sharedworker websockets
 * [idb keyval](https://github.com/jakearchibald/idb-keyval) db for service worker
 * [duet](https://github.com/colingourlay/duet) multithread apps with web workers
 * [bottle-service](https://github.com/bahmutov/bottle-service) client-side app cache in sw
