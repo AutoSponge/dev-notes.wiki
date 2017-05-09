@@ -24,6 +24,7 @@
 # Streams
 * [syncthrough](https://github.com/mcollina/syncthrough)
 * [substack/stream handbook](https://github.com/substack/stream-handbook)
+* [mississippi](https://github.com/maxogden/mississippi) stream utility fns
 
 # Object-oriented
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
