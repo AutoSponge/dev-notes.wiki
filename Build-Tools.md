@@ -1,3 +1,4 @@
+* [butternut](https://github.com/Rich-Harris/butternut) minfier
 * [prepack-webpack-plugin](https://github.com/gajus/prepack-webpack-plugin)
   - [exampe](https://github.com/kay-is/prepack-webpack-plugin-example/blob/master/webpack.config.js)
 * [nps](https://github.com/kentcdodds/nps) move npm scripts to js file
