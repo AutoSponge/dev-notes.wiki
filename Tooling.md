@@ -226,3 +226,6 @@
 # Communication Tools
 * [chatbot in AWS](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
 * [mattermost](https://github.com/mattermost/platform) slack alternative
+
+# Request tools
+* [insomnia](https://github.com/getinsomnia/insomnia)
