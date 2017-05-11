@@ -38,6 +38,7 @@
 * [collection of guides](https://www.usertesting.com/blog/2015/09/15/29-user-interface-design-resources-the-ultimate-list/?utm_source=twitter&utm_medium=social&utm_content=Edgar&utm_campaign=UI+Ultimate+Resource+List)
 
 # Forms
+* [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) generate forms from json schema
 * [field-kit](https://github.com/square/field-kit) control text inputs
 * [uniform](https://github.com/AudithSoftworks/Uniform) styleable form elements (jQuery)
 
