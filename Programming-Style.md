@@ -13,6 +13,7 @@
 * [awaiting](https://github.com/hunterloftis/awaiting) utilities for async/await pattern
 
 ## Guides
+* [clean code js](https://github.com/ryanmcdermott/clean-code-javascript)
 * [co patterns](http://thecodebarbarian.com/3-common-co-design-patterns)
 * [async await patterns](http://thecodebarbarian.com/common-async-await-design-patterns-in-node.js.html)
 * [csp vs. async gen](http://2ality.com/2017/03/csp-vs-async-generators.html)
