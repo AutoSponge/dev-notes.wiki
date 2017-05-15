@@ -19,6 +19,7 @@
 * [ethFP](https://github.com/MaiaVictor/EthFP) etherium lightweight FP-style
 
 # Browser
+* [lovefield](https://github.com/google/lovefield) google js db with SQL-like API
 * [freactal](https://github.com/FormidableLabs/freactal/) component-based state for React
 * [rxdb](https://github.com/pubkey/rxdb) db for browser based on rxjs
 * [store.js](https://github.com/marcuswestin/store.js)
