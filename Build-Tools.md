@@ -6,6 +6,7 @@
 * [disc](https://github.com/yoshuawuyts/disc) display deps of browserify module
 * [ci-watch](https://github.com/juliangruber/ci-watch) stream ci status (travis) to console
 * [webpack-blocks](https://github.com/andywer/webpack-blocks)
+* [easy-webpack](https://github.com/easy-webpack/core)
 * [neutrino](https://neutrino.js.org/) zero-config modern build setups
 * [happypack](https://github.com/amireh/happypack) webpack build config
 * [splittable](https://github.com/cramforce/splittable)
