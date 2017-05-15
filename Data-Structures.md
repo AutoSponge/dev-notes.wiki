@@ -54,6 +54,7 @@
 * [check types](https://github.com/kensho/check-more-types)
 
 # Reactive
+* [mobx](https://github.com/mobxjs/mobx)
 * [rxdb](https://github.com/pubkey/rxdb)
 * [pure state](https://github.com/MaiaVictor/PureState) The stupidest state management library that works.
 * [derivablejs](https://github.com/ds300/derivablejs)
