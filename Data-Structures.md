@@ -32,6 +32,7 @@
 * [graflow](https://github.com/pmros/graflow) streams as a graph structure
 
 # JSON
+* [introspected](https://github.com/WebReflection/introspected)
 * [jsonata](https://github.com/jsonata-js/jsonata) json query and transforming
 * [json editor](https://github.com/jdorn/json-editor) schema-based WYSIWYG editor
 * [json browse](https://github.com/jorilallo/jsonbrowse)
