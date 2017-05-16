@@ -26,6 +26,7 @@
 * [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
 
 # Guides
+* [video guide](https://youtu.be/8Ik_LHmZx8Y)
 * [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details) a11y testing guide from ebay
 * [a11y style guide](http://a11y-style-guide.com/style-guide/)
 * [aria-current](http://tink.uk/using-the-aria-current-attribute/)
