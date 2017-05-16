@@ -11,6 +11,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [style-guide-guide](https://github.com/bradfrost/style-guide-guide)
 * [convert bootstrap to css grid](https://hacks.mozilla.org/2017/04/replace-bootstrap-layouts-with-css-grid/)
 * [semantic vs atomic](https://dev.to/adambsilver/the-problem-with-atomiccss)
 * [typography for developers](https://csswizardry.com/2017/02/typography-for-developers/)
