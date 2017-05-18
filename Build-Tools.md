@@ -1,3 +1,4 @@
+* [blendid](https://github.com/vigetlabs/blendid) example webpack + gulp
 * [butternut](https://github.com/Rich-Harris/butternut) minfier
 * [prepack-webpack-plugin](https://github.com/gajus/prepack-webpack-plugin)
   - [exampe](https://github.com/kay-is/prepack-webpack-plugin-example/blob/master/webpack.config.js)
