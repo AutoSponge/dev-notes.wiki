@@ -1,5 +1,6 @@
 # Examples
 * [tree-shaking](https://github.com/thelgevold/tree-shaking)
+* [browser-server](https://github.com/mafintosh/browser-server)
 
 # Validators
 * [spok](https://github.com/thlorenz/spok) spec-based testing of objects for TAP
