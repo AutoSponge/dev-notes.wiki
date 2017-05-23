@@ -1,6 +1,9 @@
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
 
+# CSS in JS
+* [styling language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
+
 # CSS Grid
 * [css grid examples](https://www.mozilla.org/en-US/developer/css-grid/)
 
