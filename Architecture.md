@@ -44,6 +44,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [headless](https://headlesscms.org/) resources list
 * [stdlib](https://github.com/stdlib/lib) node6 microservices
 * [aweless](https://github.com/wallix/awless) aws cli tool
 * [stdlib](https://github.com/poly/stdlib)
