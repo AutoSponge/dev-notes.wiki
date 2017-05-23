@@ -1,3 +1,4 @@
+* [iceroad](https://github.com/iceroad/martinet) simplified webpack2
 * [blendid](https://github.com/vigetlabs/blendid) example webpack + gulp
 * [butternut](https://github.com/Rich-Harris/butternut) minfier
 * [prepack-webpack-plugin](https://github.com/gajus/prepack-webpack-plugin)
