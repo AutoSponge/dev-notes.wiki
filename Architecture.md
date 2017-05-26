@@ -1,6 +1,9 @@
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
+# Proxy
+* [h202](https://github.com/hapijs/h2o2) proxy plugin for hapi
+
 # JSON-Pure API (aka Web API)
 - [JSON-Pure](https://mmikowski.github.io/json-pure/)
 
