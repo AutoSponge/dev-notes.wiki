@@ -8,6 +8,7 @@
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [taxi-rank](https://github.com/ForbesLindesay/taxi-rank) selenium driver for jsdom
 * [data-cover](https://github.com/bahmutov/data-cover) coverage analysis of arguments
 * [test-check](https://github.com/leebyron/testcheck-js) Generative testing for JavaScript
 * [assert-match](https://github.com/rmdm/assert-match) assert with matchers
