@@ -39,6 +39,7 @@ investigate kafka, samza and log projections (event source db?)
 * [art of readme](https://github.com/noffle/art-of-readme)
 * [git-svn bridge](https://github.com/mrts/git-svn-bridge)
 * [libraries.io](https://libraries.io/) The Open Source Discovery Service.
+* [css-in-js comparison](https://github.com/MicheleBertoli/css-in-js)
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
