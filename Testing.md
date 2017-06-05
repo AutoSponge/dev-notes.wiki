@@ -1,3 +1,6 @@
+# Fakes
+* [canned](https://github.com/sideshowcoder/canned) api based on static files
+
 # Guides
 * [tested curl](https://glebbahmutov.com/blog/tested-curl/)
 
