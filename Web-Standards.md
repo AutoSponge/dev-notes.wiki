@@ -49,6 +49,7 @@
 * [amp](https://www.ampproject.org/) (performance)
 
 # Structured Data
+* [examples](https://builtvisible.com/micro-data-schema-org-guide-generating-rich-snippets/)
 * [schema.org](http://schema.org/docs/schemas.html)
   * [guide](https://developers.google.com/structured-data/?rd=)
   * [validator](https://developers.google.com/structured-data/testing-tool/)
