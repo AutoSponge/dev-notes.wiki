@@ -31,6 +31,7 @@
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
 * [cluster express](http://stackabuse.com/setting-up-a-node-js-cluster/)
+* [multithread (child process)](https://medium.freecodecamp.com/node-js-child-processes-everything-you-need-to-know-e69498fe970a)
 
 # Servers
 * [fastify](https://github.com/fastify/fastify)
