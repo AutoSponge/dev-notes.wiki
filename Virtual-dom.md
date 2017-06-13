@@ -1,6 +1,7 @@
 # Virtual document
 * [undom](https://github.com/developit/undom) minimalist
 * [jsdom](https://github.com/tmpvar/jsdom)
+* [basicHTML](https://github.com/WebReflection/basicHTML)
 
 # Diffing
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
