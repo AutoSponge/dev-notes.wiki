@@ -4,6 +4,7 @@
 * [basicHTML](https://github.com/WebReflection/basicHTML)
 
 # Diffing
+* [picodom](https://github.com/picodom/picodom)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
 * [incremental-dom](https://github.com/google/incremental-dom) (google's dom diffing)
 * [nanomorph](https://github.com/yoshuawuyts/nanomorph) (yoshua's diffing lib)
