@@ -1,0 +1,1 @@
+* [preconf](https://github.com/synacor/preconf) partially apply props
