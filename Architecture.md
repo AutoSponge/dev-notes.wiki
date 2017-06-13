@@ -1,3 +1,6 @@
+# Authentication
+* [speakeasy-js](https://github.com/speakeasyjs/speakeasy)
+
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
