@@ -19,6 +19,7 @@
 * [browser-monkey](https://github.com/featurist/browser-monkey) DOM testing assertion lib
 * [html-looks-like](https://github.com/staltz/html-looks-like)
 * [spok](https://github.com/thlorenz/spok) deep equal with matchers
+* [assert-snapshot](https://github.com/yoshuawuyts/assert-snapshot)
 * [snap-shot](https://github.com/bahmutov/snap-shot) capture complex values (like DOM trees) during test
 * [roast.it](https://www.npmjs.com/package/roast.it) minimal test runner
 * [taper](https://www.npmjs.com/package/taper) tap test runner
