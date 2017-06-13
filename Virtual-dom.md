@@ -5,6 +5,7 @@
 
 # Diffing
 * [picodom](https://github.com/picodom/picodom)
+* [set-dom](https://www.npmjs.com/package/set-dom)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
 * [incremental-dom](https://github.com/google/incremental-dom) (google's dom diffing)
 * [nanomorph](https://github.com/yoshuawuyts/nanomorph) (yoshua's diffing lib)
@@ -15,6 +16,7 @@
 * [asm-dom](https://github.com/mbasso/asm-dom) based on asm/wasm for perf
 
 # Virtual element
+* [snabdom](https://www.npmjs.com/package/snabbdom)
 * [base-element](https://github.com/shama/base-element)
 * [vdom-to-html](https://github.com/nthtran/vdom-to-html/) vdom -> html
 * [virtual-html](https://github.com/yoshuawuyts/virtual-html) html -> vdom
