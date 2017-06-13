@@ -5,6 +5,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [screen magnifier](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
 * [model procurement language](http://www.peatworks.org/content/model-procurement-language-ict)
 * [a11y-menu-button](https://github.com/Heydon/inclusive-menu-button)
 * [IBM-va11y](https://github.com/IBMa/Va11yS)
