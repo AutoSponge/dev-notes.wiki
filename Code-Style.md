@@ -26,6 +26,9 @@
 * [transcribe](https://github.com/plaid/transcribe) (markdown from code comments)
 * [livingcss](https://github.com/straker/livingcss)
 
+# Utils
+* [doc-chomp](https://github.com/ticky/doc-chomp) indentation for string literals
+
 # Tooling
 
 ## IDE plugins
