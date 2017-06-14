@@ -227,6 +227,7 @@
 * [github release](https://github.com/c4milo/github-release)
 
 # Communication Tools
+* [probot](https://github.com/probot/stale) github bot
 * [chatbot in AWS](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
 * [mattermost](https://github.com/mattermost/platform) slack alternative
 
