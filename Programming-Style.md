@@ -60,6 +60,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [dutier](https://github.com/luisvinicius167/dutier) similar to redux
 * [recompose](https://github.com/acdlite/recompose) React higher order function utilities
 * [reactIDE](https://github.com/reactide/reactide) IDE for react
 * [inferno + ramda](https://medium.com/javascript-inside/introduction-to-functional-front-ends-with-inferno-side-effects-and-routing-a8b226c47b0f#.8c545zrh0)
