@@ -32,3 +32,4 @@
 
 # SSR
 * [skatejs-ssr](https://github.com/skatejs/ssr)
+* [svelte-ssr](https://github.com/Rich-Harris/svelte-ssr-bundle)
