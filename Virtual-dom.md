@@ -4,6 +4,7 @@
 * [basicHTML](https://github.com/WebReflection/basicHTML)
 
 # Diffing
+* [asm-dom](https://github.com/mbasso/asm-dom) vdom impl based on wasm/asm
 * [picodom](https://github.com/picodom/picodom)
 * [set-dom](https://www.npmjs.com/package/set-dom)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
