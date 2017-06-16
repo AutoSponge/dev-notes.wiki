@@ -19,6 +19,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Utilities
+* [nif](https://www.npmjs.com/package/nif) node inspect
 * [synt](https://github.com/brentlintner/synt) find similar code
 * [pkg](https://github.com/zeit/pkg) create executable from node app
 * [stmux](https://github.com/rse/stmux) terminal mux for node
