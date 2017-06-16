@@ -7,6 +7,10 @@
 1. Preferred state management
 1. PWA?
 
+# BaaS
+
+* [awesome-baas](https://github.com/rogerjin12/awesome-baas)
+
 # Servers
 * [bedrock](https://tilomitra.github.io/bedrock/) sails + webpack + react
 * [kyt](https://github.com/NYTimes/kyt) Build, test and run advanced apps
