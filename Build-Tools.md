@@ -1,3 +1,4 @@
+* [fuse-box](https://www.npmjs.com/package/fuse-box) jspm + webpack (typescript support)
 * [iceroad](https://github.com/iceroad/martinet) simplified webpack2
 * [blendid](https://github.com/vigetlabs/blendid) example webpack + gulp
 * [butternut](https://github.com/Rich-Harris/butternut) minfier
