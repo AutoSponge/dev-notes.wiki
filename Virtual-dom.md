@@ -14,7 +14,6 @@
 * [virtual-dom](https://github.com/Matt-Esch/virtual-dom)
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 * [viperHTML](https://github.com/WebReflection/viperHTML)
-* [asm-dom](https://github.com/mbasso/asm-dom) based on asm/wasm for perf
 
 # Virtual element
 * [snabdom](https://www.npmjs.com/package/snabbdom)
@@ -30,3 +29,6 @@
 * [inferno](https://github.com/trueadm/inferno) (react alternative)
 * [hyperx](https://github.com/substack/hyperx) (es6 templates to hyper script)
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
+
+# SSR
+* [skatejs-ssr](https://github.com/skatejs/ssr)
