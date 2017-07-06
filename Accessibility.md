@@ -1,3 +1,6 @@
+# Empathy
+* [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
+
 # Libraries
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
