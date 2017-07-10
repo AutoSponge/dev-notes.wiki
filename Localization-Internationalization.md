@@ -6,3 +6,4 @@
 * [messageformat.js](https://github.com/SlexAxton/messageformat.js)
 * [parrot](https://github.com/anthonynsimon/parrot) service build on go and angular2
 * [what developers get wrong](https://dev.to/ben/what-do-american-developers-get-wrong-about-internationalization/comments)
+* [i18next](https://www.i18next.com/)
