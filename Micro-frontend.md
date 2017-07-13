@@ -1,0 +1,3 @@
+- [mosaic](https://www.mosaic9.org/)
+- [slides: neuland](https://speakerdeck.com/naltatis/micro-frontends-building-a-modern-webapp-with-multiple-teams)
+- [neuland](https://github.com/neuland/micro-frontends)
