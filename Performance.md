@@ -59,6 +59,7 @@
 # Graphics
 * [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
 * [sharp](https://github.com/lovell/sharp) image processing
+* [website speed test img analysis](https://www.smashingmagazine.com/2017/07/website-speed-test-image-analysis-tool/)
 
 # Tools
 * [server-timing](https://github.com/yosuke-furukawa/server-timing) middleware
