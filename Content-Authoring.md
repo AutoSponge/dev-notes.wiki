@@ -8,6 +8,7 @@
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 
 # Tools
+- [micro markdown](https://github.com/SimonWaldherr/micromarkdown.js)
 - [write-good](https://github.com/btford/write-good)
 - [eme](https://github.com/egoist/eme) markdown editor
 - [wooorm](https://github.com/wooorm) basically anything this user makes
