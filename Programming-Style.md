@@ -27,6 +27,7 @@
 * [substack/stream handbook](https://github.com/substack/stream-handbook)
 * [mississippi](https://github.com/maxogden/mississippi) stream utility fns
 * [steed](https://github.com/mcollina/steed) mafintosh utility lib
+* [node-stream-buffer](https://github.com/samcday/node-stream-buffer) streams backed by buffers
 
 # Object-oriented
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
