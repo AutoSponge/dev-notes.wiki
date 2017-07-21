@@ -3,6 +3,7 @@
 * [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
 
 # Tools
+- [pprof](https://github.com/google/pprof) visualizing perf data
 - [wrk](https://github.com/wg/wrk) http testing tool
 - [hyperid](https://github.com/mcollina/hyperid)
 - [speedracer](https://github.com/ngryman/speedracer)
