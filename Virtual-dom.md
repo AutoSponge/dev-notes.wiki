@@ -16,6 +16,7 @@
 * [viperHTML](https://github.com/WebReflection/viperHTML)
 
 # Virtual element
+* [petit-dom](https://github.com/yelouafi/petit-dom)
 * [snabdom](https://www.npmjs.com/package/snabbdom)
 * [base-element](https://github.com/shama/base-element)
 * [vdom-to-html](https://github.com/nthtran/vdom-to-html/) vdom -> html
