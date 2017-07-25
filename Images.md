@@ -1,4 +1,5 @@
 - [lazysizes](https://github.com/aFarkas/lazysizes)
+- [scrollHandler](https://github.com/PitPik/scrollHandler)
 
 # Guides
 - [5 techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/) 2017
