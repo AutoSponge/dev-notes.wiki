@@ -33,6 +33,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [partial.lenses](https://github.com/calmm-js/partial.lenses)
 * [Taskify](https://github.com/YannickDot/Taskify)
 * [maybe with an array lesson](https://egghead.io/lessons/javascript-use-a-javascript-array-to-construct-a-maybe)
 * [learn fp with react](https://jaysoo.ca/2017/04/30/learn-fp-with-react-part-1/)
