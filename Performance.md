@@ -1,3 +1,8 @@
+# Preload, prefetch
+* [priorities](https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf)
+* [link uses](http://yoavweiss.github.io/link_htmlspecial_16)
+* [lazy techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/)
+
 # V8 optimizations
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
 * [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
