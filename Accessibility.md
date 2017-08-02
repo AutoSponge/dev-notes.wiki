@@ -49,6 +49,7 @@
 * [focus management](https://www.sitepoint.com/learning-to-focus/)
 * [links or buttons](https://marcysutton.com/links-vs-buttons-in-modern-web-applications/)
 * [required](http://usability.com.au/2013/05/accessible-forms-2-required-fields-and-extra-information/)
+  - [required vs aria](http://john.foliot.ca/required-inputs/)
 * [18f](https://pages.18f.gov/accessibility/)
 * [microsoft toolkit](https://www.microsoft.com/en-us/design/practice)
 * [audit](http://marcysutton.com/how-i-audit-a-website-for-accessibility/)
