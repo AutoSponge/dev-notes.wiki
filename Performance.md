@@ -2,6 +2,7 @@
 * [priorities](https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf)
 * [link uses](http://yoavweiss.github.io/link_htmlspecial_16)
 * [lazy techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/)
+* [yall](https://github.com/malchata/yall.js) yet another lazy loader
 
 # V8 optimizations
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
