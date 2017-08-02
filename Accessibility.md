@@ -21,6 +21,8 @@
 * [date pickers](http://www.webaxe.org/accessible-date-pickers/)
 * [dotjay lab](http://lab.dotjay.co.uk/) UK a11y expert's lab site
 * [react a11y](https://marcysutton.github.io/react-a11y-presentation/#/)
+* [custom selec](https://pattern-library.dequelabs.com/components/selects)
+* [combobo](https://schne324.github.io/combobo/demo/) combobox
 
 # Frameworks
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
@@ -32,6 +34,7 @@
 * [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
 
 # Guides
+* [anatomy-of-an-accessible-auto-suggest](http://uxmastery.com/anatomy-of-an-accessible-auto-suggest/)
 * [video guide](https://youtu.be/8Ik_LHmZx8Y)
 * [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details) a11y testing guide from ebay
 * [a11y style guide](http://a11y-style-guide.com/style-guide/)
