@@ -8,6 +8,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [contrast with font-size](http://jxnblk.com/grays/)
 * [datepicker](http://haltersweb.github.io/Accessibility/date-picker.html) haltersweb
 * [autocomplete](https://haltersweb.github.io/Accessibility/autocomplete.html) haltersweb
 * [screen magnifier](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
