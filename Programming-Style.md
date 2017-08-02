@@ -23,6 +23,7 @@
 * [promise-limit](https://github.com/featurist/promise-limit)
 
 # Streams
+* [monograpm](http://thecodebarbarian.com/introducing-monogram-the-anti-odm-for-mongodb-nodejs.html) streaming mongo api
 * [syncthrough](https://github.com/mcollina/syncthrough)
 * [substack/stream handbook](https://github.com/substack/stream-handbook)
 * [mississippi](https://github.com/maxogden/mississippi) stream utility fns
