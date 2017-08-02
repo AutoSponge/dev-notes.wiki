@@ -32,6 +32,7 @@
 * [ibm: age and ability](https://www.ibm.com/blogs/age-and-ability/)
 * [screen-reader punctuation](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/)
 * [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
+* [screen reader tests](https://www.powermapper.com/tests/screen-readers/aria/)
 
 # Guides
 * [anatomy-of-an-accessible-auto-suggest](http://uxmastery.com/anatomy-of-an-accessible-auto-suggest/)
