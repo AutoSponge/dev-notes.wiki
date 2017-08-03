@@ -4,6 +4,9 @@
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
+# SPA
+* [spa-gh-pages](https://github.com/rafrex/spa-github-pages)
+
 ## GraphQL
 * [grial](https://github.com/sergiodxa/grial) helpers/pattern
 
