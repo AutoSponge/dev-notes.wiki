@@ -82,6 +82,7 @@
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 
 # Tools
+* [forcefeed](https://github.com/Heydon/forceFeed) force content into html to test design responsiveness
 * [react sketchapp](http://airbnb.io/react-sketchapp/)
 * [resemble image](https://github.com/ben-eb/postcss-resemble-image) image fallback gradient
 * [specificity](https://github.com/Munter/specificity) calculate css selector specificity
