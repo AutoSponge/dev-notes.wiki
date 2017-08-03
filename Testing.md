@@ -12,6 +12,7 @@
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [chromeless](https://github.com/graphcool/chromeless) headless chrome
 * [jest-image-snapshot](https://github.com/americanexpress/jest-image-snapshot)
 * [taxi-rank](https://github.com/ForbesLindesay/taxi-rank) selenium driver for jsdom
 * [data-cover](https://github.com/bahmutov/data-cover) coverage analysis of arguments
