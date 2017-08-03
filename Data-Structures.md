@@ -1,5 +1,6 @@
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
+- [xml2js](https://github.com/adrai/node-xml2js)
 
 # Performance
 * [deePool](https://github.com/getify/deePool) object pool
