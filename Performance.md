@@ -4,6 +4,9 @@
 * [lazy techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/)
 * [yall](https://github.com/malchata/yall.js) yet another lazy loader
 
+# CSS Inlining
+* [usus](https://github.com/gajus/usus)
+
 # V8 optimizations
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
 * [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
