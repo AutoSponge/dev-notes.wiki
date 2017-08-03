@@ -34,6 +34,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [moon-lang](https://github.com/MaiaVictor/moon-lang) functional language for etherium
 * [fastener](https://github.com/polytypic/fastener) functional zippers for json data
 * [partial.lenses](https://github.com/calmm-js/partial.lenses)
 * [Taskify](https://github.com/YannickDot/Taskify)
