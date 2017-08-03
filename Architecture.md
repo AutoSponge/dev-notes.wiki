@@ -4,6 +4,9 @@
 # API design
 * [api-design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)
 
+## GraphQL
+* [grial](https://github.com/sergiodxa/grial) helpers/pattern
+
 # Proxy
 * [h202](https://github.com/hapijs/h2o2) proxy plugin for hapi
 
