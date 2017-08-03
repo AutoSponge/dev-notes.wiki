@@ -24,6 +24,7 @@
 * [node-red jwt](https://www.compose.com/articles/authenticating-node-red-with-jsonwebtoken/) authn
 * [realworld express](https://github.com/gothinkster/node-express-realworld-example-app)
 * [realworld](https://github.com/gothinkster/realworld)
+* [mailit](https://github.com/dthree/mailit) email server
 
 # A/B
 * [alephbet](https://github.com/Alephbet/alephbet)
