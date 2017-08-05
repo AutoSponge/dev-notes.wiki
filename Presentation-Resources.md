@@ -14,3 +14,10 @@ Issues:
 - AT does not read the default validationMessage
 - aria-invalid=true does not set checkValidity to false
 - aria-invalid=true does not trigger :invalid css selector
+
+Pros:
+- Jumps to the invalid field on submit
+- [i18n](https://w3c.github.io/html/sec-forms.html#implementation-notes) when browsers support it, you're good
+
+
+concept: Rejection vs. validation
