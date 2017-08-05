@@ -5,3 +5,11 @@
 - [validity polyfill](https://css-tricks.com/form-validation-part-3-validity-state-api-polyfill/) basically, code you need to replicate it
 - [html5 rocks article](https://www.html5rocks.com/en/tutorials/forms/constraintvalidation/)
 - [a11y error messages](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible) (follows ppk's article)
+
+- [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
+
+Issues: 
+- AT does not read the custom validationMessage
+- AT does not read the default validationMessage
+- aria-invalid=true does not set checkValidity to false
+- aria-invalid=true does not trigger :invalid css selector
