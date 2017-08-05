@@ -7,6 +7,7 @@
 - [a11y error messages](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible) (follows ppk's article)
 
 - [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
+- [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
 
 Issues: 
 - AT does not read the custom validationMessage
