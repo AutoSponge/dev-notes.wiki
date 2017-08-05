@@ -18,6 +18,6 @@ Issues:
 Pros:
 - Jumps to the invalid field on submit
 - [i18n](https://w3c.github.io/html/sec-forms.html#implementation-notes) when browsers support it, you're good
-
+- first rule of aria is don't use aria if you don't have to
 
 concept: Rejection vs. validation
