@@ -5,6 +5,7 @@
 - [validity polyfill](https://css-tricks.com/form-validation-part-3-validity-state-api-polyfill/) basically, code you need to replicate it
 - [html5 rocks article](https://www.html5rocks.com/en/tutorials/forms/constraintvalidation/)
 - [a11y error messages](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible) (follows ppk's article)
+- [dq art](https://www.deque.com/blog/accessible-client-side-form-validation-html5-wai-aria/)
 
 - [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
 - [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
