@@ -12,6 +12,7 @@
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [differencify](https://github.com/NimaSoroush/differencify) img diff testing
 * [chromeless](https://github.com/graphcool/chromeless) headless chrome
 * [jest-image-snapshot](https://github.com/americanexpress/jest-image-snapshot)
 * [taxi-rank](https://github.com/ForbesLindesay/taxi-rank) selenium driver for jsdom
