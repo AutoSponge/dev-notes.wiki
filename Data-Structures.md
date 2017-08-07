@@ -17,6 +17,7 @@
 * [create graphql](https://github.com/tmeasday/create-graphql-server) codegen
 * [graphql reference app](https://github.com/graphql/graphql-js)
 * [graphql docs](https://github.com/gjtorikian/graphql-docs) generate docs from schema
+* [scaphold](https://scaphold.io/) graphql as a service
 
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
