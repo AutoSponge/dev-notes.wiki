@@ -23,6 +23,7 @@
 * [jsonparser](https://github.com/creationix/jsonparse)
 
 # Examples
+- [native alternatives](https://github.com/lukeed/arr)
 - [frameworks-bench](https://github.com/hbakhtiyor/node-frameworks-benchmark) benchmark frameworks with wrk
 - [socket perf benchmarks](http://drewww.github.io/socket.io-benchmarking/)
 - [1m socket connections](http://blog.caustik.com/2012/08/19/node-js-w1m-concurrent-connections/)
