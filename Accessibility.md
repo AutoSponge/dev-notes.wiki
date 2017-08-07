@@ -1,5 +1,6 @@
 # Empathy
 * [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
+* [a11y guides](https://github.com/larahogan/ally-resources)
 
 # Libraries
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
