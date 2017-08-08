@@ -19,6 +19,9 @@
 * [graphql docs](https://github.com/gjtorikian/graphql-docs) generate docs from schema
 * [scaphold](https://scaphold.io/) graphql as a service
 
+# Filesystem
+* [sane](https://github.com/amasad/sane) fs watched with sane defaults
+
 # Blockchain
 * [parity](https://github.com/ethcore/parity) Fast, light, robust Ethereum implementation
 * [ethFP](https://github.com/MaiaVictor/EthFP) etherium lightweight FP-style
