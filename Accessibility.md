@@ -37,6 +37,7 @@
 * [screen reader tests](https://www.powermapper.com/tests/screen-readers/aria/)
 
 # Guides
+* [alt text guide](https://www.abilitynet.org.uk/blog/five-golden-rules-compliant-alt-text)
 * [anatomy-of-an-accessible-auto-suggest](http://uxmastery.com/anatomy-of-an-accessible-auto-suggest/)
 * [video guide](https://youtu.be/8Ik_LHmZx8Y)
 * [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details) a11y testing guide from ebay
