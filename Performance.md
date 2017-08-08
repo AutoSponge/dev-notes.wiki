@@ -11,11 +11,12 @@
 * [fast properties](https://github.com/sindresorhus/to-fast-properties)
 * [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
 
-# Tools
-- [pprof](https://github.com/google/pprof) visualizing perf data
-- [wrk](https://github.com/wg/wrk) http testing tool
-- [hyperid](https://github.com/mcollina/hyperid)
-- [speedracer](https://github.com/ngryman/speedracer)
+# Images
+* [JPNG.svg](https://codepen.io/shshaw/pen/LVKEdv) compress JPGs with SVG
+* [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
+* [sharp](https://github.com/lovell/sharp) image processing
+* [website speed test img analysis](https://www.smashingmagazine.com/2017/07/website-speed-test-image-analysis-tool/)
+
 
 # Streaming JSON
 * [oboe.js](https://github.com/jimhigson/oboe.js/) (built using [clarinet](https://github.com/dscape/clarinet))
@@ -67,12 +68,11 @@
 * [virtual-dom benchmarks](https://vdom-benchmark.github.io/vdom-benchmark/)
 * [ui bench](https://localvoid.github.io/uibench/)
 
-# Graphics
-* [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
-* [sharp](https://github.com/lovell/sharp) image processing
-* [website speed test img analysis](https://www.smashingmagazine.com/2017/07/website-speed-test-image-analysis-tool/)
-
 # Tools
+- [pprof](https://github.com/google/pprof) visualizing perf data
+- [wrk](https://github.com/wg/wrk) http testing tool
+- [hyperid](https://github.com/mcollina/hyperid)
+- [speedracer](https://github.com/ngryman/speedracer)
 * [server-timing](https://github.com/yosuke-furukawa/server-timing) middleware
 * [seige](https://github.com/JoeDog/siege) request benchmarking
 * [autocannon](https://github.com/mcollina/autocannon) request benchmarking
