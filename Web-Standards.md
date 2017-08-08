@@ -44,6 +44,7 @@
 * [aws](https://www.youtube.com/watch?v=cRTko6m6U4A)
 * [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
 * [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
+* [nanocomponent-adapters](https://github.com/choojs/nanocomponent-adapters)
 
 # Mobile
 * [amp](https://www.ampproject.org/) (performance)
