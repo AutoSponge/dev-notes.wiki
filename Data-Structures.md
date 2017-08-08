@@ -18,6 +18,7 @@
 * [graphql reference app](https://github.com/graphql/graphql-js)
 * [graphql docs](https://github.com/gjtorikian/graphql-docs) generate docs from schema
 * [scaphold](https://scaphold.io/) graphql as a service
+* [lokka](https://github.com/kadirahq/lokka) js client
 
 # Filesystem
 * [sane](https://github.com/amasad/sane) fs watched with sane defaults
