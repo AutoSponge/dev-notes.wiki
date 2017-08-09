@@ -33,6 +33,7 @@ Pros:
 
 Warn:
 - don't break autofill/autocomplete
+- aria-hidden doesn't work on labels
 
 Ref:
 - [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
