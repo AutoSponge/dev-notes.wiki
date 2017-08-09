@@ -34,5 +34,7 @@ Pros:
 Warn:
 - don't break autofill/autocomplete
 
+Ref:
+- [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
 
 concept: Rejection vs. validation
