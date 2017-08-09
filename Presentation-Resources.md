@@ -36,5 +36,6 @@ Warn:
 
 Ref:
 - [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
+- [caniuse constraint-validation api](http://caniuse.com/#feat=constraint-validation)
 
 concept: Rejection vs. validation
