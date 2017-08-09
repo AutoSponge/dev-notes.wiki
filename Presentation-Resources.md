@@ -12,6 +12,7 @@
 - [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
 
 - [polyfill?](http://tests-anciens.ljouhet.net/webshims/demos/webforms/1-webforms-lang-custom-bubble.html)
+- [paul j adams - forms](https://www.deque.com/blog/accessible-client-side-form-validation-html5/)
 
 Issues: 
 - AT does not read the custom validationMessage
