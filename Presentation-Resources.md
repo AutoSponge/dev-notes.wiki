@@ -37,5 +37,6 @@ Warn:
 Ref:
 - [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
 - [caniuse constraint-validation api](http://caniuse.com/#feat=constraint-validation)
+- [ppk's form table](https://quirksmode.org/dom/forms/index.html)
 
 concept: Rejection vs. validation
