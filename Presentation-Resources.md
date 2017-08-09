@@ -7,10 +7,15 @@
   - [bubble](http://developer.telerik.com/featured/building-html5-form-validation-bubble-replacements/)
 - [a11y error messages](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible) (follows ppk's article)
 - [dq art](https://www.deque.com/blog/accessible-client-side-form-validation-html5-wai-aria/)
+- [inline errors](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible)
 
+# React
 - [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
 - [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
+- [react-redux-form](https://davidkpiano.github.io/react-redux-form/docs/guides/compare-redux-form.html)
+- [redux-form](https://github.com/erikras/redux-form)
 
+# Other
 - [polyfill?](http://tests-anciens.ljouhet.net/webshims/demos/webforms/1-webforms-lang-custom-bubble.html)
 - [paul j adams - forms](https://www.deque.com/blog/accessible-client-side-form-validation-html5/)
 - [paul j adams - preso](http://pauljadam.com/forma11y/)
