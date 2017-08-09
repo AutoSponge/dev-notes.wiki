@@ -11,6 +11,8 @@
 - [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
 - [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
 
+- [polyfill?](http://tests-anciens.ljouhet.net/webshims/demos/webforms/1-webforms-lang-custom-bubble.html)
+
 Issues: 
 - AT does not read the custom validationMessage
 - AT does not read the default validationMessage
