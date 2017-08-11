@@ -2,3 +2,4 @@
 - [freactal](https://github.com/FormidableLabs/freactal/) component-based state for React
 - [ext-react](https://www.sencha.com/products/extreact/#app) enterprise react components
 - [hocs](https://github.com/deepsweet/hocs)
+- [react-dream](https://github.com/xaviervia/react-dream) fantasy-land for react components
