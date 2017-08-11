@@ -31,6 +31,7 @@
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
 # Reference
+* [inclusive design posters](http://inclusivedesignprinciples.org/posters/multiple.pdf)
 * [aria-current](https://ljwatson.github.io/design-patterns/aria-current/)
 * [ibm: age and ability](https://www.ibm.com/blogs/age-and-ability/)
 * [screen-reader punctuation](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/)
