@@ -17,6 +17,7 @@
 
 # Other
 - [polyfill?](http://tests-anciens.ljouhet.net/webshims/demos/webforms/1-webforms-lang-custom-bubble.html)
+  - [polyfill](https://css-tricks.com/form-validation-part-3-validity-state-api-polyfill/)
 - [paul j adams - forms](https://www.deque.com/blog/accessible-client-side-form-validation-html5/)
 - [paul j adams - preso](http://pauljadam.com/forma11y/)
 
