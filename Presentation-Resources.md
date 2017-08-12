@@ -40,6 +40,7 @@ Ref:
 - [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
 - [caniuse constraint-validation api](http://caniuse.com/#feat=constraint-validation)
 - [ppk's form table](https://quirksmode.org/dom/forms/index.html)
+- [form usability](https://static.lukew.com/webforms_lukew.pdf)
 
 concept: Rejection vs. validation
 
