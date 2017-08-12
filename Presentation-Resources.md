@@ -42,3 +42,6 @@ Ref:
 - [ppk's form table](https://quirksmode.org/dom/forms/index.html)
 
 concept: Rejection vs. validation
+
+# Float-labels
+- [brad frost](http://bradfrost.com/blog/post/float-label-pattern/)
