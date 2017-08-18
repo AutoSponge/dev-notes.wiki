@@ -12,6 +12,7 @@
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
 
 # Testing Tools
+* [puppeteer](https://github.com/GoogleChrome/puppeteer) headless chrome runner
 * [differencify](https://github.com/NimaSoroush/differencify) img diff testing
 * [chromeless](https://github.com/graphcool/chromeless) headless chrome
 * [jest-image-snapshot](https://github.com/americanexpress/jest-image-snapshot)
