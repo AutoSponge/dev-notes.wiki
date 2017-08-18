@@ -40,6 +40,7 @@ investigate kafka, samza and log projections (event source db?)
 * [git-svn bridge](https://github.com/mrts/git-svn-bridge)
 * [libraries.io](https://libraries.io/) The Open Source Discovery Service.
 * [css-in-js comparison](https://github.com/MicheleBertoli/css-in-js)
+* [esm](https://github.com/standard-things/esm) use es6 modules today
 
 # Other KB
 * [yoshuawuyats](https://github.com/yoshuawuyts/knowledge)
