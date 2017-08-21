@@ -14,6 +14,9 @@
 * [cs in js](https://github.com/nzakas/computer-science-in-javascript)
 * [pretty-algorithms](https://github.com/jiayihu/pretty-algorithms)
 
+# Code execution
+* [iroh](https://github.com/maierfelix/Iroh)
+
 # Interviewing
 * [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
 * [awesome questions](https://github.com/MaximAbramchuck/awesome-interview-questions)
