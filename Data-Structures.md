@@ -73,6 +73,7 @@
 # Iterable
 * [@iterables](https://www.npmjs.com/org/iterables)
 * [iterall](https://github.com/leebyron/iterall)
+* [closing iterables--return](http://raganwald.com/2017/07/22/closing-iterables-is-a-leaky-abstraction.html)
 
 # Algorithm
 * [elasticlunr](http://elasticlunr.com/) full-text search in browser
