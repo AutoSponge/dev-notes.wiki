@@ -9,6 +9,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [launchy](https://svinkle.github.io/launchy/) modal
 * [a11y-casts](https://github.com/GoogleChrome/a11ycasts) examples from Google a11y cast
 * [contrast with font-size](http://jxnblk.com/grays/)
 * [datepicker](http://haltersweb.github.io/Accessibility/date-picker.html) haltersweb
