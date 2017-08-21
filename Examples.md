@@ -1,3 +1,4 @@
+* [serverless stripe store](https://hackernoon.com/build-a-serverless-stripe-store-in-5-minutes-with-node-js-and-stdlib-d90352c89227)
 * [spellbook of modern webdev](https://github.com/dexteryy/spellbook-of-modern-webdev)
 * [create next app](https://github.com/segmentio/create-next-app)
 * [mStream](https://github.com/IrosTheBeggar/mStream) music streaming express app
