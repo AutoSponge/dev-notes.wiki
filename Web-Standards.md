@@ -31,6 +31,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [framework tests]https://github.com/webcomponents/custom-elements-everywhere)
 * [polymer2 google i/o](https://www.polymer-project.org/blog/2017-05-26-polymer-at-io-17)
 * [predix](https://github.com/PredixDev/predix-seed) GE charting UI for iot
 * [building modern components](https://medium.com/@senthil_hi/building-a-ui-component-in-2017-and-beyond-1f6d5c4d464)
