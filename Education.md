@@ -20,3 +20,4 @@
 # Interviewing
 * [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
 * [awesome questions](https://github.com/MaximAbramchuck/awesome-interview-questions)
+* [interview this](https://github.com/ChiperSoft/InterviewThis) questions for employer
