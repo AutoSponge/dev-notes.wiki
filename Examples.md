@@ -1,3 +1,4 @@
+* [realworld-conduit](https://github.com/gothinkster/realworld) blogging platform in multiple frameworks
 * [babel module recipe](http://2ality.com/2017/07/npm-packages-via-babel.html)
 * [serverless stripe store](https://hackernoon.com/build-a-serverless-stripe-store-in-5-minutes-with-node-js-and-stdlib-d90352c89227)
 * [spellbook of modern webdev](https://github.com/dexteryy/spellbook-of-modern-webdev)
