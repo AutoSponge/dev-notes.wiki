@@ -57,6 +57,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [event-gateway](https://github.com/serverless/event-gateway) pub/sub
 * [scotty](https://github.com/stojanovic/scottyjs) deployments to AWS
 * [serverless-stack.com](http://serverless-stack.com/)
 * [headless](https://headlesscms.org/) resources list
