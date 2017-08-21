@@ -83,6 +83,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+- [babel module recipe](http://2ality.com/2017/07/npm-packages-via-babel.html)
 - [generator-node-bahmutov](https://github.com/bahmutov/generator-node-bahmutov) gleb's custom workflow
 - [gh-release](https://github.com/hypermodules/gh-release) release package in github
 - [bit](https://teambit.github.io/bit/getting-started.html) distributed component manager 
