@@ -57,6 +57,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [scotty](https://github.com/stojanovic/scottyjs) deployments to AWS
 * [serverless-stack.com](http://serverless-stack.com/)
 * [headless](https://headlesscms.org/) resources list
 * [stdlib](https://github.com/stdlib/lib) node6 microservices
