@@ -38,6 +38,7 @@
 # Static Builders
 * [spike](https://github.com/static-dev/spike) webpack-based
 * [phenomic](https://www.npmjs.com/package/phenomic) React + webpack static site generator
+* [publii](https://getpublii.com/) static site builder for non-developers
 
 # Bundlers
 * [pundle](https://github.com/motion/pundle) bundler with hot-reload
