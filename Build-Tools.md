@@ -1,3 +1,4 @@
+* [poi](https://github.com/egoist/poi)
 * [bonsai](https://github.com/pinterest/bonsai) visualize webpack deps
 * [fuse-box](https://www.npmjs.com/package/fuse-box) jspm + webpack (typescript support)
 * [iceroad](https://github.com/iceroad/martinet) simplified webpack2
