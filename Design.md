@@ -3,6 +3,7 @@
 
 # CSS in JS
 * [styling language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
+* [fela](https://github.com/rofrischmann/fela) bindings for most popular frameworks
 
 # CSS Grid
 * [css grid examples](https://www.mozilla.org/en-US/developer/css-grid/)
