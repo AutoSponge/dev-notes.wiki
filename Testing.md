@@ -59,6 +59,7 @@
 * [testem](https://github.com/testem/testem) (agnostic test runner)
 * [the intern](https://theintern.github.io/) (testing framework)
 * [mirror mirror](https://github.com/matteofigus/mirror-mirror) (nightmare + screenshots)
+* [puppeteer-screenshot](https://github.com/cheeaun/puppeteer-screenshot)
 * look & feel
   * gemini
   * percy
