@@ -66,6 +66,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [repatch](https://www.npmjs.com/package/repatch) dispatch reducers (inverted redux)
 * [dutier](https://github.com/luisvinicius167/dutier) similar to redux
 * [recompose](https://github.com/acdlite/recompose) React higher order function utilities
 * [reactIDE](https://github.com/reactide/reactide) IDE for react
