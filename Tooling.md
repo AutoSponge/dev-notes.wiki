@@ -11,6 +11,7 @@
 * [browser, app, design, service worker, performance](https://developers.google.com/web/tools/?hl=en)
 * [accessibility](http://w3c.github.io/wai-eval-tools/)
 * [mobile, screenshots](https://github.com/w3c/mobile-web-browser-emulator)
+* [puppeteer-screenshot](https://github.com/cheeaun/puppeteer-screenshot)
 * [stress, node](https://github.com/w3c/rocket)
 * [i18n](https://validator.w3.org/i18n-checker/)
 * [html codesniffer](https://github.com/squizlabs/HTML_CodeSniffer)
