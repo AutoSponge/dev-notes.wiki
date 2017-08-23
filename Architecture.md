@@ -57,6 +57,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [google cloud functions emulator](https://github.com/GoogleCloudPlatform/cloud-functions-emulator)
 * [event-gateway](https://github.com/serverless/event-gateway) pub/sub
 * [scotty](https://github.com/stojanovic/scottyjs) deployments to AWS
 * [serverless-stack.com](http://serverless-stack.com/)
