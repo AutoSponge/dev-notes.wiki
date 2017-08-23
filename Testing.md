@@ -10,6 +10,7 @@
 
 # Automation/scripting
 * [TA.Gui](https://github.com/tebelorg/TA.Gui)
+* [kantu for chrome](https://github.com/A9T9/Kantu-for-Chrome) selenium record macros for chrome
 
 # Testing Tools
 * [puppeteer](https://github.com/GoogleChrome/puppeteer) headless chrome runner
