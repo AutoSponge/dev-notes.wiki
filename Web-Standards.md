@@ -31,6 +31,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [browser-capabilities](https://github.com/Polymer/browser-capabilities) detection lib
 * [stencil](https://github.com/ionic-team/stencil) compiler for wc
 * [webcomponents everywhere](https://github.com/webcomponents/custom-elements-everywhere) common framework support for wc
 * [howto components](https://github.com/GoogleChrome/howto-components) google examples (a11y)
