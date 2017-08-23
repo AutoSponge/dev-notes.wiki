@@ -14,6 +14,7 @@
 * [virtual-dom](https://github.com/Matt-Esch/virtual-dom)
 * [hyperHTML](https://github.com/WebReflection/hyperHTML)
 * [viperHTML](https://github.com/WebReflection/viperHTML)
+* [lit-html](https://github.com/PolymerLabs/lit-html) polymer team's html templates in js
 
 # Virtual element
 * [petit-dom](https://github.com/yelouafi/petit-dom)
