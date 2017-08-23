@@ -80,6 +80,7 @@
 
 # SSR
 * [ssr vs csr](https://medium.com/walmartlabs/the-benefits-of-server-side-rendering-over-client-side-rendering-5d07ff2cefe8)
+* [rendertron](https://github.com/GoogleChrome/rendertron) headless chrome rendering
 
 # Server-side
 * [razorframe](http://www.razorfra.me/) socket.io + clusters + 
