@@ -3,6 +3,7 @@
 * [a11y guides](https://github.com/larahogan/ally-resources)
 
 # Libraries
+* [on-demand live region](https://github.com/Heydon/on-demand-live-region)
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
