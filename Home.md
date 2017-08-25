@@ -4,6 +4,7 @@ investigate kafka, samza and log projections (event source db?)
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
 
 # Other
+* [ecma](https://github.com/WebReflection/ecma) es6 module loading shim
 * [type-right](https://github.com/rauschma/type-right) simple type system for js
 * [bash guide](https://github.com/Idnan/bash-guide)
 * [caporal](https://github.com/mattallty/Caporal.js) build cli apps
