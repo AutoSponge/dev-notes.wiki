@@ -4,3 +4,4 @@
 - [hocs](https://github.com/deepsweet/hocs)
 - [react-dream](https://github.com/xaviervia/react-dream) fantasy-land for react components
 - [react markings](https://github.com/Thinkmill/react-markings) markdown react elements
+- [nivo](http://nivo.rocks/#/components) d3 + react components for graphing and charting
