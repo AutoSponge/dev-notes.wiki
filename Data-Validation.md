@@ -5,3 +5,4 @@
 * [structure](https://github.com/talyssonoc/structure)
 * [hyperform](https://hyperform.js.org/) html5 form validation polyfill
 * [api blueprint boilerplate](https://github.com/jsynowiec/api-blueprint-boilerplate)
+* [restricted-input](https://github.com/braintree/restricted-input)
