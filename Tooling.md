@@ -136,6 +136,7 @@
 * [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
+* [my-macos](https://github.com/nikitavoloboev/my-mac-os) productivity tool chain
 * [labels](https://github.com/dwyl/labels) copy issue labels across github repos
 * [runjs](https://github.com/pawelgalazka/runjs)
 * [gh wiki with pr](http://www.growingwiththeweb.com/2016/07/enabling-pull-requests-on-github-wikis.html)
