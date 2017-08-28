@@ -84,6 +84,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
 
 # Server-side
+* [electro](https://github.com/pnegahdar/electro) gh-pages self-hosted
 * [razorframe](http://www.razorfra.me/) socket.io + clusters + 
 * [fastify](https://github.com/fastify/fastify)
 * [zeit/next.js](https://github.com/zeit/next.js) server-rendered react apps
