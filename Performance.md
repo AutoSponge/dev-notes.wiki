@@ -34,6 +34,7 @@
 
 # Multi-threading
 * [crypto-async](https://github.com/ronomon/crypto-async)
+* [napajs](https://github.com/Microsoft/napajs) Microsoft multithreaded js runtime
 
 # benchmarker
 - [esbench](https://esbench.com/)
