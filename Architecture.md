@@ -127,6 +127,7 @@
 * [super-socket](https://github.com/kerryjiang/SuperSocket)
 
 ## Microservices
+* [grenache](https://github.com/bitfinexcom/grenache) Distributed Hash Tables (DHT) microservices
 * [verification of distributed systems](https://github.com/CaitieM20/TheVerificationOfDistributedSystem)
 * [servify](https://github.com/MaiaVictor/servify) simple micro services
 * [hydra-express](https://github.com/flywheelsports/fwsp-hydra)
