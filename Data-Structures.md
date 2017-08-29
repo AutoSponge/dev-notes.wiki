@@ -1,3 +1,5 @@
+* [deep-div](https://github.com/mattphillips/deep-object-diff)
+
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
 - [xml2js](https://github.com/adrai/node-xml2js)
