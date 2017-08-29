@@ -81,6 +81,7 @@
 * [jpg optimizer](https://medium.com/@duhroach/reducing-jpg-file-size-e5b27df3257c#.nygv36xjd)
 * [browserdiet](https://browserdiet.com/calories/)
 * [lighthouse](https://github.com/GoogleChrome/lighthouse)
+  * [lightcrawler](https://github.com/github/lightcrawler)
 * [snippets](http://calendar.perfplanet.com/2014/performance-measurements-using-chrome-devtools-code-snippets/)
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
