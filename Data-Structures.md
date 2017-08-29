@@ -1,4 +1,4 @@
-* [deep-div](https://github.com/mattphillips/deep-object-diff)
+* [deep-object-diff](https://github.com/mattphillips/deep-object-diff)
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
