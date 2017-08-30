@@ -46,6 +46,7 @@
 * [screen reader tests](https://www.powermapper.com/tests/screen-readers/aria/)
 
 # Guides
+* [tooltips](https://www.sarasoueidan.com/blog/accessible-tooltips/)
 * [back-to-top](https://www.nngroup.com/articles/back-to-top/)
 * [writing accessible content](https://foxland.fi/writing-accessible-content/)
 * [alt text guide](https://www.abilitynet.org.uk/blog/five-golden-rules-compliant-alt-text)
