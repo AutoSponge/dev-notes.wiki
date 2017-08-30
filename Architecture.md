@@ -205,6 +205,3 @@
 
 # Microservice Frontend
 - [compoxure](https://github.com/tes/compoxure) express middleware
-
-# Event-sourcing
-- [kafka-node](https://github.com/SOHU-Co/kafka-node)
