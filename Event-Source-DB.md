@@ -1,1 +1,2 @@
 - [EventQL](https://github.com/eventql/eventql)
+- [kafka-node](https://github.com/SOHU-Co/kafka-node)
