@@ -5,3 +5,4 @@
 # Articles
 - [ES is awesome](https://dev.to/barryosull/event-sourcing-what-it-is-and-why-its-awesome)
 - [martin fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
+- [6 tips](http://danielwhittaker.me/2014/10/18/6-code-smells-cqrs-events-avoid/)
