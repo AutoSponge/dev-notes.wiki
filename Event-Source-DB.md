@@ -4,3 +4,4 @@
 
 # Articles
 - [ES is awesome](https://dev.to/barryosull/event-sourcing-what-it-is-and-why-its-awesome)
+- [martin fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
