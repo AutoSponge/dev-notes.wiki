@@ -137,6 +137,7 @@
 * [conventional-changelog tool](https://github.com/conventional-changelog)
 
 # Workflow
+* [remount-router](https://github.com/mustardamus/remount-router) Express router that remounts routes on file change
 * [my-macos](https://github.com/nikitavoloboev/my-mac-os) productivity tool chain
 * [labels](https://github.com/dwyl/labels) copy issue labels across github repos
 * [runjs](https://github.com/pawelgalazka/runjs)
