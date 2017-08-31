@@ -1,3 +1,4 @@
+* [browser-pack-flat](https://github.com/goto-bus-stop/browser-pack-flat) single scope for modules using browserify
 * [bili](https://github.com/egoist/bili) multiple format targets for module
 * [poi](https://github.com/egoist/poi)
 * [bonsai](https://github.com/pinterest/bonsai) visualize webpack deps
