@@ -1,4 +1,5 @@
 * [deep-object-diff](https://github.com/mattphillips/deep-object-diff)
+* [buffer-graph](https://github.com/yoshuawuyts/buffer-graph) execute fns on buffer changes
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
