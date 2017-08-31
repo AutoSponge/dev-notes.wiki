@@ -10,6 +10,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [prototyping with axure](https://www.axure.com/blog/accessibility-prototyping-axure-conversation-jennifer-sutton/)
 * [selectWoo](https://github.com/woocommerce/selectWoo) select-2 made accessible
 * [a11yproject](https://github.com/a11yproject/a11yproject.com) collection of examples
 * [dragon drop](http://harris-schneiderman.com/demos/dragon-drop/index.html)
