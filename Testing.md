@@ -13,6 +13,7 @@
 * [kantu for chrome](https://github.com/A9T9/Kantu-for-Chrome) selenium record macros for chrome
 
 # Testing Tools
+* [jest-in-case](https://github.com/Thinkmill/jest-in-case) jest with variations/scenarios
 * [puppeteer](https://github.com/GoogleChrome/puppeteer) headless chrome runner
 * [differencify](https://github.com/NimaSoroush/differencify) img diff testing
 * [chromeless](https://github.com/graphcool/chromeless) headless chrome
