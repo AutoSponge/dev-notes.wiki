@@ -3,6 +3,7 @@
 * [link uses](http://yoavweiss.github.io/link_htmlspecial_16)
 * [lazy techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/)
 * [yall](https://github.com/malchata/yall.js) yet another lazy loader
+* [lozad](https://github.com/ApoorvSaxena/lozad.js) lazy images with IntersectionObserver
 
 # CSS Inlining
 * [usus](https://github.com/gajus/usus)
