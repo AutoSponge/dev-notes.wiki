@@ -1,3 +1,6 @@
+# Caching
+* [cacheable-request](https://github.com/lukechilds/cacheable-request)
+
 # Preload, prefetch
 * [priorities](https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf)
 * [link uses](http://yoavweiss.github.io/link_htmlspecial_16)
