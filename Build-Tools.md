@@ -38,6 +38,7 @@
 * [sheetify](https://github.com/stackcss/sheetify) (css modules for browserify)
 * [absurdjs](https://github.com/krasimir/absurd) (generic preprocessor in js)
 * [restyle](https://github.com/WebReflection/restyle) (css in js)
+* [linaria](https://github.com/callstack-io/linaria) (css in js)
 * [jscss](https://www.npmjs.com/package/jscss) (css in js)
 * [jss](https://github.com/jsstyles/jss) (css in js)
 * [descartes](https://descartes.io/) (css in js)
