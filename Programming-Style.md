@@ -23,6 +23,7 @@
 * [promise-limit](https://github.com/featurist/promise-limit)
 
 # Streams
+* [most-core](https://github.com/mostjs/core)
 * [monograpm](http://thecodebarbarian.com/introducing-monogram-the-anti-odm-for-mongodb-nodejs.html) streaming mongo api
 * [syncthrough](https://github.com/mcollina/syncthrough)
 * [substack/stream handbook](https://github.com/substack/stream-handbook)
@@ -34,7 +35,6 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
-* [most-core](https://github.com/mostjs/core)
 * [posterus](https://github.com/Mitranim/posterus) async with cancellation
 * [moon-lang](https://github.com/MaiaVictor/moon-lang) functional language for etherium
 * [fastener](https://github.com/polytypic/fastener) functional zippers for json data
@@ -67,6 +67,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [most-core](https://github.com/mostjs/core)
 * [repatch](https://www.npmjs.com/package/repatch) dispatch reducers (inverted redux)
 * [dutier](https://github.com/luisvinicius167/dutier) similar to redux
 * [recompose](https://github.com/acdlite/recompose) React higher order function utilities
