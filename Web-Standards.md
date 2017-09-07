@@ -79,6 +79,7 @@
 * [AMP](https://developers.google.com/structured-data/carousels/top-stories#markup_specification)
 
 # Digital Publications (DPUB)
+* [webmentions](https://nicolas-hoizey.com/2017/07/so-long-disqus-hello-webmentions.html)
 * https://w3c.github.io/dpub-pwp/
 
 # Protocols
