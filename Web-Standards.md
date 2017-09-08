@@ -32,6 +32,7 @@
 * [resource cheat sheet](https://pbs.twimg.com/media/ClF6LgrUkAAx_Uz.jpg:large)
 
 # WebComponents
+* [polymer-modulizer](https://github.com/Polymer/polymer-modulizer) js bundle from wc
 * [gluon.js](https://github.com/ruphin/gluonjs)
 * [polymer-webpack-loader](https://github.com/webpack-contrib/polymer-webpack-loader)
 * [browser-capabilities](https://github.com/Polymer/browser-capabilities) detection lib
