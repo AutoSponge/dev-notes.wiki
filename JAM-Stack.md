@@ -60,6 +60,7 @@ jspm
 - [beginner guide](https://www.smashingmagazine.com/2016/08/a-beginners-guide-to-progressive-web-apps/)
 - [pwa.rocks](https://pwa.rocks/) examples
 - [Hacker News PWA Showdown](https://github.com/tastejs/hacker-news-pwas)
+- [preact+firebase example](https://dandenney.com/posts/front-end-dev/building-a-small-pwa-with-preact-and-firebase)
 
 # CSS
 
