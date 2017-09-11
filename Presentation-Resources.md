@@ -48,3 +48,4 @@ concept: Rejection vs. validation
 - [brad frost](http://bradfrost.com/blog/post/float-label-pattern/)
 
 http://w.brendandawes.com/blog/conferences
+- https://confs.tech/
