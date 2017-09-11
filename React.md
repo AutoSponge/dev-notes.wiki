@@ -7,3 +7,4 @@
 - [nivo](http://nivo.rocks/#/components) d3 + react components for graphing and charting
 - [vx](https://vx-demo.now.sh/gallery) d3 charts
 - [serverless shop](https://github.com/patrick-michelberger/serverless-shop)
+- [react-aria-live](https://github.com/AlmeroSteyn/react-aria-live)
