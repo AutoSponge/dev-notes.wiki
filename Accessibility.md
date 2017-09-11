@@ -1,3 +1,6 @@
+# Neutrality
+- [neutrality.wtf](http://www.neutrality.wtf/) highlight gender-biased verbiage
+
 # Empathy
 * [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
 * [a11y guides](https://github.com/larahogan/ally-resources)
