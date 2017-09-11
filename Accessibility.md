@@ -43,6 +43,7 @@
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
 # Reference
+* [html-aria](https://www.w3.org/TR/html-aria/)
 * [inclusive design posters](http://inclusivedesignprinciples.org/posters/multiple.pdf)
 * [aria-current](https://ljwatson.github.io/design-patterns/aria-current/)
 * [ibm: age and ability](https://www.ibm.com/blogs/age-and-ability/)
