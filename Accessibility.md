@@ -13,6 +13,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [aria-live in react](http://almerosteyn.com/2017/09/aria-live-regions-in-react)
 * [datepicker](https://axesslab.com/accessible-datepickers/)
 * [prototyping with axure](https://www.axure.com/blog/accessibility-prototyping-axure-conversation-jennifer-sutton/)
 * [selectWoo](https://github.com/woocommerce/selectWoo) select-2 made accessible
