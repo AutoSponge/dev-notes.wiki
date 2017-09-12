@@ -1,3 +1,4 @@
+* [FT polyfill.io](https://github.com/Financial-Times/polyfill-service)
 * [flexbugs](https://github.com/philipwalton/flexbugs) community curated fixes for flexbox issues
 * [polyfill strategy](https://philipwalton.com/articles/loading-polyfills-only-when-needed/)
 * [document-promises](https://github.com/jonathantneal/document-promises)
