@@ -51,6 +51,13 @@
 * [screen-reader attributes](https://www.powermapper.com/tests/screen-readers/attributes/)
 * [screen reader tests](https://www.powermapper.com/tests/screen-readers/aria/)
 
+# Contrast Ratios
+| wcag level    | normal < 24px | bold < 19px  |
+| ------------- |:-------------:| ------------:|
+| AA            | 4.5:1         |   3:1        |
+| AAA           | 7:1           |   4.5:1      |
+
+
 # Guides
 * [tooltips](https://www.sarasoueidan.com/blog/accessible-tooltips/)
 * [back-to-top](https://www.nngroup.com/articles/back-to-top/)
