@@ -1,3 +1,8 @@
+# Add this!
+- focus-within: https://css-tricks.com/almanac/selectors/f/focus-within/
+- make clear that :invalid works for no-js & constraint validation (custom message), aria-invalid for everything else (js only)
+- use js to remove required so that the instant validation suck doesn't happen, add it back on submit (leave aria-required the whole time?)
+
 # In Defense of Native Form Validations
 - [ppk pt1](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
 - [ppk pt2](https://medium.com/samsung-internet-dev/native-form-validation-part-2-552c78f563b)
