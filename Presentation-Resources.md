@@ -2,6 +2,11 @@
 - focus-within: https://css-tricks.com/almanac/selectors/f/focus-within/
 - make clear that :invalid works for no-js & constraint validation (custom message), aria-invalid for everything else (js only)
 - use js to remove required so that the instant validation suck doesn't happen, add it back on submit (leave aria-required the whole time?)
+- https://twitter.com/neiltyson/status/906893575916445696
+- use italics for placeholder and ensure contrast p.269 heydon
+- add reveal pw p.277
+- explain how native jumps to first invalid but only desirable for [enter] submit. Non-enter submit should display message above submit with affordance to first invalid p.282
+- debounce or swap live fields to prevent SR "stutter" on rapid changes p.286 or https://github.com/Heydon/on-demand-live-region or https://github.com/AlmeroSteyn/react-aria-live
 
 # In Defense of Native Form Validations
 - [ppk pt1](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
