@@ -1,2 +1,3 @@
 - [hub](https://github.com/github/hub) wrapper for git commands
 - [probot](https://github.com/probot/probot) bot that responds to github activity
+- [github templates](https://github.com/devspace/awesome-github-templates)
