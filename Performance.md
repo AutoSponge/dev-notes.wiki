@@ -8,6 +8,10 @@
 * [yall](https://github.com/malchata/yall.js) yet another lazy loader
 * [lozad](https://github.com/ApoorvSaxena/lozad.js) lazy images with IntersectionObserver
 
+# Perceived Performance
+- [turbolinks](https://github.com/turbolinks/turbolinks)
+- [jquery-pjax](https://github.com/defunkt/jquery-pjax)
+
 # CSS Inlining
 * [usus](https://github.com/gajus/usus)
 
