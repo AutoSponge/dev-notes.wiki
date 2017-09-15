@@ -10,6 +10,7 @@
 
 # Perceived Performance
 - [turbolinks](https://github.com/turbolinks/turbolinks)
+  - see [history issue](https://gitlab.com/gitlab-org/gitlab-ce/issues/21722) which relates to RAM useage
 - [jquery-pjax](https://github.com/defunkt/jquery-pjax)
 
 # CSS Inlining
