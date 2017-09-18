@@ -82,6 +82,7 @@
 * [svg icons as a service](https://icon.now.sh/)
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
 * [performant icons](https://github.com/jxnblk/geomicons-open)
+* [octicons](https://octicons.github.com/)
 
 # Tools
 * [forcefeed](https://github.com/Heydon/forceFeed) force content into html to test design responsiveness
