@@ -206,3 +206,6 @@
 
 # Microservice Frontend
 - [compoxure](https://github.com/tes/compoxure) express middleware
+
+# Email
+- [mail-for-good](https://github.com/freeCodeCamp/mail-for-good) email campaign manager
