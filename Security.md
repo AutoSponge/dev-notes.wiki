@@ -11,6 +11,7 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* [zaproxy](https://github.com/zaproxy/zaproxy) pente
 * [secure-password](https://www.npmjs.com/package/secure-password)
 * [braces](https://github.com/micromatch/braces) pattern matcher you can't DoS
 * [tamper-chrome](https://github.com/google/tamperchrome) extension for manipulating requests
