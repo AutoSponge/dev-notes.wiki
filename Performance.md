@@ -105,3 +105,6 @@
 
 # Native interface
 * [fastcall](https://github.com/cmake-js/fastcall) call C fns
+
+# Memory
+* [flat-js](https://github.com/lars-t-hansen/flatjs) flat memory lib for js
