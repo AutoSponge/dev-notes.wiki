@@ -18,6 +18,7 @@
 * [mnemonist](https://yomguithereal.github.io/mnemonist) collection of data structures in js
 
 # GraphQL
+* [graphcool](https://github.com/graphcool/graphql-playground) IDE for graphQL
 * [apollo](https://github.com/apollographql/apollo-client) graphQL clients
 * [create graphql](https://github.com/tmeasday/create-graphql-server) codegen
 * [graphql reference app](https://github.com/graphql/graphql-js)
