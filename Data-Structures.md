@@ -44,6 +44,7 @@
 * [noms](https://github.com/attic-labs/noms) versioned, forkable, syncable database
 
 # Graph
+* [ngraph path](https://github.com/anvaka/ngraph.path) efficient pathing in a graph
 * [jseg](https://github.com/brandonbloom/jseg)
 * [graph with topological sort](https://github.com/datavis-tech/graph-data-structure)
 * [graflow](https://github.com/pmros/graflow) streams as a graph structure
