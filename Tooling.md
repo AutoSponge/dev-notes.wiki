@@ -152,6 +152,7 @@
 * [phoenix](https://github.com/kasper/phoenix) mac osx scripting
 
 # Debugging
+* [tap reporter for humans](https://github.com/axross/tap-diff)
 * [standalone dev tools](https://github.com/asfktz/devtools-playground)
 * [node-report](https://github.com/nodejs/node-report)
 * [bugger-agents](https://github.com/buggerjs/bugger-agents) chrome remote debugging
