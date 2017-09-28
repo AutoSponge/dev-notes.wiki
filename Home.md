@@ -4,6 +4,7 @@ investigate kafka, samza and log projections (event source db?)
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
 
 # Other
+* [bluetooth without beacons](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e)
 * [ecma](https://github.com/WebReflection/ecma) es6 module loading shim
 * [type-right](https://github.com/rauschma/type-right) simple type system for js
 * [bash guide](https://github.com/Idnan/bash-guide)
