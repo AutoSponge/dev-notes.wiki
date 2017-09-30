@@ -1,0 +1,22 @@
+* [polymer-modulizer](https://github.com/Polymer/polymer-modulizer) js bundle from wc
+* [gluon.js](https://github.com/ruphin/gluonjs)
+* [polymer-webpack-loader](https://github.com/webpack-contrib/polymer-webpack-loader)
+* [browser-capabilities](https://github.com/Polymer/browser-capabilities) detection lib
+* [stencil](https://github.com/ionic-team/stencil) compiler for wc
+* [webcomponents everywhere](https://github.com/webcomponents/custom-elements-everywhere) common framework support for wc
+* [howto components](https://github.com/GoogleChrome/howto-components) google examples (a11y)
+* [framework tests](https://github.com/webcomponents/custom-elements-everywhere)
+* [polymer2 google i/o](https://www.polymer-project.org/blog/2017-05-26-polymer-at-io-17)
+* [predix](https://github.com/PredixDev/predix-seed) GE charting UI for iot
+* [building modern components](https://medium.com/@senthil_hi/building-a-ui-component-in-2017-and-beyond-1f6d5c4d464)
+* [register element polyfill](https://github.com/WebReflection/document-register-element)
+* [time elements](https://github.com/github/time-elements)
+* [spec](https://github.com/w3c/webcomponents)
+* [skate](http://skate.js.org/)
+* [delite](http://ibm-js.github.io/delite/) (ibm enterprise-class UI components)
+* [stamp](https://github.com/jcgregorio/stamp) (templates)
+* [html as custom elements](https://github.com/domenic/html-as-custom-elements)
+* [aws](https://www.youtube.com/watch?v=cRTko6m6U4A)
+* [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
+* [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
+* [nanocomponent-adapters](https://github.com/choojs/nanocomponent-adapters)
