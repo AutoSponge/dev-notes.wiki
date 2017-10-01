@@ -4,6 +4,7 @@
 * [basicHTML](https://github.com/WebReflection/basicHTML)
 
 # Diffing
+* [dominion](https://github.com/Gozala/dominion) off-thread 
 * [asm-dom](https://github.com/mbasso/asm-dom) vdom impl based on wasm/asm
 * [picodom](https://github.com/picodom/picodom)
 * [set-dom](https://www.npmjs.com/package/set-dom)
