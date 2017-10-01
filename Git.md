@@ -2,3 +2,4 @@
 - [probot](https://github.com/probot/probot) bot that responds to github activity
 - [github templates](https://github.com/devspace/awesome-github-templates)
 - [commit-to-github](https://github.com/Ramshackle-Jamathon/commit-to-github) commit to github without git
+- [github app example](https://github.com/gr2m/github-app-example)
