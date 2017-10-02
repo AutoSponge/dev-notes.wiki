@@ -3,3 +3,4 @@
 - [github templates](https://github.com/devspace/awesome-github-templates)
 - [commit-to-github](https://github.com/Ramshackle-Jamathon/commit-to-github) commit to github without git
 - [github app example](https://github.com/gr2m/github-app-example)
+- [github toc extension](https://github.com/arthurhammer/github-toc)
