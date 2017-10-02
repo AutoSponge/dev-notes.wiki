@@ -1,3 +1,4 @@
+* [zcomponent](https://github.com/mikeal/zcomponent) wc base class
 * [distjs](https://github.com/mikeal/distjs) webcomponents dist with npm
 * [polymer-modulizer](https://github.com/Polymer/polymer-modulizer) js bundle from wc
 * [gluon.js](https://github.com/ruphin/gluonjs)
