@@ -1,3 +1,4 @@
+* [distjs](https://github.com/mikeal/distjs) webcomponents dist with npm
 * [polymer-modulizer](https://github.com/Polymer/polymer-modulizer) js bundle from wc
 * [gluon.js](https://github.com/ruphin/gluonjs)
 * [polymer-webpack-loader](https://github.com/webpack-contrib/polymer-webpack-loader)
