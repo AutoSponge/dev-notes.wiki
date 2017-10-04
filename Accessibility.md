@@ -44,6 +44,7 @@
 * [react a11y](https://marcysutton.github.io/react-a11y-presentation/#/)
 * [custom selec](https://pattern-library.dequelabs.com/components/selects)
 * [combobo](https://schne324.github.io/combobo/demo/) combobox
+  - [other combo examples](http://www.webaxe.org/accessible-custom-select-dropdowns/)
 
 # Frameworks
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
