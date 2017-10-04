@@ -141,6 +141,7 @@
 
 # CMS (static site generator)
 * [jekyll-admin](https://github.com/jekyll/jekyll-admin)
+* [jekyll in gh-pages](http://zpbappi.com/jekyll-with-tags-archive-and-comments-in-github-pages/)
 
 # Client-side
 * [gio](https://gonzalo123.com/2014/12/01/enclosing-socket-io-websocket-connection-inside-a-html5-sharedworker/) sharedworker websockets
