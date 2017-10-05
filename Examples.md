@@ -27,6 +27,7 @@
 * [rest countries](https://restcountries.eu/)
 * [pdf in node](https://edgecoders.com/generating-a-pdf-with-express-in-node-js-d3ff5107dff1#.hanmsqbip)
   - [pdf-bot](https://github.com/esbenp/pdf-bot) generate pdfs in node
+  - [url-to-pdf](https://github.com/alvarcarto/url-to-pdf-api) microservice
 * [computing es6 template literals](http://www.2ality.com/2016/11/computing-tag-functions.html)
 
 # Bootstrap proj
