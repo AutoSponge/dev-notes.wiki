@@ -118,3 +118,6 @@
 
 # Responsive Emails
 * [mjml article](https://www.smashingmagazine.com/2017/01/making-responsive-html-email-coding-easy-with-mjml/)
+
+# Fonts
+- [ebay-font](https://github.com/eBay/ebay-font) font loading utility
