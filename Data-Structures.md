@@ -49,6 +49,9 @@
 * [graph with topological sort](https://github.com/datavis-tech/graph-data-structure)
 * [graflow](https://github.com/pmros/graflow) streams as a graph structure
 
+# Queue
+- [bull](https://github.com/OptimalBits/bull) persistent message queue based on redis
+
 # JSON
 * [quicktype](https://github.com/quicktype/quicktype) 
 * [introspected](https://github.com/WebReflection/introspected)
