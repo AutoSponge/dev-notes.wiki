@@ -59,3 +59,4 @@ concept: Rejection vs. validation
 
 http://w.brendandawes.com/blog/conferences
 - https://confs.tech/
+- https://github.com/conferenceradar/list
