@@ -34,6 +34,7 @@
 ## IDE plugins
 * [editorconfig](http://editorconfig.org/)
 * [prettier-standard](https://github.com/dtinth/prettier-standard-formatter)
+* [vscodecandothat](http://www.vscodecandothat.com/) vscode configs
 
 ## Linters
 * [bem lint](https://github.com/postcss/postcss-bem-linter)
