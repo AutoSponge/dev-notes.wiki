@@ -1,4 +1,6 @@
 * [shaolin](https://github.com/mikeal/shaolin) build wc with template literals
+  - [gza](https://github.com/mikeal/gza)
+  - [rza](https://github.com/mikeal/rza)
 * [zcomponent](https://github.com/mikeal/zcomponent) wc base class
 * [distjs](https://github.com/mikeal/distjs) webcomponents dist with npm
 * [polymer-modulizer](https://github.com/Polymer/polymer-modulizer) js bundle from wc
