@@ -1,3 +1,6 @@
+# TTS (Text-To-Speech)
+- [choo-tts](https://github.com/YerkoPalma/choo-tts)
+
 # Testing groups
 - https://access-works.com/
 - http://www.digitalaccessibilitycentre.org/
