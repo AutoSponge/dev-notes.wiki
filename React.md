@@ -10,3 +10,4 @@
 - [react-aria-live](https://github.com/AlmeroSteyn/react-aria-live)
 - [react native web](https://github.com/necolas/react-native-web)
 - [react storybook](https://github.com/storybooks/storybook) isolation & design tool
+- [react-static](https://github.com/nozzle/react-static)
