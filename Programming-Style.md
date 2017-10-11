@@ -11,6 +11,7 @@
 * [async-retry](https://github.com/zeit/async-retry)
 * [async-to-gen](https://github.com/leebyron/async-to-gen)
 * [awaiting](https://github.com/hunterloftis/awaiting) utilities for async/await pattern
+* [fasy](https://github.com/getify/fasy) FP iterator helpers that are async/generator aware
 
 ## Guides
 * [clean code js](https://github.com/ryanmcdermott/clean-code-javascript)
