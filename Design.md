@@ -10,6 +10,7 @@
 * [playground](https://mozilladevelopers.github.io/playground/)
 * [learn css grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 * [jen simmons lab](http://labs.jensimmons.com/)
+* [CSSDevConf preso](http://brendastorer.com/presentations/2017-10-CSSDevConf)
 
 # Lists
 * [awesome design](https://github.com/gztchan/awesome-design)
