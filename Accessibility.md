@@ -67,6 +67,8 @@
 | AA            | 4.5:1         |   3:1        |
 | AAA           | 7:1           |   4.5:1      |
 
+* [react-image-palette](https://github.com/FormidableLabs/react-image-palette) contrast text on images
+
 
 # Guides
 * [bbc (role) guides](https://bbc-news.github.io/accessibility-news-and-you/)
