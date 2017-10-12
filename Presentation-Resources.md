@@ -20,6 +20,7 @@
   - https://www.buzzfeed.com/regajha/how-privileged-are-you?utm_term=.ra88Reb11#.feKvJBExx
   - (language) accent
 1. Expectations don't always cross boundaries (org, state, country) think students, employees, business partners, satellite offices, acquisitions
+1. [Testing with PWD](https://axesslab.com/seven-tips-for-user-testing-with-users-with-disabilities/)
 
 ## Things to Research
 - institutional change (reasons for change, mechanisms, etc.)
