@@ -1,4 +1,9 @@
-# Add this!
+# policy
+
+- [7-steps to it a11y compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
+- [building a11y](https://medium.com/@mgifford/building-in-digital-accessibility-d265235ce8e2)
+
+# a11yform
 - focus-within: https://css-tricks.com/almanac/selectors/f/focus-within/
 - make clear that :invalid works for no-js & constraint validation (custom message), aria-invalid for everything else (js only)
 - use js to remove required so that the instant validation suck doesn't happen, add it back on submit (leave aria-required the whole time?)
@@ -8,7 +13,7 @@
 - explain how native jumps to first invalid but only desirable for [enter] submit. Non-enter submit should display message above submit with affordance to first invalid p.282
 - debounce or swap live fields to prevent SR "stutter" on rapid changes p.286 or https://github.com/Heydon/on-demand-live-region or https://github.com/AlmeroSteyn/react-aria-live
 
-# In Defense of Native Form Validations
+## In Defense of Native Form Validations
 - [ppk pt1](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
 - [ppk pt2](https://medium.com/samsung-internet-dev/native-form-validation-part-2-552c78f563b)
 - [ppk files](https://quirksmode.org/forms/)
@@ -19,34 +24,34 @@
 - [dq art](https://www.deque.com/blog/accessible-client-side-form-validation-html5-wai-aria/)
 - [inline errors](https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible?s=2017-04-04-how-to-make-error-messages-accessible)
 
-# React
+## React
 - [react approaches](http://moduscreate.com/reactjs-form-validation-approaches/)
 - [react patterns](https://medium.com/@gaperton/managing-state-and-forms-with-react-part-1-12eacb647112)
 - [react-redux-form](https://davidkpiano.github.io/react-redux-form/docs/guides/compare-redux-form.html)
 - [redux-form](https://github.com/erikras/redux-form)
 
-# Other
+## Other
 - [polyfill?](http://tests-anciens.ljouhet.net/webshims/demos/webforms/1-webforms-lang-custom-bubble.html)
   - [polyfill](https://css-tricks.com/form-validation-part-3-validity-state-api-polyfill/)
 - [paul j adams - forms](https://www.deque.com/blog/accessible-client-side-form-validation-html5/)
 - [paul j adams - preso](http://pauljadam.com/forma11y/)
 
-Issues: 
+## Issues: 
 - AT does not read the custom validationMessage
 - AT does not read the default validationMessage
 - aria-invalid=true does not set checkValidity to false
 - aria-invalid=true does not trigger :invalid css selector
 
-Pros:
+## Pros:
 - Jumps to the invalid field on submit
 - [i18n](https://w3c.github.io/html/sec-forms.html#implementation-notes) when browsers support it, you're good
 - first rule of aria is don't use aria if you don't have to
 
-Warn:
+## Warn:
 - don't break autofill/autocomplete
 - aria-hidden doesn't work on labels
 
-Ref:
+## Ref:
 - [attr MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/attr)
 - [caniuse constraint-validation api](http://caniuse.com/#feat=constraint-validation)
 - [ppk's form table](https://quirksmode.org/dom/forms/index.html)
@@ -54,7 +59,7 @@ Ref:
 
 concept: Rejection vs. validation
 
-# Float-labels
+## Float-labels
 - [brad frost](http://bradfrost.com/blog/post/float-label-pattern/)
 
 http://w.brendandawes.com/blog/conferences
