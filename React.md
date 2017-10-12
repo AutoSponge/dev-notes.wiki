@@ -13,3 +13,4 @@
 - [react-cdk](https://github.com/storybooks/react-cdk) component design kit
 - [react-static](https://github.com/nozzle/react-static)
 - [react-sketchapp](https://github.com/airbnb/react-sketchapp)
+- [universal-async-component](https://github.com/lyft/universal-async-component)
