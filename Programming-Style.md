@@ -32,6 +32,7 @@
 * [mississippi](https://github.com/maxogden/mississippi) stream utility fns
 * [steed](https://github.com/mcollina/steed) mafintosh utility lib
 * [node-stream-buffer](https://github.com/samcday/node-stream-buffer) streams backed by buffers
+* [Guide to using WHATWG streams](https://www.sitepen.com/blog/2017/10/02/a-guide-to-faster-web-app-io-and-data-operations-with-streams/)
 
 # Object-oriented
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
