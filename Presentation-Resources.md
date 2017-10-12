@@ -1,5 +1,30 @@
-# A Developers Guide to Web Accessibility in the Enterprise
+# A Developer's Guide to Web Accessibility in the Enterprise
 
+"A developer" (aka 'me')
+
+## Outline
+1. History of policy, law, regulation, legal actions, technology:accessibility
+1. Tolerated vs. apprecaited
+1. priviledge
+  - Steady employment for year(s)
+  - Do not fear getting fired or laid off
+  - Do not rely on employer for benefits or care that would not be available if unemployed
+  - I can work onsite (provide my own transportation)
+  - I'm a citizen (no IH1 costs/issues)
+  - I didn't go through a "scholarship" program
+  - I'm a senior developer
+  - Invisible disability
+  - White
+  - Cisgender
+  - Hetero(ish)
+  - https://www.buzzfeed.com/regajha/how-privileged-are-you?utm_term=.ra88Reb11#.feKvJBExx
+  - (language) accent
+  - 
+
+## Things to Research
+- institutional change (reasons for change, mechanisms, etc.)
+
+## Notes
 - joke: Not _The_ Enterprise :rocket:
 - meme: Your policies are bad and you should feel bad
 - [7-steps to it a11y compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
