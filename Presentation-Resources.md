@@ -19,7 +19,7 @@
   - Hetero(ish)
   - https://www.buzzfeed.com/regajha/how-privileged-are-you?utm_term=.ra88Reb11#.feKvJBExx
   - (language) accent
-  - 
+1. Expectations don't always cross boundaries (org, state, country) think students, employees, business partners, satellite offices, acquisitions
 
 ## Things to Research
 - institutional change (reasons for change, mechanisms, etc.)
@@ -32,6 +32,7 @@
 - [maturity model](https://developer.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/)
 - [ebay preso] MISSING
   - [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details)
+- [eu directive](https://axesslab.com/web-accessibility-directive/)
 
 # a11y design
 - [volume](https://uxdesign.cc/the-worst-volume-control-ui-in-the-world-60713dc86950)
