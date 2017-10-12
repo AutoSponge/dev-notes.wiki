@@ -3,6 +3,12 @@
 - [7-steps to it a11y compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
 - [building a11y](https://medium.com/@mgifford/building-in-digital-accessibility-d265235ce8e2)
 
+# a11y design
+- [volume](https://uxdesign.cc/the-worst-volume-control-ui-in-the-world-60713dc86950)
+- [volume](https://www.designernews.co/stories/84443-redditors-design-worst-volume-sliders-possible)
+- [phone](https://qz.com/679782/programmers-imagine-the-most-ridiculous-ways-to-input-a-phone-number/)
+
+
 # a11yform
 - focus-within: https://css-tricks.com/almanac/selectors/f/focus-within/
 - make clear that :invalid works for no-js & constraint validation (custom message), aria-invalid for everything else (js only)
