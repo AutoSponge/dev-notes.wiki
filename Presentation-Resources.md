@@ -1,5 +1,6 @@
-# policy
+# A Developers Guide to Web Accessibility in the Enterprise
 
+- joke: Not __The__ Enterprise :rocket: 
 - [7-steps to it a11y compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
 - [building a11y](https://medium.com/@mgifford/building-in-digital-accessibility-d265235ce8e2)
 - [maturity model](https://developer.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/)
