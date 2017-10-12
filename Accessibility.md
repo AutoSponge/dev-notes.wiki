@@ -71,6 +71,7 @@
 
 
 # Guides
+* [smartphone a11y](http://simplyaccessible.com/article/smartphone-a11y-primer-1/)
 * [bbc (role) guides](https://bbc-news.github.io/accessibility-news-and-you/)
 * [tooltips](https://www.sarasoueidan.com/blog/accessible-tooltips/)
 * [back-to-top](https://www.nngroup.com/articles/back-to-top/)
