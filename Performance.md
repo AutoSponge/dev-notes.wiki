@@ -27,6 +27,7 @@
 * [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
 * [sharp](https://github.com/lovell/sharp) image processing
 * [website speed test img analysis](https://www.smashingmagazine.com/2017/07/website-speed-test-image-analysis-tool/)
+* [squip](https://github.com/technopagan/sqip) svg img placeholder
 
 
 # Streaming JSON
