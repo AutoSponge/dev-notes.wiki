@@ -7,6 +7,7 @@
 * [lazy techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/)
 * [yall](https://github.com/malchata/yall.js) yet another lazy loader
 * [lozad](https://github.com/ApoorvSaxena/lozad.js) lazy images with IntersectionObserver
+* [lazysizes](https://github.com/aFarkas/lazysizes) SEO-friendly lazy load images
 * [progressive-image](https://github.com/craigbuckler/progressive-image.js) no deps, retina support
 
 # Perceived Performance
