@@ -69,6 +69,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [redux-zero](https://github.com/concretesolutions/redux-zero)
 * [most-core](https://github.com/mostjs/core)
 * [repatch](https://www.npmjs.com/package/repatch) dispatch reducers (inverted redux)
 * [dutier](https://github.com/luisvinicius167/dutier) similar to redux
