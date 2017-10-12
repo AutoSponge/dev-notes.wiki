@@ -30,6 +30,8 @@
 - [7-steps to it a11y compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
 - [building a11y](https://medium.com/@mgifford/building-in-digital-accessibility-d265235ce8e2)
 - [maturity model](https://developer.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/)
+- [ebay preso] MISSING
+  - [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details)
 
 # a11y design
 - [volume](https://uxdesign.cc/the-worst-volume-control-ui-in-the-world-60713dc86950)
