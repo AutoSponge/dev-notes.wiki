@@ -196,6 +196,7 @@
 * [cycle hmr](https://github.com/Widdershin/cycle-restart)
 
 # Dev Tool Authoring
+* [terminal-kit](https://github.com/cronvel/terminal-kit)
 * [cli es6](https://github.com/keithwhor/cmnd)
 * [interactive cli](https://github.com/jonbho/nicl)
 * [vorpal](https://github.com/dthree/vorpal)
