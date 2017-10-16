@@ -3,6 +3,7 @@
 * [browser-server](https://github.com/mafintosh/browser-server)
 
 # Validators
+* [swagger-test](https://github.com/rodrigosetti/swagger-test) property-based testing for swagger APIs
 * [snap-shot demo with tape](https://github.com/bahmutov/snap-shot-core-tape-demo)
 * [spok](https://github.com/thlorenz/spok) spec-based testing of objects for TAP
 * [css, html, mobile](https://www.w3.org/developers/tools/)
