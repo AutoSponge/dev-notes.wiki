@@ -1,3 +1,4 @@
+* [custom-attributes](https://github.com/matthewp/custom-attributes) similar to web components but for attr
 * [cs-v0](https://github.com/WebReflection/ce-v0)
 * [shaolin](https://github.com/mikeal/shaolin) build wc with template literals
   - [gza](https://github.com/mikeal/gza)
