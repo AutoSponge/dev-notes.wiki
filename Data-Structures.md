@@ -51,6 +51,7 @@
 
 # Queue
 - [bull](https://github.com/OptimalBits/bull) persistent message queue based on redis
+- [workq](https://github.com/delvedor/workq) minimalist queue with async/await support
 
 # JSON
 * [quicktype](https://github.com/quicktype/quicktype) 
