@@ -87,6 +87,7 @@
 * [html minifier](http://robinosborne.co.uk/2016/05/30/the-last-frontier-of-minification-html/)
 
 # Package Management
+- [ascjs](https://github.com/WebReflection/ascjs) ES2015 to CommonJS import/export transformer
 - [esm](https://github.com/standard-things/esm) es modules today
 - [babel module recipe](http://2ality.com/2017/07/npm-packages-via-babel.html)
 - [generator-node-bahmutov](https://github.com/bahmutov/generator-node-bahmutov) gleb's custom workflow
