@@ -15,3 +15,4 @@
 - [react-static](https://github.com/nozzle/react-static)
 - [react-sketchapp](https://github.com/airbnb/react-sketchapp)
 - [universal-async-component](https://github.com/lyft/universal-async-component)
+- [mastani](https://github.com/mydearxym/mastani) a react boilerplate build with next.js / mobx / mobx-state-tree / style-component / Rx.js / ramda
