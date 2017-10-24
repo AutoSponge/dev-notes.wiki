@@ -11,6 +11,7 @@
 * [learn css grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
 * [jen simmons lab](http://labs.jensimmons.com/)
 * [CSSDevConf preso](http://brendastorer.com/presentations/2017-10-CSSDevConf)
+* [Slack example](https://slack.engineering/rebuilding-slack-com-b124c405c193)
 
 # Lists
 * [awesome design](https://github.com/gztchan/awesome-design)
