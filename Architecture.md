@@ -45,6 +45,7 @@
 * [pkglink](https://github.com/jeffbski/pkglink) hard link duplicate packages
 
 # Containers
+* [lando](https://github.com/lando/lando) docker-based development dependencies
 * [docker ebook series](https://github.com/thenewstack/docker-and-containers-ebooks)
 * [dusty](https://github.com/gamechanger/dusty)
 * [koa, docker](http://blog.bandwidth.com/intro-to-simple-docker-with-node-koa/)
