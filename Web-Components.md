@@ -1,3 +1,10 @@
+# Articles/Presentations
+- [the web component experience](http://jeremenichelli.io/2017/10/the-web-components-experience/)
+* [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
+* [aws](https://www.youtube.com/watch?v=cRTko6m6U4A)
+* [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
+
+# Libs
 * [custom-attributes](https://github.com/matthewp/custom-attributes) similar to web components but for attr
 * [cs-v0](https://github.com/WebReflection/ce-v0)
 * [shaolin](https://github.com/mikeal/shaolin) build wc with template literals
@@ -23,7 +30,4 @@
 * [delite](http://ibm-js.github.io/delite/) (ibm enterprise-class UI components)
 * [stamp](https://github.com/jcgregorio/stamp) (templates)
 * [html as custom elements](https://github.com/domenic/html-as-custom-elements)
-* [aws](https://www.youtube.com/watch?v=cRTko6m6U4A)
-* [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
-* [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
 * [nanocomponent-adapters](https://github.com/choojs/nanocomponent-adapters)
