@@ -35,6 +35,7 @@
   - [oatmeal](https://www.gitbook.com/book/ebay/oatmeal/details)
 - [eu directive](https://axesslab.com/web-accessibility-directive/)
 - [what to expect when you're expecting accessibility](https://accessibility.blog.gov.uk/2016/12/02/how-to-make-accessibility-easier-for-service-teams/)
+- [7 steps to compliance](https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance)
 
 # a11y design
 - [volume](https://uxdesign.cc/the-worst-volume-control-ui-in-the-world-60713dc86950)
