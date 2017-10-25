@@ -54,6 +54,7 @@
 - [workq](https://github.com/delvedor/workq) minimalist queue with async/await support
 
 # JSON
+* [streamdata.io-events](https://github.com/jekrb/streamdata.io-events)
 * [quicktype](https://github.com/quicktype/quicktype) 
 * [introspected](https://github.com/WebReflection/introspected)
 * [jsonata](https://github.com/jsonata-js/jsonata) json query and transforming
