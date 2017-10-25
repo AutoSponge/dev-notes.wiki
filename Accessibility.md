@@ -20,6 +20,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [accordion](https://github.com/scottaohara/accessible_accordions)
 * [teach accessibility tutorials](https://teachaccess.github.io/tutorial/)
 * [aria-live in react](http://almerosteyn.com/2017/09/aria-live-regions-in-react)
 * [datepicker](https://axesslab.com/accessible-datepickers/)
