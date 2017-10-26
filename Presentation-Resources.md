@@ -1,5 +1,71 @@
 # A Developer's Guide to Web Accessibility in the Enterprise
 
+Objectives:
+VISION (we don’t actually care about MISSION -- see “sue everybody”):
+Developer speak: this system is already in production and you can’t turn it off but you can change
+https://www.buzzfeed.com/summeranne/what-office-jargon-actually-means
+http://webcache.googleusercontent.com/search?q=cache:IkZzR11zatUJ:www.businessinsider.com/what-corporate-buzzwords-really-mean-2016-11+&cd=3&hl=en&ct=clnk&gl=us 
+http://llero.net/corporate-slang-speak-business-jargon-at-work/ 
+https://www.straightnorth.com/company/marketing-resources/150-business-jargon-fixes/ 
+system testing/regression testing https://en.wikipedia.org/wiki/Software_testing
+Black box approach - don’t worry about implementation details here
+code coverage : automated a11y testing
+fault injection : report an accessibility issue?
+In developer language: purpose of the system/core spec/non-negotiable requirements
+Help developers understand the attributes of an organization that creates accessible products
+https://en.wikipedia.org/wiki/Conway%27s_law therefore we need the enterprise to be compatible with an accessible product
+(metrics ? WCAG 2.0+ AA+ compliance)
+Outline of accessible product features (reflect them in the enterprise)
+STRATEGIC ACTION:
+Integration testing
+Get developers of privilege to step up and speak out in their organizations to advocate for accessibility as a product goal
+Tolerated vs. appreciated
+TACTICAL ACTION:
+Unit testing
+Give developers some tools and strategies to combat the myths, misinformation, and lack of leadership
+Coach vs. leader (You either don’t know or don’t care. I can only fix one of those.)
+
+Saying without saying (indirect via others)
+Frontend and backend https://en.wikipedia.org/wiki/Ousterhout%27s_dichotomy: IT and Enterprise
+The love-hate of policy: https://medium.com/@WordcorpGlobal/programming-doesnt-require-talent-or-even-passion-11422270e1e4 
+Coding vs. Programming : typing vs. thinking
+Love the final product/result/solving problems | hate the slogging/grinding/toiling
+We’re lazy and someone is making us code (hate)
+Lazy tools =  frameworks, automation, code reuse, 
+WCAG = platform agnostic, language agnostic, open source application framework (trick, use ISO 40500 standard, can even be purchased lol!)
+
+Before the hire: Interview questions
+After the hire:
+After you leave?:
+https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance
+https://hbr.org/1993/11/changing-the-mind-of-the-corporation
+
+Is the enterprise software or hardware?
+
+Enterprise means business, company (but avoid Enterprise Architecture because that means something else)
+It’s my responsibility > my company > my govt > society
+
+https://www.w3.org/WAI/impl/Overview.html 
+Audit sounds like a singular activity or at least one done infrequently and is tightly coupled to compliance.
+
+
+I’m going to give you ideas how you can support accessibility in your own organizations
+
+An org when faced with addressing accessibility: ignore, “bolt-on” modification, build it in from the beginning
+Blindfold => death, stagnation, loss comp adv.
+Bandage => inefficiency, inconsistency, missed opportunities (Don Quixote) (compliance driven usually) surface area (medic)
+Meeting requirements / compliance doesn’t ensure accessibility
+Ballpark (if you build it, they will come) => But how do you refactor the enterprise? (define enterprise with examples) joke: not the rental car, not the space ship…
+Building the ballpark: https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance 
+System-based, permeates the enterprise (not siloed) (ebay example)
+Roles in supporting the change/development process
+Conway’s law - https://en.wikipedia.org/wiki/Conway%27s_law 
+Accessibility corollary
+Where does your org fall (static analysis)
+
+http://blog.danielna.com/2017/09/14/creating-an-accessibility-engineering-practice.html 
+
+
 "A developer" (aka 'me')
 
 ## Outline
