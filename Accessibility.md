@@ -131,6 +131,7 @@
 * [inclusive (microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 
 # Tools
+* [the a11y machine](https://github.com/liip/TheA11yMachine) crawler with reporting
 * [github/accessibilityjs](https://github.com/github/accessibilityjs)
 * [bookoo](https://a11y.ltd/bookoo)
 * [w3c color contrast analyzer](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwigvqvpjujTAhVGziYKHaF7AG0QFgg5MAM&url=https%3A%2F%2Fchrome.google.com%2Fwebstore%2Fdetail%2Fcolor-contrast-analyzer%2Fdagdlcijhfbmgkjokkjicnnfimlebcll%3Fhl%3Den&usg=AFQjCNGpjYchYC56vW2oyjGdq2RI6nQAxA) works for images
