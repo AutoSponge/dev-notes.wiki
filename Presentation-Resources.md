@@ -1,7 +1,5 @@
 # A Developer's Guide to Web Accessibility in the Enterprise
 
-- https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/icc/25/5/10.1093_icc_dtw027/3/dtw027.pdf?Expires=1509224675&Signature=Exk~GtI09U-O1OACeM6jDdi-WgOLUZ-cB0tg051Dqy3DeWEyQSnEFfwwK27RtHGFwalUKhEKZTtxKY5A7pbc6UfMIKnO112QZPVzsxZdm06q9rlDr1AZucAq8X9u~kaa8aVgLlDkSeD2gnJXqTOek5PAcJRynmThqfjnkKh9DnhgCn5FcHlyhWry1DyVdA5hhHY-cRQ~~dx6jCxC7pEM-5NyAE1CfeXHavIBRiXkM1RMWyhrNf3vFFafuUc8-LqpCkO0LX9vANbHnQDnGhapUG8Gs5nJA-tKkw7RR9nkjMgapGUPtAA1JdWbgIDWAISu2Uj7JQja4HQUQzd1~ELXzA__&Key-Pair-Id=APKAIUCZBIA4LVPAVW3Q
-
 - http://www.hbs.edu/faculty/Publication%20Files/08-039_1861e507-1dc1-4602-85b8-90d71559d85b.pdf
 
 - https://www.processexcellencenetwork.com/lean-six-sigma-business-transformation/articles/5-quality-failures-that-shook-the-world
