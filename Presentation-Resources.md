@@ -1,5 +1,7 @@
 # A Developer's Guide to Web Accessibility in the Enterprise
 
+- http://www.supplychaintoday.com/demings-14-points-total-quality-management-tqm/
+
 - http://www.hbs.edu/faculty/Publication%20Files/08-039_1861e507-1dc1-4602-85b8-90d71559d85b.pdf
 
 - https://www.processexcellencenetwork.com/lean-six-sigma-business-transformation/articles/5-quality-failures-that-shook-the-world
