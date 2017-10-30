@@ -11,6 +11,7 @@
 # Empathy
 * [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
 * [a11y guides](https://github.com/larahogan/ally-resources)
+* [funkify](https://chrome.google.com/webstore/detail/funkify-disability-simula/ojcijjdchelkddboickefhnbdpeajdjg)
 
 # Libraries
 * [on-demand live region](https://github.com/Heydon/on-demand-live-region)
