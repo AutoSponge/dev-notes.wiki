@@ -81,6 +81,7 @@
 * [localstack](https://github.com/atlassian/localstack) aws stack on your local
 
 # SSR
+* [prerender-node](https://github.com/prerender/prerender-node)
 * [ssr vs csr](https://medium.com/walmartlabs/the-benefits-of-server-side-rendering-over-client-side-rendering-5d07ff2cefe8)
 * [rendertron](https://github.com/GoogleChrome/rendertron) headless chrome rendering
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
