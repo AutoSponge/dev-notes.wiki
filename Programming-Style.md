@@ -70,6 +70,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [redux-observable](https://github.com/redux-observable/redux-observable) rxjs5 + redux
 * [redux-zero](https://github.com/concretesolutions/redux-zero)
 * [most-core](https://github.com/mostjs/core)
 * [repatch](https://www.npmjs.com/package/repatch) dispatch reducers (inverted redux)
