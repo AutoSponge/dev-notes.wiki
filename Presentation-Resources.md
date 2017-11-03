@@ -1,3 +1,63 @@
+http://www.cbc.ca/arts/everyone-is-temporarily-able-bodied-this-halifax-exhibit-brings-together-aging-and-disability-1.4368983 
+
+http://blog.danielna.com/2017/09/14/creating-an-accessibility-engineering-practice.html 
+
+https://www.processexcellencenetwork.com/lean-six-sigma-business-transformation/articles/5-quality-failures-that-shook-the-world 
+
+“Responsibility is a unique concept; it can only reside and inhere within a single individual”
+https://www.qualitydigest.com/inside/twitter-ed/who-responsible-quality.html# 
+https://www.peatworks.org/conversations/accessibility-leaders 
+
+
+Accessibility Coordinator
+Policy
+Procurement Process
+
+Solicit Feedback
+Manual Testing
+Automated Testing
+Remediation
+Training
+
+Funny story about introducing myself as a developer to a property developer and neither understanding what the other was talking about.
+
+Corporate development refers to the planning and execution of strategies to meet organizational objectives.
+
+Business development is the creation of long-term value for an organization from customers, markets, and relationships.
+
+Software development is the process of computer programming, documenting, testing, and bug fixing involved in creating and maintaining applications and frameworks resulting in a software product.
+
+http://www.ivtnetwork.com/article/role-senior-leadership-quality-risk-management 
+http://fortune.com/2016/03/30/most-disappointing-leaders/ 
+
+
+Why = purpose
+Balance concerns of stakeholders: business managers, owners, users and operators
+Constraints: legal, social, financial, competitive, and technology concerns
+how it’s implemented => 
+Quality attributes: fault-tolerance, backward compatibility, extensibility, reliability, maintainability, availability, security, usability, and other such –ilities
+
+Where is accessibility? Business capability or Quality attribute? Is it a “what” or a “how”?
+When is the right time to talk about accessibility in SDLC? 
+
+
+I’m going to give you ideas how you can support accessibility in your own organizations
+
+An org when faced with addressing accessibility: ignore, “bolt-on” modification, build it in from the beginning
+Blindfold => death, stagnation, loss comp adv.
+Bandage => inefficiency, inconsistency, missed opportunities (Don Quixote) (compliance driven usually) surface area (medic)
+Meeting requirements / compliance doesn’t ensure accessibility
+Ballpark (if you build it, they will come) => But how do you refactor the enterprise? (define enterprise with examples) joke: not the rental car, not the space ship…
+Building the ballpark: https://er.educause.edu/articles/2017/9/seven-steps-toward-it-accessibility-compliance 
+System-based, permeates the enterprise (not siloed) (ebay example)
+Roles in supporting the change/development process
+Conway’s law - https://en.wikipedia.org/wiki/Conway%27s_law 
+Accessibility corollary
+Where does your org fall (static analysis)
+
+http://blog.danielna.com/2017/09/14/creating-an-accessibility-engineering-practice.html 
+
+
 # A Developer's Guide to Web Accessibility in the Enterprise
 
 - http://www.supplychaintoday.com/demings-14-points-total-quality-management-tqm/
