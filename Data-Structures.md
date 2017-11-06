@@ -2,6 +2,7 @@
 * [buffer-graph](https://github.com/yoshuawuyts/buffer-graph) execute fns on buffer changes
 * [keyv](https://github.com/lukechilds/keyv) key-value with multiple backends
 * [js-lru](https://github.com/rsms/js-lru) lru cache
+* [negative-array](https://github.com/sindresorhus/negative-array)
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
