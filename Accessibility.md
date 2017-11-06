@@ -14,6 +14,7 @@
 * [funkify](https://chrome.google.com/webstore/detail/funkify-disability-simula/ojcijjdchelkddboickefhnbdpeajdjg)
 
 # Libraries
+* [cupper](https://github.com/ThePacielloGroup/cupper) accessible documentation builder
 * [on-demand live region](https://github.com/Heydon/on-demand-live-region)
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
