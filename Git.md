@@ -8,3 +8,4 @@
 - [gh-pages and SPAs](https://dev.to/_evansalter/github-pages-and-single-page-apps)
 - [gitpoint](https://github.com/gitpoint/git-point) github client for mobile
 - [git-tips](https://github.com/git-tips/tips)
+- [flight-rules](https://github.com/k88hudson/git-flight-rules) common issues with git
