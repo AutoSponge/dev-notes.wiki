@@ -22,6 +22,7 @@
 
 ## Promises
 * [promise-limit](https://github.com/featurist/promise-limit)
+* [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
 * [repsonse](https://github.com/mikeal/response) streaming response lib for server
