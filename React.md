@@ -1,6 +1,7 @@
 # Articles
 
 - [react-a11y](http://simplyaccessible.com/article/react-a11y/)
+- [react-bits](https://github.com/vasanthk/react-bits) tips and tricks
 
 # Libs
 - [svg-annotations](https://github.com/susielu/react-annotation) svg sorcery
