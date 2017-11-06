@@ -126,3 +126,6 @@
 
 # Fonts
 - [ebay-font](https://github.com/eBay/ebay-font) font loading utility
+
+# Typography
+- [tufte-css](https://github.com/edwardtufte/tufte-css) book style typography
