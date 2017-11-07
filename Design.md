@@ -14,6 +14,7 @@
 * [Slack example](https://slack.engineering/rebuilding-slack-com-b124c405c193)
 
 # Lists
+* [pattern library director](https://github.com/marcelosomers/pattern-library-directory)
 * [awesome design](https://github.com/gztchan/awesome-design)
 
 # Photography
