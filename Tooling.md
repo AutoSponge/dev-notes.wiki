@@ -159,6 +159,7 @@
 * [indoc](https://github.com/zlsa/indoc/)
 
 # Presentation and Demo Tools
+* [comment-value](https://github.com/bahmutov/comment-value)
 * [aperture](https://github.com/wulkano/aperture) screen recording in macos
 * [carbon](https://github.com/dawnlabs/carbon) images of code
 * [render md js](https://github.com/ryanflorence/render-markdown-javascript) markdown and js
