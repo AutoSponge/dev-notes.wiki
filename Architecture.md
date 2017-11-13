@@ -34,6 +34,7 @@
 
 # A/B
 * [alephbet](https://github.com/Alephbet/alephbet)
+* [wasabi](https://github.com/intuit/wasabi)
 
 # CMS
 * [netlify-cms](https://github.com/netlify/netlify-cms) git-based cms (built with React)
