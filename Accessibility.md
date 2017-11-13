@@ -79,6 +79,7 @@
 
 
 # Guides
+* [pdf accessibility](https://static1.squarespace.com/static/596550e11b10e3b08e9e2fa1/t/5a00df0171c10bc51a303e83/1510006531578/Unravelling+PDF+A11y.pdf)
 * [alt texts](https://axesslab.com/alt-texts)
 * [smartphone a11y](http://simplyaccessible.com/article/smartphone-a11y-primer-1/)
 * [bbc (role) guides](https://bbc-news.github.io/accessibility-news-and-you/)
