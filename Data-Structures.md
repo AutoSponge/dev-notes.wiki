@@ -29,6 +29,7 @@
 * [lokka](https://github.com/kadirahq/lokka) js client
 
 # Filesystem
+* [jsondown](https://github.com/toolness/jsondown) leveldown replacement that saves json on disk
 * [sane](https://github.com/amasad/sane) fs watched with sane defaults
 
 # Blockchain
