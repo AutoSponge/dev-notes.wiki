@@ -22,6 +22,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [polaris](https://polaris.shopify.com/) shopify's styleguide
 * [checklist](https://github.com/Heydon/inclusive-design-checklist)
 * [accordion](https://github.com/scottaohara/accessible_accordions)
 * [teach accessibility tutorials](https://teachaccess.github.io/tutorial/)
