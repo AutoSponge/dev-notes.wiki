@@ -88,6 +88,7 @@
 * [smashing mag design guide](https://www.smashingmagazine.com/style-guide/)
 
 # Icons
+* [simple icons](https://github.com/simple-icons/simple-icons/tree/develop/icons) popular brands as svg
 * [svg icons as a service](https://icon.now.sh/)
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
 * [performant icons](https://github.com/jxnblk/geomicons-open)
