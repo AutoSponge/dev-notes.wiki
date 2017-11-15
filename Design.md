@@ -94,6 +94,8 @@
 * [octicons](https://octicons.github.com/)
 
 # Tools
+* [emergence](https://github.com/xtianmiller/emergence.js) detect visibility IE8+
+* [scrollama](https://github.com/russellgoldenberg/scrollama) visibility using IntersectionObserver
 * [postcss-stle-guide](https://github.com/morishitter/postcss-style-guide)
 * [image-trace-loader](https://github.com/EmilTholin/image-trace-loader) svg traces of images
 * [forcefeed](https://github.com/Heydon/forceFeed) force content into html to test design responsiveness
