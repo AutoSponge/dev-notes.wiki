@@ -134,3 +134,4 @@
 
 # Typography
 - [tufte-css](https://github.com/edwardtufte/tufte-css) book style typography
+- [typography of tables](https://alistapart.com/article/web-typography-tables)
