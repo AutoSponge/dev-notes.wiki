@@ -1,4 +1,5 @@
 # Package Management
+- [lit-node](https://github.com/Rich-Harris/lit-node) markdown style documents with code embedded
 - [package-preview](https://github.com/zkochan/package-preview) use preview pkg in tests instead of `./`
 - [jsmd](https://www.npmjs.com/package/jsmd) runs tests against readme examples
 - [ascjs](https://github.com/WebReflection/ascjs) ES2015 to CommonJS import/export transformer
