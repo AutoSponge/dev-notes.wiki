@@ -88,6 +88,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
 
 # Server-side
+* [express-fp](https://github.com/OliverJAsh/express-fp) type safe handlers for express
 * [resify-cors](https://github.com/Tabcorp/restify-cors-middleware) full w3c spec CORS impl.
 * [electro](https://github.com/pnegahdar/electro) gh-pages self-hosted
 * [razorframe](http://www.razorfra.me/) socket.io + clusters + 
