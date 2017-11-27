@@ -1,0 +1,8 @@
+* ["POUR"](https://webaim.org/articles/pour/)
+* [Inclusive Design Principles posters by Barclays](http://inclusivedesignprinciples.org/posters/multiple.pdf)
+* [Inclusive Design Principles by TPG](http://inclusivedesignprinciples.org/)
+* [Learn Accessibility by Mozilla](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
+* [Microsoft Inclusive Design System](https://www.microsoft.com/en-us/design/inclusive)
+* [Inclusive Design Patterns by Heydon Pickering](https://shop.smashingmagazine.com/products/inclusive-design-patterns)
+* [OATMEAL - Ebay's A11y Testing Guide](https://www.gitbook.com/book/ebay/oatmeal/details)
+* [2 week free online course from google](https://www.udacity.com/course/web-accessibility--ud891)
