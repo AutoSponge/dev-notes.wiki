@@ -39,6 +39,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [switchcase](https://github.com/anywhichway/switchcase)
 * [practical fn programming](https://github.com/xgrommx/practical-functional-programming)
 * [posterus](https://github.com/Mitranim/posterus) async with cancellation
 * [moon-lang](https://github.com/MaiaVictor/moon-lang) functional language for etherium
