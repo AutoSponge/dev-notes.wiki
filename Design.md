@@ -57,6 +57,7 @@
 * [uniform](https://github.com/AudithSoftworks/Uniform) styleable form elements (jQuery)
 
 # Frameworks
+* [lona](https://github.com/airbnb/Lona) design system annotation
 * [o-grid](https://github.com/Financial-Times/o-grid) FT grid system
 * [semantic-ui](https://semantic-ui.com/)
 * [vanilla](https://docs.vanillaframework.io/en/)
