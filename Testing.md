@@ -14,6 +14,7 @@
 * [kantu for chrome](https://github.com/A9T9/Kantu-for-Chrome) selenium record macros for chrome
 
 # Testing Tools
+* [fast equals](https://github.com/planttheidea/fast-equals) shallow or deep
 * [unexpected](https://github.com/unexpectedjs/unexpected) assertion library
 * [jest-in-case](https://github.com/Thinkmill/jest-in-case) jest with variations/scenarios
 * [puppeteer](https://github.com/GoogleChrome/puppeteer) headless chrome runner
