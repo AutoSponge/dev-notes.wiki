@@ -3,6 +3,7 @@
 * [keyv](https://github.com/lukechilds/keyv) key-value with multiple backends
 * [js-lru](https://github.com/rsms/js-lru) lru cache
 * [negative-array](https://github.com/sindresorhus/negative-array)
+* [remoteStorage](https://github.com/remotestorage/remotestorage.js)
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
