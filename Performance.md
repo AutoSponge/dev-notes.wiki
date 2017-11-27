@@ -9,6 +9,7 @@
 * [lozad](https://github.com/ApoorvSaxena/lozad.js) lazy images with IntersectionObserver
 * [lazysizes](https://github.com/aFarkas/lazysizes) SEO-friendly lazy load images
 * [progressive-image](https://github.com/craigbuckler/progressive-image.js) no deps, retina support
+* [fetch-inject](https://github.com/jhabdas/fetch-inject)
 
 # Perceived Performance
 - [turbolinks](https://github.com/turbolinks/turbolinks)
