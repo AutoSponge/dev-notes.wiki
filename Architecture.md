@@ -15,6 +15,7 @@
 
 # JSON-Pure API (aka Web API)
 - [JSON-Pure](https://mmikowski.github.io/json-pure/)
+- [JSONette-html](https://github.com/anywhichway/jasonette-html) native and web app as json
 
 # RPC
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
