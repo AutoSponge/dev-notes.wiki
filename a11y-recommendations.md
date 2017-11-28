@@ -14,3 +14,6 @@
 * [GEL](http://www.bbc.co.uk/gel/guidelines/category/design-patterns) BBC pattern lib
 * [a11ystyle](http://a11y-style-guide.com/style-guide/section-resources.html)
 * [a11y project](http://a11yproject.com/patterns.html)
+
+# Techniques
+* [css-locks](https://fvsch.com/code/css-locks/)
