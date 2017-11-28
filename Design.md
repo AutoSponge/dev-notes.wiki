@@ -57,6 +57,7 @@
 * [uniform](https://github.com/AudithSoftworks/Uniform) styleable form elements (jQuery)
 
 # Frameworks
+* [ebay-mind patterns](https://ebay.gitbooks.io/mindpatterns/content/)
 * [cauldron](https://pattern-library.dequelabs.com/) deque pattern lib
 * [GEL](http://www.bbc.co.uk/gel/guidelines/category/design-patterns) BBC pattern lib
 * [a11ystyle](http://a11y-style-guide.com/style-guide/section-resources.html)
