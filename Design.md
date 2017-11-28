@@ -57,6 +57,10 @@
 * [uniform](https://github.com/AudithSoftworks/Uniform) styleable form elements (jQuery)
 
 # Frameworks
+* [cauldron](https://pattern-library.dequelabs.com/) deque pattern lib
+* [GEL](http://www.bbc.co.uk/gel/guidelines/category/design-patterns) BBC pattern lib
+* [a11ystyle](http://a11y-style-guide.com/style-guide/section-resources.html)
+* [a11y project](http://a11yproject.com/patterns.html)
 * [lona](https://github.com/airbnb/Lona) design system annotation
 * [o-grid](https://github.com/Financial-Times/o-grid) FT grid system
 * [semantic-ui](https://semantic-ui.com/)
