@@ -6,3 +6,11 @@
 * [Inclusive Design Patterns by Heydon Pickering](https://shop.smashingmagazine.com/products/inclusive-design-patterns)
 * [OATMEAL - Ebay's A11y Testing Guide](https://www.gitbook.com/book/ebay/oatmeal/details)
 * [2 week free online course from google](https://www.udacity.com/course/web-accessibility--ud891)
+
+# Styleguides
+* [inclusive components](https://inclusive-components.design/)
+* [ebay-mind patterns](https://ebay.gitbooks.io/mindpatterns/content/)
+* [cauldron](https://pattern-library.dequelabs.com/) deque pattern lib
+* [GEL](http://www.bbc.co.uk/gel/guidelines/category/design-patterns) BBC pattern lib
+* [a11ystyle](http://a11y-style-guide.com/style-guide/section-resources.html)
+* [a11y project](http://a11yproject.com/patterns.html)
