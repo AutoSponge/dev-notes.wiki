@@ -21,6 +21,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [design systems handbook](https://www.invisionapp.com/blog/introducing-design-systems-handbook/)
 * [css-locks](https://fvsch.com/code/css-locks/)
 * [design system vs pattern library vs style guide](https://www.uxpin.com/studio/blog/design-systems-vs-pattern-libraries-vs-style-guides-whats-difference/)
 * [maintainable css architecture](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/)
