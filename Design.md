@@ -104,6 +104,7 @@
 * [octicons](https://octicons.github.com/)
 
 # Tools
+* [Theo](https://github.com/salesforce-ux/theo) tool for design tokens
 * [contrast-grid](http://contrast-grid.eightshapes.com/)
 * [emergence](https://github.com/xtianmiller/emergence.js) detect visibility IE8+
 * [scrollama](https://github.com/russellgoldenberg/scrollama) visibility and sticky using IntersectionObserver
