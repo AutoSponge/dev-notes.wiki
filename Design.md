@@ -21,6 +21,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [practical typography](https://practicaltypography.com/)
 * [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
 * [styleguides.io](http://styleguides.io/)
 * [patternlab.io](http://patternlab.io/)
