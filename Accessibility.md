@@ -80,6 +80,7 @@
 
 
 # Guides
+* [html emails](https://css-tricks.com/html-email-accessibility/)
 * [text-sizing](https://alastairc.ac/2017/11/is-text-sizing-dead/)
 * [UX in conversational interfaces](https://uxdesign.cc/tips-for-accessibility-in-conversational-interfaces-8e11c58b31f6)
 * [pdf accessibility](https://static1.squarespace.com/static/596550e11b10e3b08e9e2fa1/t/5a00df0171c10bc51a303e83/1510006531578/Unravelling+PDF+A11y.pdf)
