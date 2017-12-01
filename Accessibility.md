@@ -85,6 +85,7 @@
 
 
 # Guides
+* [a11y culture (eBay)](https://www.applause.com/blog/creating-a-company-culture-that-promotes-accessibility/)
 * [focus styles (click)](https://alastairc.ac/2016/09/fixing-outlines-on-click/)
 * [accessible forms for conversion](https://conversionxl.com/blog/form-accessibility/)
 * [tips for people who use screen magnifiers](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
