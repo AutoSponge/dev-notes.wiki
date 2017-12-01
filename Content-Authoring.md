@@ -6,6 +6,7 @@
 - [tinymce plugin](https://www.tinymce.com/docs/plugins/a11ychecker/)
 - [emoji](https://github.com/twitter/twemoji)
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
+- [semanitc-html](https://internetingishard.com/html-and-css/semantic-html/)
 
 # Tools
 - [readable.io](https://readable.io/)
