@@ -21,6 +21,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [Miller's Law](https://blog.prototypr.io/the-most-important-rule-in-ux-design-that-everyone-breaks-1c1cb188931)
 * [SVGs](https://simplyaccessible.com/article/7-solutions-svgs/)
 * [seek styleguide](https://github.com/seek-oss/seek-style-guide)
 * [practical typography](https://practicaltypography.com/)
