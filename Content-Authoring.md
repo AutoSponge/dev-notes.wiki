@@ -22,6 +22,7 @@
 - [remarkable](https://github.com/jonschlinkert/remarkable) markdown converter
 
 # Guides
+- [ux writing like google](https://uxplanet.org/ux-writing-how-to-do-it-like-google-with-this-powerful-checklist-e263cc37f5f1)
 - [plain words](https://speakerdeck.com/biggeidea)
 - [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
 - [copywriting](https://www.smashingmagazine.com/2012/05/quick-course-on-effective-website-copywriting/)
