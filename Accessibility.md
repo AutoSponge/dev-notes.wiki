@@ -141,6 +141,7 @@
 * [inclusive (microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 
 # Tools
+* [colorsafe](http://colorsafe.co/)
 * [list of tools for autism spectrum disorders](https://docs.google.com/document/d/1v3_o2oNWJuFh1Zdd8vY0Qtg9tnGRHv7-PZElvyGLhlE/)
 * [the a11y machine](https://github.com/liip/TheA11yMachine) crawler with reporting
 * [github/accessibilityjs](https://github.com/github/accessibilityjs)
