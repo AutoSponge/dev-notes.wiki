@@ -150,7 +150,7 @@
 * [cloudrail](https://github.com/CloudRail/cloudrail-si-node-sdk)
 
 # CMS (static site generator)
-* [contentful](https://dev.to/milkstarz/contentful-and-netlify-the-dynamic-duo-of-static-site-management-55i)
+* [contentful and netlify](https://dev.to/milkstarz/contentful-and-netlify-the-dynamic-duo-of-static-site-management-55i)
 * [jekyll-admin](https://github.com/jekyll/jekyll-admin)
 * [jekyll in gh-pages](http://zpbappi.com/jekyll-with-tags-archive-and-comments-in-github-pages/)
 
