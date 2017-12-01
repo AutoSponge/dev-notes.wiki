@@ -18,6 +18,7 @@
 * [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
 * [a11y guides](https://github.com/larahogan/ally-resources)
 * [funkify](https://chrome.google.com/webstore/detail/funkify-disability-simula/ojcijjdchelkddboickefhnbdpeajdjg)
+* [designing for people with ADHD](https://hello-lilianna.com/2017/11/06/5-ways-to-make-website-app-accessible-for-people-with-adhd/)
 
 # Libraries
 * [cupper](https://github.com/ThePacielloGroup/cupper) accessible documentation builder
