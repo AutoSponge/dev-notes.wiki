@@ -109,6 +109,7 @@
 * [octicons](https://octicons.github.com/)
 
 # Tools
+* [html-sketchapp](https://github.com/brainly/html-sketchapp) convert html to sketch layers/symbols
 * [Theo](https://github.com/salesforce-ux/theo) tool for design tokens
 * [contrast-grid](http://contrast-grid.eightshapes.com/)
 * [emergence](https://github.com/xtianmiller/emergence.js) detect visibility IE8+
