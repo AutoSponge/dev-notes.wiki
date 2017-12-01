@@ -28,3 +28,4 @@
 - [plain words](https://speakerdeck.com/biggeidea)
 - [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
 - [copywriting](https://www.smashingmagazine.com/2012/05/quick-course-on-effective-website-copywriting/)
+- [inclusive content](https://gathercontent.com/blog/increasing-audience-inclusive-content)
