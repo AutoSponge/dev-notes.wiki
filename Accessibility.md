@@ -81,6 +81,7 @@
 
 
 # Guides
+* [accessible forms for conversion](https://conversionxl.com/blog/form-accessibility/)
 * [tips for people who use screen magnifiers](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
 * [html emails](https://css-tricks.com/html-email-accessibility/)
 * [text-sizing](https://alastairc.ac/2017/11/is-text-sizing-dead/)
