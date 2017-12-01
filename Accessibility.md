@@ -136,7 +136,8 @@
 * [convert icon fonts to SVG](https://sarasoueidan.com/blog/icon-fonts-to-svg/)
 * [UX for color blind](https://www.smashingmagazine.com/2016/06/improving-ux-for-color-blind-users/)
 * [accessible SVGs](https://css-tricks.com/accessible-svgs/)
-* [mobile-friendly accessible](https://medium.com/shopify-ux/lessons-from-building-mobile-friendly-accessible-data-tables-1e05c6924eaf#.h9jc37alc)
+* [mobile-friendly accessible tables](https://medium.com/shopify-ux/lessons-from-building-mobile-friendly-accessible-data-tables-1e05c6924eaf#.h9jc37alc)
+* [web typography tables](https://alistapart.com/article/web-typography-tables)
 * [responsive tables](http://adrianroselli.com/2017/11/a-responsive-accessible-table.html)
 
 # Presentations
