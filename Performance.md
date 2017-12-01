@@ -55,6 +55,7 @@
 - [esbench](https://esbench.com/)
 
 # Guides
+* [the cost of js](https://medium.com/dev-channel/the-cost-of-javascript-84009f51e99e)
 * [optimize for google pagespeed](https://moz.com/blog/how-to-achieve-100100-with-the-google-page-speed-test-tool)
 * [FE checklist](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
 * [profile node.js](https://nodejs.org/en/docs/guides/simple-profiling/)
