@@ -39,6 +39,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [flatmap](http://2ality.com/2017/04/flatmap.html)
 * [switchcase](https://github.com/anywhichway/switchcase)
 * [practical fn programming](https://github.com/xgrommx/practical-functional-programming)
 * [posterus](https://github.com/Mitranim/posterus) async with cancellation
