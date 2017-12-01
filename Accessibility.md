@@ -1,6 +1,9 @@
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
+# Legal
+- [what happens when you get sued](http://www.karlgroves.com/2015/08/16/what-happens-when-you-get-sued-for-your-inaccessible-website/)
+
 # Testing groups
 - https://access-works.com/
 - http://www.digitalaccessibilitycentre.org/
