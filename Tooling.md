@@ -161,6 +161,7 @@
 * [indoc](https://github.com/zlsa/indoc/)
 
 # Presentation and Demo Tools
+* [speaking at conferences](https://syntax.fm/show/019/how-to-get-into-speaking-at-conferences)
 * [keycastr](https://github.com/sdeken/keycastr) show keystrokes in presentation/demo
 * [comment-value](https://github.com/bahmutov/comment-value)
 * [aperture](https://github.com/wulkano/aperture) screen recording in macos
