@@ -88,6 +88,7 @@
 
 
 # Guides
+* [text-sizing](https://alastairc.ac/2017/11/is-text-sizing-dead/)
 * [dynamic links](https://24ways.org/2006/accessible-dynamic-links/)
 * [autosuggest autocomplete](https://uxmastery.com/anatomy-of-an-accessible-auto-suggest/)
 * [a11y culture (eBay)](https://www.applause.com/blog/creating-a-company-culture-that-promotes-accessibility/)
