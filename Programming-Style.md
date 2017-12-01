@@ -39,6 +39,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [currying is not idiomatic](http://2ality.com/2017/11/currying-in-js.html)
 * [chain](http://www.tomharding.me/2017/05/15/fantas-eel-and-specification-13/)
 * [flatmap](http://2ality.com/2017/04/flatmap.html)
 * [switchcase](https://github.com/anywhichway/switchcase)
