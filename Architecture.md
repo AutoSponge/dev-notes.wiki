@@ -1,3 +1,5 @@
+- [stacks cli](https://github.com/WeiChiaChang/stacks-cli) stack analysis from command line
+
 # Authentication
 * [speakeasy-js](https://github.com/speakeasyjs/speakeasy)
 
