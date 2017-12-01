@@ -1,4 +1,5 @@
 # Semantics
+- [semanitcs and a11y](http://www.craigabbott.co.uk/semantics-and-accessibility)
 - [readability](http://wooorm.com/readability/)
 - [text level semantics](https://www.w3.org/TR/html5/text-level-semantics.html)
 - [html5 doctor](http://html5doctor.com/article-archive/#semantics)
