@@ -21,6 +21,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [SVGs](https://simplyaccessible.com/article/7-solutions-svgs/)
 * [seek styleguide](https://github.com/seek-oss/seek-style-guide)
 * [practical typography](https://practicaltypography.com/)
 * [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
