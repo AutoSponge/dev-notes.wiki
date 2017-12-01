@@ -80,6 +80,7 @@
 
 
 # Guides
+* [tips for people who use screen magnifiers](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
 * [html emails](https://css-tricks.com/html-email-accessibility/)
 * [text-sizing](https://alastairc.ac/2017/11/is-text-sizing-dead/)
 * [UX in conversational interfaces](https://uxdesign.cc/tips-for-accessibility-in-conversational-interfaces-8e11c58b31f6)
