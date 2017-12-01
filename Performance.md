@@ -24,6 +24,7 @@
 * [v8 parsing](https://docs.google.com/presentation/d/1b-ALt6W01nIxutFVFmXMOyd_6ou_6qqP6S0Prmb1iDs/edit#slide=id.p) presentation
 
 # Images
+* [image filters](https://css-tricks.com/contrast-swap-technique-improved-image-performance-css-filters/)
 * [JPNG.svg](https://codepen.io/shshaw/pen/LVKEdv) compress JPGs with SVG
 * [svgomg](https://github.com/jakearchibald/svgomg) optimize svgs
 * [sharp](https://github.com/lovell/sharp) image processing
