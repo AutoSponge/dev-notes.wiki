@@ -21,6 +21,7 @@
 * [google nik](https://www.google.com/nikcollection/)
 
 # Guides
+* [text input highlight](https://medium.freecodecamp.org/text-input-highlight-tripadvisor-style-2a44477de1b2)
 * [viewports](https://quirksmode.org/presentations/Autumn2017/viewports_sofia.pdf)
 * [Miller's Law](https://blog.prototypr.io/the-most-important-rule-in-ux-design-that-everyone-breaks-1c1cb188931)
 * [SVGs](https://simplyaccessible.com/article/7-solutions-svgs/)
