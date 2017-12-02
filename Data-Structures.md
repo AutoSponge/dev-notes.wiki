@@ -58,6 +58,7 @@
 - [workq](https://github.com/delvedor/workq) minimalist queue with async/await support
 
 # JSON
+* [schemastore](https://github.com/SchemaStore/schemastore)
 * [streamdata.io-events](https://github.com/jekrb/streamdata.io-events)
 * [quicktype](https://github.com/quicktype/quicktype) 
 * [introspected](https://github.com/WebReflection/introspected)
