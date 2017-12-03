@@ -19,6 +19,7 @@
 * [a11y guides](https://github.com/larahogan/ally-resources)
 * [funkify](https://chrome.google.com/webstore/detail/funkify-disability-simula/ojcijjdchelkddboickefhnbdpeajdjg)
 * [designing for people with ADHD](https://hello-lilianna.com/2017/11/06/5-ways-to-make-website-app-accessible-for-people-with-adhd/)
+* [stairs](https://www.youtube.com/watch?v=O9gCG33icCA&feature=share)
 
 # Libraries
 * [cupper](https://github.com/ThePacielloGroup/cupper) accessible documentation builder
