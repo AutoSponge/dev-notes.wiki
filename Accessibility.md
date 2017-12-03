@@ -29,6 +29,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [react a11y @shopify](https://svinkle.github.io/creating-accessible-react-apps-talk/)
 * [simplyaccessible demos](http://examples.simplyaccessible.com/)
 * [demo-app](https://github.com/marcysutton/a11y-demo-app)
 * [polaris](https://polaris.shopify.com/) shopify's styleguide
