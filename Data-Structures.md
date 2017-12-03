@@ -121,6 +121,7 @@
 
 # ORM
 * [redbridge](https://www.npmjs.com/package/rebridge) obj -> redis 
+* [rapid.js](https://github.com/rapidjs/rapid.js)
 
 # Tools
 * [medis](https://github.com/luin/medis) Mac viewer for Redis
