@@ -7,3 +7,4 @@
 - [martin fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
 - [6 tips](http://danielwhittaker.me/2014/10/18/6-code-smells-cqrs-events-avoid/)
 - [microservices with kafka + streams](https://dev.to/danlebrero/simplifying-your-microservices-architecture-with-kafka-and-kafkastreams)
+- [getting started with event sourcing](https://dev.to/barryosull/developer-deprogramming-getting-started-in-event-sourcing-a8)
