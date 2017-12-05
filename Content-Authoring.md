@@ -9,6 +9,9 @@
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 - [semanitc-html](https://internetingishard.com/html-and-css/semantic-html/)
 
+# Spell-out for Screen readers
+- [forcing correct pronunciation](https://www.levelaccess.com/zip-z-p-z-p-forcing-correct-pronunciation-screen-readers/)
+
 # Tools
 - [readable.io](https://readable.io/)
 - [clean mark](https://github.com/croqaz/clean-mark) convert web to clean markdown
