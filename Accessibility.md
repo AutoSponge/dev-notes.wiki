@@ -90,6 +90,7 @@
 
 
 # Guides
+* [design guidance for dates](https://www.gov.uk/service-manual/design/dates)
 * [text-sizing](https://alastairc.ac/2017/11/is-text-sizing-dead/)
 * [dynamic links](https://24ways.org/2006/accessible-dynamic-links/)
 * [autosuggest autocomplete](https://uxmastery.com/anatomy-of-an-accessible-auto-suggest/)
