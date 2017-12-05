@@ -115,6 +115,7 @@
 * [bytesize icons](https://github.com/danklammer/bytesize-icons) svg icons
 * [performant icons](https://github.com/jxnblk/geomicons-open)
 * [octicons](https://octicons.github.com/)
+* [svg4everybody](https://github.com/jonathantneal/svg4everybody) polyfill for external svg sprite sheets
 
 # Tools
 * [reframe](https://github.com/dollarshaveclub/reframe.js) make iframes responsive
