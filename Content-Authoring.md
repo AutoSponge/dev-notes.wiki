@@ -8,6 +8,7 @@
 - [emoji](https://github.com/twitter/twemoji)
 - [mutliple h1s](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 - [semanitc-html](https://internetingishard.com/html-and-css/semantic-html/)
+- [links](https://www.filamentgroup.com/lab/a11y-links.html)
 
 # Spell-out for Screen readers
 - [forcing correct pronunciation](https://www.levelaccess.com/zip-z-p-z-p-forcing-correct-pronunciation-screen-readers/)
