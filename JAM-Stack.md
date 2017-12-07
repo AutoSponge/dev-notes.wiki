@@ -7,6 +7,8 @@
 1. Preferred state management
 1. PWA?
 
+- [search bar](https://dev.to/rpalo/search-your-site-via-the-omnibar---even-static-sites-41m)
+
 # BaaS
 
 * [awesome-baas](https://github.com/rogerjin12/awesome-baas)
