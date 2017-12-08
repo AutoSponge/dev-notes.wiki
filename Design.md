@@ -1,3 +1,5 @@
+- [cognitive overload](https://daverupert.com/2017/12/cognitive-overload/)
+
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
 
