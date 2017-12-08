@@ -14,6 +14,7 @@
 - [neutrality.wtf](http://www.neutrality.wtf/) highlight gender-biased verbiage
 
 # Empathy
+* [what you say vs. what I hear](https://www.thinkcompany.com/2017/12/web-accessibility-what-you-say-what-i-hear/)
 * [capitol 1](http://www.3playmedia.com/2017/11/28/an-uphill-battle-to-digital-accessibility-at-capital-one)
 * [a11y according to pwd](https://axesslab.com/accessibility-according-to-pwd)
 * [a11y guides](https://github.com/larahogan/ally-resources)
