@@ -1,3 +1,8 @@
+# Communication
+
+- signal (signal:noise) -> transport -> interpret -> protocol -> context/application
+- button -> morse code -> all of recorded history
+
 http://www.cbc.ca/arts/everyone-is-temporarily-able-bodied-this-halifax-exhibit-brings-together-aging-and-disability-1.4368983 
 
 http://blog.danielna.com/2017/09/14/creating-an-accessibility-engineering-practice.html 
