@@ -1,3 +1,7 @@
+# a11y design
+- [Virgin America](https://youtu.be/dmYDggEgU-s?list=PLT8sKHQe-J2a0-zF1oqizBnSp_u0qVT7N&t=737)
+
+
 # Communication
 
 - signal (signal:noise) -> transport -> interpret -> protocol -> context/application
