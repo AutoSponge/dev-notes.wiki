@@ -10,6 +10,7 @@
 # Testing groups
 - https://access-works.com/
 - http://www.digitalaccessibilitycentre.org/
+- https://www.loop11.com/
 
 # Neutrality
 - [neutrality.wtf](http://www.neutrality.wtf/) highlight gender-biased verbiage
