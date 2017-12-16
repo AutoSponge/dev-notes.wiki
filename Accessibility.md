@@ -162,6 +162,7 @@
 * [responsive tables](http://adrianroselli.com/2017/11/a-responsive-accessible-table.html)
 
 # Presentations
+* [marcy sutton spas](https://www.dotconferences.com/2017/12/marcy-sutton-enabling-users-in-client-rendered-applications)
 * [a11y at capitol one](http://www.3playmedia.com/2017/11/28/an-uphill-battle-to-digital-accessibility-at-capital-one)
 * 📹 [barclays design for difference](https://youtu.be/sIGTC1iJmnk)
 * [Test-driven HTML (Heydon Pickering)](https://t.co/L4fOthDnfi)
