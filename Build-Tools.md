@@ -1,3 +1,4 @@
+* [npm-merge-driver](https://github.com/npm/npm-merge-driver) fix npm.lock file conflicts
 * [browser-pack-flat](https://github.com/goto-bus-stop/browser-pack-flat) single scope for modules using browserify
 * [bili](https://github.com/egoist/bili) multiple format targets for module
 * [poi](https://github.com/egoist/poi)
