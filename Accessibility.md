@@ -14,6 +14,7 @@
 - https://access-works.com/
 - http://www.digitalaccessibilitycentre.org/
 - https://www.loop11.com/
+- http://www.neilsquire.ca/business-programs-services/technologywork/
 
 # Neutrality
 - [neutrality.wtf](http://www.neutrality.wtf/) highlight gender-biased verbiage
