@@ -109,6 +109,7 @@
   * [framework](http://nt1m.github.io/material-framework/#introduction)
 
 # Galleries and Style Guides
+* [button focus styles](https://codepen.io/rikschennink/details/yPxyvO/)
 * [styleguide checklist](https://github.com/mrmrs/styleguide-checklist)
 * [cssreference](http://cssreference.io/)
 * [openspace](https://github.com/EverythingMe/openspace)
