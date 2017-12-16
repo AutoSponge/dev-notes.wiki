@@ -35,6 +35,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [aria widget screen reader testing](https://www.levelaccess.com/aria-widget-checklist-screen-reader-testing/)
 * [react a11y @shopify](https://svinkle.github.io/creating-accessible-react-apps-talk/)
 * [simplyaccessible demos](http://examples.simplyaccessible.com/)
 * [demo-app](https://github.com/marcysutton/a11y-demo-app)
