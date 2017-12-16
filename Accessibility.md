@@ -8,6 +8,7 @@
 
 # Legal
 - [what happens when you get sued](http://www.karlgroves.com/2015/08/16/what-happens-when-you-get-sued-for-your-inaccessible-website/)
+- [EU a11y directive compliance](https://axesslab.com/web-accessibility-directive/)
 
 # Testing groups
 - https://access-works.com/
