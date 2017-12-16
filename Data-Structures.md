@@ -59,6 +59,7 @@
 - [workq](https://github.com/delvedor/workq) minimalist queue with async/await support
 
 # JSON
+* [lowdb](https://github.com/typicode/lowdb) JSON database powered by Lodash
 * [schemastore](https://github.com/SchemaStore/schemastore)
 * [streamdata.io-events](https://github.com/jekrb/streamdata.io-events)
 * [quicktype](https://github.com/quicktype/quicktype) 
