@@ -168,5 +168,6 @@
 - [ebay-font](https://github.com/eBay/ebay-font) font loading utility
 
 # Typography
+- [vertical rhythm without collapsing margins](https://codepen.io/rwdworkshop/pen/qVzyej)
 - [tufte-css](https://github.com/edwardtufte/tufte-css) book style typography
 - [typography of tables](https://alistapart.com/article/web-typography-tables)
