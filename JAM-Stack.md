@@ -73,6 +73,7 @@ jspm
 * [gibon](https://github.com/tunnckoCore/gibon)
 
 # Guides
+* [building a static page generator](https://hackernoon.com/building-a-simple-static-page-generator-with-node-js-4f58f680c47d)
 * [js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch)
 
 # virtual dom
