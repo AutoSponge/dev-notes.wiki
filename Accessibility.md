@@ -79,6 +79,7 @@
 * [figuration](http://figuration.org/) a11y framework based on Bootstrap
 
 # Reference
+* [screen reader support matrix](https://freedomscientific.github.io/VFO-standards-support/html.html)
 * [cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/)
 * [screen reader comparison](https://win10.groups.io/g/win10/wiki/Windows-10-screen-reader-concepts%2C-commands-and-features-comparison)
 * [html-aria](https://www.w3.org/TR/html-aria/)
