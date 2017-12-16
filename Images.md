@@ -4,3 +4,11 @@
 
 # Guides
 - [5 techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/) 2017
+
+# Optimizing
+- Desktop: ImageOptim (Mac), XNConvert (Win/all)
+- Build: ImageOptim CLI, Imagemin
+- Server: ImageFlow, Thumbor
+- CDN: Cloudinary, Imgix
+- [images.guide](https://images.guide/)
+- [pngmini](https://pngmini.com/)
