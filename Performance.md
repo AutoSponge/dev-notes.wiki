@@ -15,6 +15,7 @@
 - [turbolinks](https://github.com/turbolinks/turbolinks)
   - see [history issue](https://gitlab.com/gitlab-org/gitlab-ce/issues/21722) which relates to RAM useage
 - [jquery-pjax](https://github.com/defunkt/jquery-pjax)
+- [nanoscheduler](https://github.com/choojs/nanoscheduler) schedule tasks for idle time
 
 # CSS Inlining
 * [usus](https://github.com/gajus/usus)
