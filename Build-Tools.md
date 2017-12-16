@@ -48,3 +48,4 @@
 * [ecstacy](https://github.com/polyfills/ecstacy) (polyfill builds)
 * [blink-diff](https://github.com/yahoo/blink-diff)
 * [babel-starter-kit](https://github.com/kriasoft/babel-starter-kit) [article](https://medium.com/@tarkus/how-to-build-and-publish-es6-modules-today-with-babel-and-rollup-4426d9c7ca71)
+* [postHTML](https://github.com/posthtml/posthtml) transform html/xml with js
