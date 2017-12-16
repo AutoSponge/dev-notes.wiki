@@ -13,6 +13,7 @@
 * [awaiting](https://github.com/hunterloftis/awaiting) utilities for async/await pattern
 * [fasy](https://github.com/getify/fasy) FP iterator helpers that are async/generator aware
 * [await vs return await](https://jakearchibald.com/2017/await-vs-return-vs-return-await/)
+* [for-await-of](http://2ality.com/2017/12/for-await-of-sync-iterables.html)
 
 ## Guides
 * [clean code js](https://github.com/ryanmcdermott/clean-code-javascript)
