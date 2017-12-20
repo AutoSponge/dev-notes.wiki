@@ -187,6 +187,7 @@
 * [inclusive (microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 
 # Tools
+* [tools review](https://www.24a11y.com/2017/accessibility-testing-tools-desktop-mobile-websites/)
 * [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html) a11y name and description
 * [colorsafe](http://colorsafe.co/)
 * [list of tools for autism spectrum disorders](https://docs.google.com/document/d/1v3_o2oNWJuFh1Zdd8vY0Qtg9tnGRHv7-PZElvyGLhlE/)
