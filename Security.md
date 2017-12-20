@@ -11,6 +11,7 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* [lighthouse security](https://github.com/voorhoede/lighthouse-security)
 * [zaproxy](https://github.com/zaproxy/zaproxy) penentration testing
 * [secure-password](https://www.npmjs.com/package/secure-password)
 * [braces](https://github.com/micromatch/braces) pattern matcher you can't DoS
