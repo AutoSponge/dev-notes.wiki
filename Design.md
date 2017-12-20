@@ -3,6 +3,7 @@
 - [clarity](https://www.enchant.com/blog/app-clarity)
 - [ethical design](https://ind.ie/ethical-design/)
 - [breaking web conventions](https://www.nngroup.com/articles/breaking-web-conventions/)
+- [boring design systems](https://bigmedium.com/ideas/boring-design-systems.html)
 
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
