@@ -38,6 +38,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [gov.uk](https://github.com/alphagov/static) open source static files
 * [aria-switch](https://scottaohara.github.io/aria-switch-button/)
 * [aria-current](https://tink.uk/using-the-aria-current-attribute/)
 * [testing components](https://medium.com/@znck/accessible-components-test-driven-approach-d4eb458305a1)
