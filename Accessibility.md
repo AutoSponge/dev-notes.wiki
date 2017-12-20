@@ -2,6 +2,7 @@
 - [a11y for designers](https://deanbirkett.name/accessibility-for-ux-designers) !!!!!
 - [6 pillars of a11y](https://www.24a11y.com/2017/a-developers-guide-to-better-accessibility/)
 - [COMPARE project](http://compare.accessiweb.org/index.php/Compare_project)
+- [job roles](https://www.deque.com/blog/building-culture-accessibility-leadership-roles/)
 
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
