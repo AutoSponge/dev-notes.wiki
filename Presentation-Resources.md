@@ -1,4 +1,6 @@
-[recipe](https://medium.com/@reverentgeek/5-essential-ingredients-for-an-awesome-tech-talk-2e5778b2cb5a)
+[recipe for tech talks](https://medium.com/@reverentgeek/5-essential-ingredients-for-an-awesome-tech-talk-2e5778b2cb5a)
+
+> "The idea that inclusion and diversity is some kind of allowance being made to open our arms to more people — no. It is a correction of an error. It is a righting of a wrong. And it is going to be done." -Ava DuVernay #TimesUp  https://www.scpr.org/programs/the-frame/2018/01/03/61011/ava-duvernay-it-s-time-for-the-righting-of-a-wrong/ via @kpcc
 
 # a11y design
 - [Virgin America](https://youtu.be/dmYDggEgU-s?list=PLT8sKHQe-J2a0-zF1oqizBnSp_u0qVT7N&t=737)
