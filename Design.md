@@ -5,6 +5,7 @@
 - [breaking web conventions](https://www.nngroup.com/articles/breaking-web-conventions/)
 - [boring design systems](https://bigmedium.com/ideas/boring-design-systems.html)
 - [CX vs UX](https://www.uxpin.com/studio/blog/customer-experience-vs-user-experience-why-the-difference-matters/?utm_content=bufferd76ea&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+- [system-ui font](https://github.com/jonathantneal/system-font-css)
 
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
