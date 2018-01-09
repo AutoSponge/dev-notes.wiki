@@ -22,6 +22,7 @@
 * [mnemonist](https://yomguithereal.github.io/mnemonist) collection of data structures in js
 
 # GraphQL
+* [GrAMPS standard](https://gramps.js.org/data-source/data-source-overview/)
 * [scaffolding guide](https://medium.com/@tomlagier/scaffolding-a-rock-solid-graphql-api-b651c2a36438)
 * [graphcool](https://github.com/graphcool/graphql-playground) IDE for graphQL
 * [apollo](https://github.com/apollographql/apollo-client) graphQL clients
