@@ -38,6 +38,7 @@
 * [viewports](https://quirksmode.org/presentations/Autumn2017/viewports_sofia.pdf)
 * [Miller's Law](https://blog.prototypr.io/the-most-important-rule-in-ux-design-that-everyone-breaks-1c1cb188931)
 * [SVGs](https://simplyaccessible.com/article/7-solutions-svgs/)
+* [svg clip path color](https://eduardoboucas.com/blog/2017/09/25/svg-clip-path-logo-colour.html)
 * [styling SVG use content](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 * [seek styleguide](https://github.com/seek-oss/seek-style-guide)
 * [practical typography](https://practicaltypography.com/)
