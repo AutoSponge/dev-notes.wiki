@@ -5,6 +5,7 @@
 * [negative-array](https://github.com/sindresorhus/negative-array)
 * [remoteStorage](https://github.com/remotestorage/remotestorage.js)
 * [airtable](https://airtable.com/) online (free) databases
+* [brace-expansion](https://github.com/juliangruber/brace-expansion) like creating ranges
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
