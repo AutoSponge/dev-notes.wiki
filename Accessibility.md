@@ -3,6 +3,7 @@
 - [6 pillars of a11y](https://www.24a11y.com/2017/a-developers-guide-to-better-accessibility/)
 - [COMPARE project](http://compare.accessiweb.org/index.php/Compare_project)
 - [job roles](https://www.deque.com/blog/building-culture-accessibility-leadership-roles/)
+- [what can be tested/how](http://www.karlgroves.com/2012/09/15/accessibility-testing-what-can-be-tested-and-how/)
 
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
