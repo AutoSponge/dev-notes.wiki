@@ -5,6 +5,7 @@
 * [LogicJS](https://github.com/mcsoto/LogicJS)
 
 # Async
+* [CAF](https://github.com/getify/CAF) cancellable async functions
 * [async/await lessons](https://egghead.io/courses/asynchronous-javascript-with-async-await)
 * [async-co](https://github.com/131/async-co)
 * [async-throttle](https://github.com/zeit/async-throttle)
