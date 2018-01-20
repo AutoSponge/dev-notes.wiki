@@ -1,4 +1,4 @@
-* [microbundle](https://github.com/developit/microbundle) for modules (ES6, UMD, etc)
+* [microbundle](https://github.com/developit/microbundle) Zero-configuration bundler for tiny modules
 * [sfo](https://github.com/btholt/sfo) zero config dev server
 * [microbundle](https://github.com/developit/microbundle) Zero-configuration bundler for tiny modules.
 * [npm-merge-driver](https://github.com/npm/npm-merge-driver) fix npm.lock file conflicts
