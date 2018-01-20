@@ -11,6 +11,7 @@
 - [links](https://www.filamentgroup.com/lab/a11y-links.html)
 - [mark, del, ins, s](http://adrianroselli.com/2017/12/tweaking-text-level-styles.html)
 - [address element](https://www.w3.org/TR/html5/grouping-content.html#elementdef-address)
+- [accessible html content patterns](http://ericwbailey.github.io/accessible-html-content-patterns)
 
 # Spell-out for Screen readers
 - [forcing correct pronunciation](https://www.levelaccess.com/zip-z-p-z-p-forcing-correct-pronunciation-screen-readers/)
