@@ -46,6 +46,7 @@
 * [practical typography](https://practicaltypography.com/)
 * [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
 * [styleguides.io](http://styleguides.io/)
+* [adele](https://adele.uxpin.com/) collection of style guides
 * [patternlab.io](http://patternlab.io/)
 * [design systems handbook](https://www.invisionapp.com/blog/introducing-design-systems-handbook/)
 * [awesome design systems](https://github.com/alexpate/awesome-design-systems)
