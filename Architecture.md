@@ -92,6 +92,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
 
 # Server-side
+* [polka](https://github.com/lukeed/polka) highly performant Express.js alternative
 * [overload-protection](https://www.npmjs.com/package/overload-protection)
 * [express-fp](https://github.com/OliverJAsh/express-fp) type safe handlers for express
 * [resify-cors](https://github.com/Tabcorp/restify-cors-middleware) full w3c spec CORS impl.
