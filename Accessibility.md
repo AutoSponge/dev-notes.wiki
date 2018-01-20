@@ -4,6 +4,7 @@
 - [COMPARE project](http://compare.accessiweb.org/index.php/Compare_project)
 - [job roles](https://www.deque.com/blog/building-culture-accessibility-leadership-roles/)
 - [what can be tested/how](http://www.karlgroves.com/2012/09/15/accessibility-testing-what-can-be-tested-and-how/)
+- [focus-visible polyfill](https://github.com/WICG/focus-visible)
 
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
