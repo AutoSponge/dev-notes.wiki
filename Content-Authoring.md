@@ -1,3 +1,5 @@
+- [some advice on alt text](https://twitter.com/RobotHugsComic/status/949324465191694337)
+
 # Semantics
 - [semanitcs and a11y](http://www.craigabbott.co.uk/semantics-and-accessibility)
 - [readability](http://wooorm.com/readability/)
