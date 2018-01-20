@@ -19,6 +19,7 @@
 * [styleable](https://stylable.io/) custom pseudo selectors
 
 # CSS Grid
+* [free training](https://cssgrid.io/)
 * [css grid examples](https://www.mozilla.org/en-US/developer/css-grid/)
 * [playground](https://mozilladevelopers.github.io/playground/)
 * [learn css grid](http://jensimmons.com/post/feb-27-2017/learn-css-grid)
