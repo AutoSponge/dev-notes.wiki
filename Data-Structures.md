@@ -8,6 +8,8 @@
 * [brace-expansion](https://github.com/juliangruber/brace-expansion) like creating ranges
 * [string-natural-compare](https://github.com/nwoltman/string-natural-compare)
 * [match-when](https://github.com/FGRibreau/match-when)
+* [unistore](https://github.com/developit/unistore) state container for react/preact
+  - [stockroom](https://github.com/developit/stockroom) puts unistore in a web worker
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
