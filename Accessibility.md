@@ -39,6 +39,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [IDV](https://developer.paciellogroup.com/blog/2018/01/inclusive-design-principle-provide-a-comparable-experience/) Integrated Described Video example
 * [gov.uk](https://github.com/alphagov/static) open source static files
 * [aria-switch](https://scottaohara.github.io/aria-switch-button/)
 * [aria-current](https://tink.uk/using-the-aria-current-attribute/)
