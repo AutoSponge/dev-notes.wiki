@@ -1,5 +1,9 @@
 investigate kafka, samza and log projections (event source db?)
 
+convert [crooked](https://github.com/jbtronics/CrookedStyleSheets) to node and add:
+- IE-specific sheet
+- `<noscript>` technique for detecting no-js
+
 # Modules
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
 
