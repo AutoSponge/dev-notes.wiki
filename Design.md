@@ -135,6 +135,7 @@
 * [svg4everybody](https://github.com/jonathantneal/svg4everybody) polyfill for external svg sprite sheets
 
 # Tools
+* [vectr](https://vectr.com/) free SVG editing tool
 * [reframe](https://github.com/dollarshaveclub/reframe.js) make iframes responsive
 * [html-sketchapp](https://github.com/brainly/html-sketchapp) convert html to sketch layers/symbols
 * [Theo](https://github.com/salesforce-ux/theo) tool for design tokens
