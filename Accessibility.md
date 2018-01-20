@@ -167,6 +167,7 @@
 * [responsive tables](http://adrianroselli.com/2017/11/a-responsive-accessible-table.html)
 
 # Presentations
+* 📹 [myths](https://www.youtube.com/watch?v=_1yGFn7OIDY&feature=youtu.be)
 * [burn your select boxes](https://www.youtube.com/watch?v=CUkMCQR4TpY)
 * [marcy sutton spas](https://www.dotconferences.com/2017/12/marcy-sutton-enabling-users-in-client-rendered-applications)
 * [a11y at capitol one](http://www.3playmedia.com/2017/11/28/an-uphill-battle-to-digital-accessibility-at-capital-one)
