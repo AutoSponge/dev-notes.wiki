@@ -24,6 +24,7 @@
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript)
 
 # Topics
+* [harvesting passwords](https://hackernoon.com/im-harvesting-credit-card-numbers-and-passwords-from-your-site-here-s-how-9a8cb347c5b5) front-end issues created by malicious npm packages
 * [strict-transport-security header](https://jvns.ca/blog/2017/04/30/using-strict-transport-security/)
 * [awesome pentest](https://github.com/enaqx/awesome-pentest)
 * [inline js](https://glebbahmutov.com/blog/disable-inline-javascript-for-security/)
