@@ -251,5 +251,6 @@
 - [html5accessibility](http://html5accessibility.com/)
 - [google accessibility tools rules](https://github.com/GoogleChrome/accessibility-developer-tools/wiki/Audit-Rules)
 - [maturity model](https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/)
-- [voice over cheat sheet](https://pbs.twimg.com/media/C2kv2rLUkAA4n1B.jpg)
+- [voice over cheatsheet](https://pbs.twimg.com/media/C2kv2rLUkAA4n1B.jpg)
+- [voiceover cheatsheet](http://lab.dotjay.com/notes/voiceover-commands/)
 - [wcag for content authors](https://guides.service.gov.au/content-guide/accessibility-inclusivity/#wcag-2-0-for-content-authors)
