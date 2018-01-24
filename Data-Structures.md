@@ -100,6 +100,7 @@
 * [pure state](https://github.com/MaiaVictor/PureState) The stupidest state management library that works.
 * [derivablejs](https://github.com/ds300/derivablejs)
 * [xstate](https://github.com/davidkpiano/xstate) FSM finite state machine
+* [rosmaro](https://rosmaro.js.org/) visual programming FSMs
 * [nanostate](https://github.com/choojs/nanostate)
 
 # Iterable
