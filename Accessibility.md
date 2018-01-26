@@ -5,6 +5,7 @@
 - [job roles](https://www.deque.com/blog/building-culture-accessibility-leadership-roles/)
 - [what can be tested/how](http://www.karlgroves.com/2012/09/15/accessibility-testing-what-can-be-tested-and-how/)
 - [focus-visible polyfill](https://github.com/WICG/focus-visible)
+- [aria-invalid info](https://github.com/w3c/html-aria/issues/81)
 
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
