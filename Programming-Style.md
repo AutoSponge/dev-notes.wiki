@@ -43,6 +43,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [crocks](https://github.com/evilsoft/crocks) algebraic data types
 * [optics/flunc](https://github.com/flunc/optics/tree/master/examples) profunctor implementation
 * [currying is not idiomatic](http://2ality.com/2017/11/currying-in-js.html)
 * [chain](http://www.tomharding.me/2017/05/15/fantas-eel-and-specification-13/)
