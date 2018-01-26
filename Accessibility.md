@@ -6,6 +6,7 @@
 - [what can be tested/how](http://www.karlgroves.com/2012/09/15/accessibility-testing-what-can-be-tested-and-how/)
 - [focus-visible polyfill](https://github.com/WICG/focus-visible)
 - [aria-invalid info](https://github.com/w3c/html-aria/issues/81)
+- [touch target size](https://www.w3.org/WAI/WCAG21/Understanding/target-size) WCAG2.1
 
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
