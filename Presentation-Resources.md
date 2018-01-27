@@ -11,6 +11,7 @@
 > 1. Inform - What is the one big idea?
 > 2. Motivate - Why is the big idea noteworthy?
 > 3. Sell - What superpower will people gain by attending?
+>
 > Write dynamically, & strive for clarity, brevity, professionalism, & engagement.
 
 # a11y design
