@@ -6,6 +6,7 @@
 * [security headers](https://blog.appcanary.com/2017/http-security-headers.html) article
 * [retire.js](https://retirejs.github.io/retire.js/) javascript package vulnerabilities
 * [cookie vs token](https://auth0.com/blog/cookies-vs-tokens-definitive-guide/)
+* [secure javascript apps](https://nemethgergely.com/building-secure-javascript-applications/)
 
 # Container
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
