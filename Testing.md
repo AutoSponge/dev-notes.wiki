@@ -18,6 +18,7 @@
 * [kantu for chrome](https://github.com/A9T9/Kantu-for-Chrome) selenium record macros for chrome
 
 # Testing Tools
+* [proxies](https://medium.com/dailyjs/how-to-use-javascript-proxies-for-fun-and-profit-365579d4a9f8) examples of monitors and loggers
 * [fast equals](https://github.com/planttheidea/fast-equals) shallow or deep
 * [unexpected](https://github.com/unexpectedjs/unexpected) assertion library
 * [jest-in-case](https://github.com/Thinkmill/jest-in-case) jest with variations/scenarios
