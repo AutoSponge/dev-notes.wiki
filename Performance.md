@@ -1,4 +1,5 @@
 - [front-end perf checklist 2018](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/)
+- [node-clinic](https://www.nearform.com/blog/introducing-node-clinic-a-performance-toolkit-for-node-js-developers/)
 
 # Caching
 * [cacheable-request](https://github.com/lukechilds/cacheable-request)
