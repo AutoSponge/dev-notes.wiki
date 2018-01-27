@@ -25,6 +25,7 @@
 * [eslint-plugin-compat](https://github.com/amilajack/eslint-plugin-compat) lint js against targeted browsers
 
 # Utilities
+* [project guidelines](https://github.com/wearehive/project-guidelines)
 * [node-prune](https://github.com/tj/node-prune) remove unnecessary files from `node_modules`
 * [pretty-errors](https://github.com/AriaMinaei/pretty-error) clean errors for node
 * [nif](https://www.npmjs.com/package/nif) node inspect
