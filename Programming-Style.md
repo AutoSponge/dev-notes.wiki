@@ -5,6 +5,7 @@
 * [LogicJS](https://github.com/mcsoto/LogicJS)
 
 # Async
+* [greenlet](https://github.com/developit/greenlet) move async fn to a worker
 * [CAF](https://github.com/getify/CAF) cancellable async functions
 * [async/await lessons](https://egghead.io/courses/asynchronous-javascript-with-async-await)
 * [async-co](https://github.com/131/async-co)
