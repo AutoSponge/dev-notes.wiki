@@ -1,3 +1,6 @@
+# IDE
+* [vscode setup](https://dev.to/nickytonline/my-visual-studio-code-setup-2ima)
+
 # Examples
 * [tree-shaking](https://github.com/thelgevold/tree-shaking)
 * [browser-server](https://github.com/mafintosh/browser-server)
