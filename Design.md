@@ -20,6 +20,7 @@
 * [styleable](https://stylable.io/) custom pseudo selectors
 
 # CSS Grid
+* [column setter](https://www.propublica.org/nerds/meet-column-setter) float and flex sass mixin
 * 📹 [layout land](https://www.youtube.com/channel/UC7TizprGknbDalbHplROtag)
 * 📹 [free training](https://cssgrid.io/)
 * [css grid examples](https://www.mozilla.org/en-US/developer/css-grid/)
