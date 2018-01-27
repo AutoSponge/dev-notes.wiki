@@ -4,6 +4,7 @@
 
 # Guides
 - [print background colors](https://fvsch.com/code/print-background/)
+- [using SVG and HTML5](https://oreillymedia.github.io/Using_SVG/)
 - [5 techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/) 2017
 
 # Optimizing
