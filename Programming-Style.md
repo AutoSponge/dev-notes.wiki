@@ -84,6 +84,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [bulb](https://github.com/nullobject/bulb) 4k library
 * [redux-features](https://github.com/jcoreio/redux-features)
 * [redux-observable](https://github.com/redux-observable/redux-observable) rxjs5 + redux
 * [redux-zero](https://github.com/concretesolutions/redux-zero)
