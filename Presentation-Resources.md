@@ -6,6 +6,13 @@
 - [a11y is process not project](https://medium.com/@jonbmetz/accessibility-is-a-process-not-a-project-ce1c1cdc3aa7)
 - [carbon](https://carbon.now.sh) share code examples
 
+# Tips
+> Tips for a good conference proposal:
+> 1. Inform - What is the one big idea?
+> 2. Motivate - Why is the big idea noteworthy?
+> 3. Sell - What superpower will people gain by attending?
+> Write dynamically, & strive for clarity, brevity, professionalism, & engagement.
+
 # a11y design
 - [Virgin America](https://youtu.be/dmYDggEgU-s?list=PLT8sKHQe-J2a0-zF1oqizBnSp_u0qVT7N&t=737)
 
