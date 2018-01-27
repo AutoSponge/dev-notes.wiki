@@ -3,6 +3,7 @@
 - [scrollReveal](https://github.com/jlmakes/scrollreveal)
 
 # Guides
+- [print background colors](https://fvsch.com/code/print-background/)
 - [5 techniques](https://www.sitepoint.com/five-techniques-lazy-load-images-website-performance/) 2017
 
 # Optimizing
