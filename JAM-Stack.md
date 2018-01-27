@@ -38,6 +38,7 @@
 * [bankai](https://github.com/yoshuawuyts/bankai) browserify wrapper
 
 # Static Builders
+* [gatsby](https://www.gatsbyjs.org/) react static site builder
 * [react-static](https://github.com/nozzle/react-static)
 * [spike](https://github.com/static-dev/spike) webpack-based
 * [phenomic](https://www.npmjs.com/package/phenomic) React + webpack static site generator
@@ -68,6 +69,7 @@ jspm
 # CSS
 
 # State
+- [strapi](https://strapi.io/) node-based CMS
 
 # Routing
 * [gibon](https://github.com/tunnckoCore/gibon)
