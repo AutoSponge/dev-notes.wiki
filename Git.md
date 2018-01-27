@@ -1,4 +1,5 @@
 - [git hooks](https://dev.to/fedekau/using-git-hooks-to-improve-your-day-to-day-workflow-4nl5)
+- [reformat code in history](https://medium.com/millennial-falcon-technology/reformatting-your-code-base-using-prettier-or-eslint-without-destroying-git-history-35052f3d853e) uses prettier
 - [hub](https://github.com/github/hub) wrapper for git commands
 - [probot](https://github.com/probot/probot) bot that responds to github activity
 - [github templates](https://github.com/devspace/awesome-github-templates)
