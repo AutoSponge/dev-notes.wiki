@@ -10,6 +10,7 @@
 * [match-when](https://github.com/FGRibreau/match-when)
 * [unistore](https://github.com/developit/unistore) state container for react/preact
   - [stockroom](https://github.com/developit/stockroom) puts unistore in a web worker
+* [parket](https://github.com/ForsakenHarmony/parket)
 
 # ETL
 - [nextract](https://github.com/cauld/nextract/) ETL using node streams
