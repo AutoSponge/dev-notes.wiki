@@ -1,3 +1,4 @@
+- [confercal](https://www.confercal.com/) list of conferences
 - [cfp-magick](https://www.npmjs.com/package/cfp-magick)
 - [recipe for tech talks](https://medium.com/@reverentgeek/5-essential-ingredients-for-an-awesome-tech-talk-2e5778b2cb5a)
 
