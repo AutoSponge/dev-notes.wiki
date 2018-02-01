@@ -37,6 +37,7 @@
 # Libraries
 * [cupper](https://github.com/ThePacielloGroup/cupper) accessible documentation builder
 * [on-demand live region](https://github.com/Heydon/on-demand-live-region)
+* [announceThis](https://github.com/jasonday/announceThis) similar to on-demand live
 * [ally](http://allyjs.io/api/index.html) (normalizing api)
 * [merry-go-round](https://github.com/estelle/merry-go-round) accessible carousel
 * [inert api polyfill](https://github.com/GoogleChrome/inert-polyfill) helps with focus management
