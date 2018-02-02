@@ -1,3 +1,8 @@
+# Logs
+- [ungit](https://github.com/FredrikNoren/ungit)
+- [pretty git log commands](https://stackoverflow.com/questions/1057564/pretty-git-branch-graphs)
+
+
 - [git hooks](https://dev.to/fedekau/using-git-hooks-to-improve-your-day-to-day-workflow-4nl5)
 - [reformat code in history](https://medium.com/millennial-falcon-technology/reformatting-your-code-base-using-prettier-or-eslint-without-destroying-git-history-35052f3d853e) uses prettier
 - [hub](https://github.com/github/hub) wrapper for git commands
