@@ -1,3 +1,6 @@
+# Simple Example
+- [oji](https://github.com/xxczaki/oji) lots of badges
+
 # Package Management
 - [lit-node](https://github.com/Rich-Harris/lit-node) markdown style documents with code embedded
 - [package-preview](https://github.com/zkochan/package-preview) use preview pkg in tests instead of `./`
