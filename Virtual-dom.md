@@ -2,6 +2,7 @@
 * [undom](https://github.com/developit/undom) minimalist
 * [jsdom](https://github.com/tmpvar/jsdom)
 * [basicHTML](https://github.com/WebReflection/basicHTML)
+* [ijk](https://github.com/lukejacksonn/ijk) alternative to h or jsx
 
 # Diffing
 * [dom-splicer](https://github.com/WebReflection/dom-splicer)
