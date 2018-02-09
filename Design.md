@@ -183,6 +183,7 @@
 - [ebay-font](https://github.com/eBay/ebay-font) font loading utility
 
 # Typography
+- [font inspector](https://opentype.js.org/)
 - [font-smooth](https://www.zachleat.com/web/font-smooth/)
 - [vertical rhythm without collapsing margins](https://codepen.io/rwdworkshop/pen/qVzyej)
 - [tufte-css](https://github.com/edwardtufte/tufte-css) book style typography
