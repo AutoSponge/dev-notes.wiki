@@ -1,3 +1,4 @@
+* [automerge](https://github.com/automerge/automerge) distributed immutable state container
 * [deep-object-diff](https://github.com/mattphillips/deep-object-diff)
 * [buffer-graph](https://github.com/yoshuawuyts/buffer-graph) execute fns on buffer changes
 * [keyv](https://github.com/lukechilds/keyv) key-value with multiple backends
