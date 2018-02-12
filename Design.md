@@ -8,6 +8,7 @@
 - [system-ui font](https://github.com/jonathantneal/system-font-css)
 - [10 design practices for business value](https://www.mckinsey.com/business-functions/mckinsey-design/our-insights/more-than-a-feeling-ten-design-practices-to-deliver-business-value)
 - [mobiscroll ui patterns](http://uipatterns.io/) commercial solutions
+- [framework adoption](https://medium.com/eightshapes-llc/design-systems-intermediaries-955ef18c9409)
 
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
