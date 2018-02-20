@@ -21,6 +21,7 @@
 - [forcing correct pronunciation](https://www.levelaccess.com/zip-z-p-z-p-forcing-correct-pronunciation-screen-readers/)
 
 # Tools
+- [pandoc](http://pandoc.org/) convert various markdown formats
 - [remarkdown](https://fvsch.com/code/remarkdown/) style html like it's markdown
 - [readable.io](https://readable.io/)
 - [clean mark](https://github.com/croqaz/clean-mark) convert web to clean markdown
