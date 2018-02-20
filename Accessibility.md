@@ -16,6 +16,7 @@
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
 # Legal
+- [map of wcag adoption](https://www.3playmedia.com/2017/08/22/countries-that-have-adopted-wcag-standards-map/?utm_content=bufferd1c57&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [what happens when you get sued](http://www.karlgroves.com/2015/08/16/what-happens-when-you-get-sued-for-your-inaccessible-website/)
 - [EU a11y directive compliance](https://axesslab.com/web-accessibility-directive/)
 
