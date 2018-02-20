@@ -1,4 +1,5 @@
 - [toast](http://www.maxability.co.in/2018/02/toast-is-it-accessible/)
+- [users changing colors](https://accessibility.blog.gov.uk/2017/03/27/how-users-change-colours-on-websites/)
 - [captcha](http://a11y-guidelines.orange.com/web_EN/captcha.html)
 - [interview questions](https://github.com/scottaohara/accessibility_interview_questions)
 - [list of lists](https://github.com/mgifford/a11y-lists-of-lists)
