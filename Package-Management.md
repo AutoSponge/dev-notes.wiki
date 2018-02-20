@@ -1,3 +1,6 @@
+# CLI
+- [npx](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b)
+
 # Simple Example
 - [oji](https://github.com/xxczaki/oji) lots of badges
 
