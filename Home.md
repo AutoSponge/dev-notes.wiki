@@ -6,6 +6,9 @@ convert [crooked](https://github.com/jbtronics/CrookedStyleSheets) to node and a
 - `@font-family` with long-lived cache for unique/first-time visitors, no-cache for page view
 - consider `rel=prefetch`
 
+# Developer practices
+- [practices](https://github.com/canonical-webteam/practices)
+
 
 # Modules
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
