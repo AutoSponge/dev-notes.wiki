@@ -1,4 +1,5 @@
 - [vanilla framework](https://design.canonical.com/2016/07/getting-vanilla-ready-for-v1-the-roadmap/) a11y front-end framework from ubuntu team
+- [SEEK](http://seek-oss.github.io/seek-style-guide/sketch-exports/) tearsheet
 - [cognitive overload](https://daverupert.com/2017/12/cognitive-overload/)
 - [bias interrupters](http://biasinterrupters.org/)
 - [clarity](https://www.enchant.com/blog/app-clarity)
