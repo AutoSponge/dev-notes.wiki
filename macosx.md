@@ -2,3 +2,5 @@
 * [libui](https://github.com/parro-it/libui-node) native ui for node
 * [hammerspoon](http://www.hammerspoon.org/) lua scripting for mac
 * [security/privacy](https://github.com/drduh/macOS-Security-and-Privacy-Guide)
+
+* [Getting rid of processes](https://serverfault.com/questions/285078/how-can-i-prevent-a-process-from-running-under-mac-osx-10-6)
