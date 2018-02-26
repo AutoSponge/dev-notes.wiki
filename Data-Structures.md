@@ -1,6 +1,7 @@
 * [levelgraph](https://github.com/levelgraph/levelgraph) graph db based on leveldb
 * [system designer](https://designfirst.io/designer/)
 * [ODM - system runtime](https://github.com/design-first/system-runtime)
+* [S.js](https://github.com/adamhaile/S) seems very similar to set-state
 * [xcell](https://tomazy.github.io/xcell/) functional containers (like set-state)
 * [automerge](https://github.com/automerge/automerge) distributed immutable state container
 * [deep-object-diff](https://github.com/mattphillips/deep-object-diff)
