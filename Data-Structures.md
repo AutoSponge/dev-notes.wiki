@@ -1,3 +1,4 @@
+* [dot-prop immutable](https://github.com/debitoor/dot-prop-immutable)
 * [levelgraph](https://github.com/levelgraph/levelgraph) graph db based on leveldb
 * [system designer](https://designfirst.io/designer/)
 * [ODM - system runtime](https://github.com/design-first/system-runtime)
