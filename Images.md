@@ -1,3 +1,4 @@
+- [dom-to-image](https://github.com/tsayen/dom-to-image) create img from dom node using canvas
 - [lazysizes](https://github.com/aFarkas/lazysizes)
 - [scrollHandler](https://github.com/PitPik/scrollHandler)
 - [scrollReveal](https://github.com/jlmakes/scrollreveal)
