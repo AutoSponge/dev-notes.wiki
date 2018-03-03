@@ -1,3 +1,4 @@
+- [SPA "announcer" pattern](https://github.com/patrickfox/accessible_spa_examples)
 - [mutlimedia contract language](https://github.com/tenon-io/multimedia-access-reqs-addendum)
 - [toast](http://www.maxability.co.in/2018/02/toast-is-it-accessible/)
 - [users changing colors](https://accessibility.blog.gov.uk/2017/03/27/how-users-change-colours-on-websites/)
