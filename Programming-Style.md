@@ -46,6 +46,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [bambi](https://github.com/beardedtim/bambi) functional toolbelt
 * [list](https://github.com/funkia/list)
 * [crocks](https://github.com/evilsoft/crocks) algebraic data types
 * [optics/flunc](https://github.com/flunc/optics/tree/master/examples) profunctor implementation
