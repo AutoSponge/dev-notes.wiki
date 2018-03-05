@@ -1,3 +1,4 @@
+* [immer](https://github.com/mweststrate/immer) immutable state
 * [dot-prop immutable](https://github.com/debitoor/dot-prop-immutable)
 * [levelgraph](https://github.com/levelgraph/levelgraph) graph db based on leveldb
 * [system designer](https://designfirst.io/designer/)
