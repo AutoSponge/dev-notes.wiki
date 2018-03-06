@@ -1,3 +1,4 @@
+- [teach access](https://teachaccess.github.io) accessibility curriculum for higher ed
 - [SPA "announcer" pattern](https://github.com/patrickfox/accessible_spa_examples)
 - [mutlimedia contract language](https://github.com/tenon-io/multimedia-access-reqs-addendum)
 - [toast](http://www.maxability.co.in/2018/02/toast-is-it-accessible/)
