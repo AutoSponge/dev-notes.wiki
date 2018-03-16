@@ -25,6 +25,7 @@
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
 * [hemera](https://hemerajs.github.io/hemera-site/) microservices built on nats
+* [moleculer](https://moleculer.services/) microservices framework
 * [grpc example](https://spatialos.improbable.io/games/grpc-web-moving-past-restjson-towards-type-safe-web-apis)
 
 # UDP
