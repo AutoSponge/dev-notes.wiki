@@ -74,6 +74,7 @@
 * [datepicker](https://axesslab.com/accessible-datepickers/)
 * [prototyping with axure](https://www.axure.com/blog/accessibility-prototyping-axure-conversation-jennifer-sutton/)
 * [selectWoo](https://github.com/woocommerce/selectWoo) select-2 made accessible
+* [select and comboboxes](http://www.webaxe.org/accessible-custom-select-dropdowns/)
 * [a11yproject](https://github.com/a11yproject/a11yproject.com) collection of examples
 * [dragon drop](http://harris-schneiderman.com/demos/dragon-drop/index.html)
 * [react dnd](https://github.com/atlassian/react-beautiful-dnd) draggable
