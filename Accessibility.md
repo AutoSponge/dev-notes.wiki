@@ -145,6 +145,7 @@
 * [smartphone a11y](http://simplyaccessible.com/article/smartphone-a11y-primer-1/)
 * [bbc (role) guides](https://bbc-news.github.io/accessibility-news-and-you/)
 * [tooltips](https://www.sarasoueidan.com/blog/accessible-tooltips/)
+  - [improvements with focus](https://codepen.io/jasonday/pen/vRGXMv)
 * [back-to-top](https://www.nngroup.com/articles/back-to-top/)
 * [writing accessible content](https://foxland.fi/writing-accessible-content/)
 * [alt text guide](https://www.abilitynet.org.uk/blog/five-golden-rules-compliant-alt-text)
