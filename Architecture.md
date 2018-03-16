@@ -143,6 +143,7 @@
 * [super-socket](https://github.com/kerryjiang/SuperSocket)
 
 ## Microservices
+* [vasco](https://github.com/asyncanup/vasco/) service discovery in node
 * [grenache](https://github.com/bitfinexcom/grenache) Distributed Hash Tables (DHT) microservices
 * [verification of distributed systems](https://github.com/CaitieM20/TheVerificationOfDistributedSystem)
 * [servify](https://github.com/MaiaVictor/servify) simple micro services
