@@ -130,6 +130,7 @@
 * command query responsibility segregation
 * [event sourcing](https://ookami86.github.io/event-sourcing-in-practice)
   * [in react apps](http://holyjs.ru/p/2/beijer.pdf)
+  - [osiris](https://github.com/assafg/osiris) event sourcing in node
 * [kalm](https://github.com/fed135/Kalm) sockets
 * [hypernova](https://github.com/airbnb/hypernova) server rendered javascript views
 * [personal s3](https://s3.scality.com/)
