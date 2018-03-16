@@ -5,6 +5,7 @@
 * [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
 
 # Libs
+- [elix](https://github.com/elix/elix)
 - [slim](https://github.com/eavichay/slim.js)
 * [attachShadow](https://github.com/WebReflection/attachshadow#attachshadow) shadow dom poorlyfill (IE9)
 * [custom-attributes](https://github.com/matthewp/custom-attributes) similar to web components but for attr
