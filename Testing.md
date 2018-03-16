@@ -1,3 +1,5 @@
+- [test serviceworkers](https://github.com/GoogleChromeLabs/puppeteer-examples/blob/master/verify_sw_caching.js)
+
 # Distributed systems
 * [mininet](https://github.com/mafintosh/mininet)
 * [tapenet](https://github.com/mafintosh/tapenet)
