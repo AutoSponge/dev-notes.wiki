@@ -1,3 +1,4 @@
+- [wcag as json](https://github.com/karlgroves/wcag-as-json)
 - [teach access](https://teachaccess.github.io) accessibility curriculum for higher ed
 - [SPA "announcer" pattern](https://github.com/patrickfox/accessible_spa_examples)
 - [mutlimedia contract language](https://github.com/tenon-io/multimedia-access-reqs-addendum)
