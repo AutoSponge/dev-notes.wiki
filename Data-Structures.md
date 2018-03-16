@@ -1,3 +1,4 @@
+* [raganwald on statemachines](http://raganwald.com/2018/03/03/reflections.html)
 * [immer](https://github.com/mweststrate/immer) immutable state
 * [dot-prop immutable](https://github.com/debitoor/dot-prop-immutable)
 * [levelgraph](https://github.com/levelgraph/levelgraph) graph db based on leveldb
