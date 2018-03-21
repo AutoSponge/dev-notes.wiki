@@ -1,3 +1,6 @@
+# Modules examples
+- [npm/lerna private modules, monorepo](https://dev.to/gmartigny/how-to-code-like-playing-lego--40fk)
+
 # CLI
 - [npx](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b)
 - [awesome-npx](https://github.com/js-n/awesome-npx)
