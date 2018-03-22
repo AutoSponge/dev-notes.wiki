@@ -1,3 +1,5 @@
+- [ink](https://github.com/vadimdemedes/ink) react for cli apps
+
 # IDE
 * [vscode setup](https://dev.to/nickytonline/my-visual-studio-code-setup-2ima)
 
