@@ -1,3 +1,4 @@
+- [design ethics](https://github.com/mmmonteiro/designethics/blob/master/en_US.md)
 - [documenting components (design systems)](https://medium.com/eightshapes-llc/documenting-components-9fe59b80c015)
 - [fullbleed](https://daverupert.com/2017/03/full-bleed-with-not/)
 - [vanilla framework](https://design.canonical.com/2016/07/getting-vanilla-ready-for-v1-the-roadmap/) a11y front-end framework from ubuntu team
