@@ -61,6 +61,7 @@
 * [patternlab.io](http://patternlab.io/)
 * [design systems handbook](https://www.invisionapp.com/blog/introducing-design-systems-handbook/)
 * [awesome design systems](https://github.com/alexpate/awesome-design-systems)
+  - [adele](https://adele.uxpin.com) gallery of design systems
   * [vmware clarity](https://vmware.github.io/clarity/) pattern lib with angular modules
 * [css-locks](https://fvsch.com/code/css-locks/)
 * [design system vs pattern library vs style guide](https://www.uxpin.com/studio/blog/design-systems-vs-pattern-libraries-vs-style-guides-whats-difference/)
