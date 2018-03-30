@@ -5,6 +5,7 @@
 * [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
 
 # Libs
+- [fit-html](https://www.npmjs.com/package/fit-html)
 - [elix](https://github.com/elix/elix)
 - [slim](https://github.com/eavichay/slim.js)
 * [attachShadow](https://github.com/WebReflection/attachshadow#attachshadow) shadow dom poorlyfill (IE9)
