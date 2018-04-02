@@ -1,3 +1,4 @@
+- [job descriptions](http://teachaccess.org/initiatives/job-descriptions/)
 - [wcag as json](https://github.com/karlgroves/wcag-as-json)
 - [teach access](https://teachaccess.github.io) accessibility curriculum for higher ed
 - [SPA "announcer" pattern](https://github.com/patrickfox/accessible_spa_examples)
