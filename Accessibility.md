@@ -32,6 +32,9 @@
 - https://www.loop11.com/
 - http://www.neilsquire.ca/business-programs-services/technologywork/
 
+# Training
+- [ncsu links](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/training/)
+
 # Neutrality
 - [neutrality.wtf](http://www.neutrality.wtf/) highlight gender-biased verbiage
 
