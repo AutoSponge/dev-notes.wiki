@@ -48,6 +48,8 @@
 * [stairs](https://www.youtube.com/watch?v=O9gCG33icCA&feature=share)
 
 # Libraries
+* [calculating-color-contrast](https://24ways.org/2010/calculating-color-contrast)
+  - [sass](https://medium.com/@MikeKellyWeb/calculating-color-contrast-with-sass-eff39ef23f96)
 * [get-contrast](https://www.npmjs.com/package/get-contrast)
 * [colora11y](https://github.com/longmatthewh/ColorA11y)
 * [uswds](https://github.com/uswds/uswds) us govt web design system
