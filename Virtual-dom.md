@@ -3,6 +3,7 @@
 * [jsdom](https://github.com/tmpvar/jsdom)
 * [basicHTML](https://github.com/WebReflection/basicHTML)
 * [ijk](https://github.com/lukejacksonn/ijk) alternative to h or jsx
+* [ultradom](https://github.com/jorgebucaran/ultradom) lightweight renderer (h/hyperscript)
 
 # Diffing
 * [dom-splicer](https://github.com/WebReflection/dom-splicer)
