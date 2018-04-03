@@ -3,13 +3,12 @@
 * [jsdom](https://github.com/tmpvar/jsdom)
 * [basicHTML](https://github.com/WebReflection/basicHTML)
 * [ijk](https://github.com/lukejacksonn/ijk) alternative to h or jsx
-* [ultradom](https://github.com/jorgebucaran/ultradom) lightweight renderer (h/hyperscript)
+* [picodom](https://github.com/picodom/picodom)/[ultradom](https://github.com/jorgebucaran/ultradom) lightweight renderer (h/hyperscript)
 
 # Diffing
 * [dom-splicer](https://github.com/WebReflection/dom-splicer)
 * [dominion](https://github.com/Gozala/dominion) off-thread 
 * [asm-dom](https://github.com/mbasso/asm-dom) vdom impl based on wasm/asm
-* [picodom](https://github.com/picodom/picodom)
 * [set-dom](https://www.npmjs.com/package/set-dom)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
 * [incremental-dom](https://github.com/google/incremental-dom) (google's dom diffing)
