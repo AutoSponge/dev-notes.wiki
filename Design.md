@@ -16,6 +16,9 @@
 - [mobiscroll ui patterns](http://uipatterns.io/) commercial solutions
 - [framework adoption](https://medium.com/eightshapes-llc/design-systems-intermediaries-955ef18c9409)
 
+# CSS snippets
+- [collection](https://justmarkup.com/log/2018/03/collection-of-css-snippets/)
+
 # Future
 * [eqcss](https://github.com/eqcss/eqcss) element queries polyfill (IE8+)
 
