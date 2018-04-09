@@ -1,0 +1,2 @@
+- [FOIT, FOUT, FOFT](https://www.zachleat.com/web/comprehensive-webfonts/)
+- [server-side optimizations](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/webfont-optimization)
