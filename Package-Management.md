@@ -8,6 +8,9 @@
 # Simple Example
 - [oji](https://github.com/xxczaki/oji) lots of badges
 
+# Generators
+- [lass](https://www.npmjs.com/package/lass)
+
 # Package Management
 - [microbundle](https://github.com/developit/microbundle) tiny common bundles
 - [lit-node](https://github.com/Rich-Harris/lit-node) markdown style documents with code embedded
