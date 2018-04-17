@@ -1,3 +1,5 @@
+[gleb's secret sauce](https://github.com/bahmutov/nice-package/blob/master/package.json)
+
 # Modules examples
 - [npm/lerna private modules, monorepo](https://dev.to/gmartigny/how-to-code-like-playing-lego--40fk)
 
