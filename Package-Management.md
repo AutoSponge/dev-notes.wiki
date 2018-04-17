@@ -1,4 +1,4 @@
-[gleb's secret sauce](https://github.com/bahmutov/nice-package/blob/master/package.json)
+[gleb's secret sauce](https://github.com/bahmutov/nice-package/blob/master/package.json) and [generator](https://github.com/bahmutov/generator-node-bahmutov)
 
 # Modules examples
 - [npm/lerna private modules, monorepo](https://dev.to/gmartigny/how-to-code-like-playing-lego--40fk)
