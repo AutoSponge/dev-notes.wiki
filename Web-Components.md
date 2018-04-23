@@ -1,3 +1,5 @@
+- [hax-body](https://github.com/LRNWebComponents/hax-body) content editing
+
 # Articles/Presentations
 - [the web component experience](http://jeremenichelli.io/2017/10/the-web-components-experience/)
 * [guardian](http://webcomponents.org/presentations/serverless-applications-powered-by-web-components/)
