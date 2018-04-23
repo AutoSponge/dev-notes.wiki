@@ -1,3 +1,4 @@
+- [awesome conf practices](https://github.com/kitze/awesome-conference-practices)
 - [confs.tech](https://confs.tech/) list of conferences
 - [confercal](https://www.confercal.com/) list of conferences
 - [cfp-magick](https://www.npmjs.com/package/cfp-magick)
