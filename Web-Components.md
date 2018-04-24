@@ -1,4 +1,5 @@
 - [hax-body](https://github.com/LRNWebComponents/hax-body) content editing
+- [extend native elements](https://blog.revillweb.com/extending-native-dom-elements-with-web-components-233350c8e86a)
 
 # Articles/Presentations
 - [the web component experience](http://jeremenichelli.io/2017/10/the-web-components-experience/)
