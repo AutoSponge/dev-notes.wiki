@@ -12,6 +12,8 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* dompurify](https://github.com/cure53/DOMPurify) html sanitizer
+* [xss](https://www.npmjs.com/package/xss) html sanitizer
 * [eslint scanjs config](https://github.com/mozfreddyb/eslint-config-scanjs)
 * [lighthouse security](https://github.com/voorhoede/lighthouse-security)
 * [zaproxy](https://github.com/zaproxy/zaproxy) penentration testing
