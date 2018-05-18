@@ -14,6 +14,7 @@
 - [lass](https://www.npmjs.com/package/lass)
 
 # Package Management
+- [prepack](https://prepack.io/) precompiler for js
 - [microbundle](https://github.com/developit/microbundle) tiny common bundles
 - [lit-node](https://github.com/Rich-Harris/lit-node) markdown style documents with code embedded
 - [package-preview](https://github.com/zkochan/package-preview) use preview pkg in tests instead of `./`
