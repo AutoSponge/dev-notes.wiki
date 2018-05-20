@@ -1,3 +1,7 @@
+# new
+* [data-forge](https://github.com/data-forge/data-forge-js) query and transform
+
+# needs category
 * [nanopage](https://github.com/jondashkyle/nanopage) flat content structure for spas
 * [raganwald on statemachines](http://raganwald.com/2018/03/03/reflections.html)
 * [immer](https://github.com/mweststrate/immer) immutable state
