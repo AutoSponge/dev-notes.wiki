@@ -1,3 +1,4 @@
+[mrm](https://www.npmjs.com/package/mrm) config helper
 [gleb's secret sauce](https://github.com/bahmutov/nice-package/blob/master/package.json) and [generator](https://github.com/bahmutov/generator-node-bahmutov)
 
 # Modules examples
