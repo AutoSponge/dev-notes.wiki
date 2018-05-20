@@ -31,6 +31,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [async-stream-generator](https://github.com/MattMorgis/async-stream-generator)
 * [callbag](https://github.com/staltz/callbag-basics)
 * [nanoiterator](https://github.com/mafintosh/nanoiterator) iterator with stream helper
 * [repsonse](https://github.com/mikeal/response) streaming response lib for server
