@@ -1,3 +1,4 @@
+* [ow](https://github.com/sindresorhus/ow) function argument validation
 * [superstruct](https://github.com/ianstormtaylor/superstruct)
 * [rgx db](http://rgxdb.com/)
 * [libphonenumber](https://github.com/seegno/google-libphonenumber)
