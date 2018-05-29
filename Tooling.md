@@ -1,3 +1,4 @@
+- [pretty ms](https://github.com/sindresorhus/pretty-ms)
 - [ink](https://github.com/vadimdemedes/ink) react for cli apps
 
 # IDE
