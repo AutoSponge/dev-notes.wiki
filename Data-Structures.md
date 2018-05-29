@@ -1,3 +1,6 @@
+# Learning
+* [algorithms](https://github.com/trekhleb/javascript-algorithms)
+
 # new
 * [data-forge](https://github.com/data-forge/data-forge-js) query and transform
 * [fast-copy](https://github.com/planttheidea/fast-copy) deep copy at speed
