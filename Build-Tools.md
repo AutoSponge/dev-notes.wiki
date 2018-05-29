@@ -1,3 +1,4 @@
+* [sucrase](https://github.com/alangpierce/sucrase) alternative to babel for modern targets
 * [jarvis](https://github.com/zouhir/jarvis) webpack dashboard
 * [sfo](https://github.com/btholt/sfo) zero config dev server
 * [microbundle](https://github.com/developit/microbundle) Zero-configuration bundler for tiny modules.
