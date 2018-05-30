@@ -8,6 +8,8 @@
 * [git workshopper](https://github.com/jlord/git-it)
 
 # Algorithms
+* [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)
+* [build-your-own-x](https://github.com/danistefanovic/build-your-own-x)
 * [big-O](http://bigocheatsheet.com/)
 * [algorithms](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
 * [compare sorts](https://www.toptal.com/developers/sorting-algorithms/)
