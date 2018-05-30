@@ -1,4 +1,5 @@
 - [test serviceworkers](https://github.com/GoogleChromeLabs/puppeteer-examples/blob/master/verify_sw_caching.js)
+- [requestbin](https://github.com/Runscope/requestbin) debug webhooks
 
 # Distributed systems
 * [mininet](https://github.com/mafintosh/mininet)
