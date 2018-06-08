@@ -1,2 +1,3 @@
 - [chrome-remote-interface cookbook](https://github.com/cyrus-and/chrome-remote-interface/wiki)
 - [awesome chrome devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
+- [chrome remote interface](https://github.com/cyrus-and/chrome-remote-interface)
