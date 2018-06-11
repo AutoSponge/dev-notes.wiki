@@ -4,3 +4,4 @@
 - [example apps](https://developer.chrome.com/extensions/samples#search:)
 - [examples](https://github.com/orbitbot/chrome-extensions-examples)
 - [extensionizr](https://extensionizr.com/)
+- [devtools example with panel](https://github.com/dematerializer/chrome-devtools-extension-template)
