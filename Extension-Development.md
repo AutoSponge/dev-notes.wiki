@@ -2,3 +2,4 @@
 - [awesome chrome devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
 - [chrome remote interface](https://github.com/cyrus-and/chrome-remote-interface)
 - [example apps](https://developer.chrome.com/extensions/samples#search:)
+- [examples](https://github.com/orbitbot/chrome-extensions-examples)
