@@ -1,6 +1,9 @@
 - [octolinker](https://github.com/OctoLinker/OctoLinker)
 - [utterances](https://github.com/utterance/utterances) messages with gh issues
 
+# Aliases
+- [github flow aliases](https://haacked.com/archive/2014/07/28/github-flow-aliases/)
+
 # Logs
 - [ungit](https://github.com/FredrikNoren/ungit)
 - [pretty git log commands](https://stackoverflow.com/questions/1057564/pretty-git-branch-graphs)
