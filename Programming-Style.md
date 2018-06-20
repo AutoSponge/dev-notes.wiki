@@ -31,6 +31,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [pocket.io](https://github.com/WebReflection/pocket.io) minimalistic replacement for socket.io
 * [child process streams](http://2ality.com/2018/05/child-process-streams.html)
 * [async-stream-generator](https://github.com/MattMorgis/async-stream-generator)
 * [callbag](https://github.com/staltz/callbag-basics)
