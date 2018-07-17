@@ -1,3 +1,4 @@
+- [flight rules](https://github.com/k88hudson/git-flight-rules)
 - [octolinker](https://github.com/OctoLinker/OctoLinker)
 - [utterances](https://github.com/utterance/utterances) messages with gh issues
 
