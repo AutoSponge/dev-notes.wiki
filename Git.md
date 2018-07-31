@@ -1,6 +1,7 @@
 - [flight rules](https://github.com/k88hudson/git-flight-rules)
 - [octolinker](https://github.com/OctoLinker/OctoLinker)
 - [utterances](https://github.com/utterance/utterances) messages with gh issues
+- [rebase-vs-merge](https://www.derekgourlay.com/blog/git-when-to-merge-vs-when-to-rebase/)
 
 # Aliases
 - [github flow aliases](https://haacked.com/archive/2014/07/28/github-flow-aliases/)
