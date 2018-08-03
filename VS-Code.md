@@ -1,3 +1,4 @@
 - [subliminal](https://github.com/gaearon/subliminal/blob/master/README.md)
 - [night owl](https://github.com/sdras/night-owl-vscode-theme)
 - [comment-tagged-templates](https://marketplace.visualstudio.com/items?itemName=bierner.comment-tagged-templates#overview)
+- [stackblitz](https://github.com/stackblitz/core) online idea based on vs code
