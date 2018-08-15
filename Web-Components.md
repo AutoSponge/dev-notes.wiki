@@ -1,3 +1,4 @@
+- [custom elements framework compat](https://custom-elements-everywhere.com/) 
 - [hax-body](https://github.com/LRNWebComponents/hax-body) content editing
 - [extend native elements](https://blog.revillweb.com/extending-native-dom-elements-with-web-components-233350c8e86a)
 
