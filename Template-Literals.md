@@ -1,0 +1,3 @@
+- [hyperx-es6](https://www.npmjs.com/package/hyperx-es6)
+- [tlx](https://medium.com/@anywhichway/replacing-jsx-with-template-literals-413c8ff3e588)
+- [common-tags](https://www.npmjs.com/package/common-tags)
