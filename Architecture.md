@@ -99,6 +99,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
 
 # Server-side
+* [headers we don't want](https://www.fastly.com/blog/headers-we-dont-want)
 * [polka](https://github.com/lukeed/polka) highly performant Express.js alternative
 * [overload-protection](https://www.npmjs.com/package/overload-protection)
 * [express-fp](https://github.com/OliverJAsh/express-fp) type safe handlers for express
