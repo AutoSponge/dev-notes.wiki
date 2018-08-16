@@ -6,6 +6,10 @@
 - [boardgame.io](https://github.com/google/boardgame.io)
 - [no more mvc](https://dev.to/mustardsauce/no-more-mvc-4l97) Action Domain Responder pattern
 
+# Minimalist
+- [itty.bitty](https://github.com/alcor/itty-bitty)
+
+
 # Authentication
 * [speakeasy-js](https://github.com/speakeasyjs/speakeasy)
 
