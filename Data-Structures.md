@@ -2,6 +2,7 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+* [time travel debugging in redux (from scratch)](https://levelup.gitconnected.com/build-time-travel-debugging-in-redux-from-scratch-665fea8fc6cc)
 * [data-forge](https://github.com/data-forge/data-forge-js) query and transform
 * [fast-copy](https://github.com/planttheidea/fast-copy) deep copy at speed
 * [proppy](https://github.com/fahad19/proppy) composed props for components
