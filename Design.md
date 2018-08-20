@@ -1,3 +1,4 @@
+- [eui](https://elastic.github.io/eui/#/) elastic design system (react/vanilla)
 - [Origami](http://origami.ft.com/) FT design system
 - [design ethics](https://github.com/mmmonteiro/designethics/blob/master/en_US.md)
 - [documenting components (design systems)](https://medium.com/eightshapes-llc/documenting-components-9fe59b80c015)
