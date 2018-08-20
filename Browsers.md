@@ -1,4 +1,5 @@
 # Capabilities
+* [page api](https://developers.google.com/web/updates/2018/07/page-lifecycle-api) page lifecycle events
 * https://github.com/w3c/web-platform-tests (html, dom) 
   * results at `http://w3c.github.io/test-results/<SHORTNAME>/all.html`
 * https://www.w3.org/International/tests/ (html, css, i18n)
