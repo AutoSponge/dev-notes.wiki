@@ -3,6 +3,7 @@
 
 # Logic
 * [LogicJS](https://github.com/mcsoto/LogicJS)
+* [z](https://z-pattern-matching.github.io/) pattern matching lib (similar to where-filter)
 
 # Async
 * [awaity](https://github.com/asfktz/Awaity.js)
