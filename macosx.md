@@ -5,3 +5,4 @@
 
 * [Getting rid of zombie processes](https://serverfault.com/questions/285078/how-can-i-prevent-a-process-from-running-under-mac-osx-10-6)
 * [night owl for iterm2](https://github.com/nickcernis/iterm2-night-owl)
+* [station](https://getstation.com/) productivity desktop organizer
