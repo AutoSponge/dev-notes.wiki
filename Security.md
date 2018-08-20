@@ -1,3 +1,5 @@
+- [vuln-regex-detector](https://github.com/davisjam/vuln-regex-detector) detect vulnerable regexp
+
 # Authn/Authz
 * [login with](https://login-with.com/) 3rd-party stateless login
 
