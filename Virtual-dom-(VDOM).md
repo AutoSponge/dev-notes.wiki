@@ -1,4 +1,5 @@
 # Virtual document
+* [superfine](https://github.com/jorgebucaran/superfine)
 * [undom](https://github.com/developit/undom) minimalist
 * [jsdom](https://github.com/tmpvar/jsdom)
 * [basicHTML](https://github.com/WebReflection/basicHTML)
