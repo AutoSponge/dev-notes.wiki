@@ -21,6 +21,7 @@
 * [lit-html](https://github.com/PolymerLabs/lit-html) polymer team's html templates in js
 
 # Virtual element
+* [from-html](https://github.com/m3g4p0p/from-html) template literals with ref and on=handlers
 * [petit-dom](https://github.com/yelouafi/petit-dom)
 * [snabdom](https://www.npmjs.com/package/snabbdom)
 * [base-element](https://github.com/shama/base-element)
