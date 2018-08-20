@@ -1,3 +1,4 @@
+* [franc](https://github.com/wooorm/franc) language detection
 * [language-list](https://github.com/umpirsky/language-list)
 * [globalize](http://blog.jquery.com/2015/04/23/announcing-globalize-1-0/)
 * [insert lang spans](https://github.com/finnp/insert-i18n)
