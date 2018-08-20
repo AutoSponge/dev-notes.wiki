@@ -1,3 +1,4 @@
+- [architecture/storage](https://checklyhq.com/blog/2018/08/creating-a-chrome-extension-in-2018-the-good-the-bad-and-the-meh/)
 - [chrome developer page](https://developer.chrome.com/extensions)
 - [chrome-remote-interface cookbook](https://github.com/cyrus-and/chrome-remote-interface/wiki)
 - [awesome chrome devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools)
