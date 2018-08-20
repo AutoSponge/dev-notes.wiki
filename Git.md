@@ -1,3 +1,4 @@
+0 [git-bug](https://github.com/MichaelMure/git-bug) distributed bug tracking
 - [lazygit](https://github.com/jesseduffield/lazygit) terminal git UI
 - [flight rules](https://github.com/k88hudson/git-flight-rules)
 - [octolinker](https://github.com/OctoLinker/OctoLinker)
