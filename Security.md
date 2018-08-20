@@ -15,6 +15,7 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* [nano-id](https://github.com/ai/nanoid) replacement for uuid generator (URL-safe)
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript) serialize fn, regex and json
 * [dompurify](https://github.com/cure53/DOMPurify) html sanitizer
 * [xss](https://www.npmjs.com/package/xss) html sanitizer
