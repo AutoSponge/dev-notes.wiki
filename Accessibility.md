@@ -1,3 +1,4 @@
+- [designing a toggle switch UI component](https://www.sarasoueidan.com/blog/toggle-switch-design/)
 - [svg flowcharts](https://tink.uk/accessible-svg-flowcharts/)
 - [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/) component requirements
 - [job descriptions](http://teachaccess.org/initiatives/job-descriptions/)
