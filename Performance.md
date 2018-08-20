@@ -9,6 +9,7 @@
 
 # Caching
 * [cacheable-request](https://github.com/lukechilds/cacheable-request)
+* [fast-memoize](https://github.com/caiogondim/fast-memoize.js)
 
 # Preload, prefetch
 * [priorities](https://medium.com/reloading/preload-prefetch-and-priorities-in-chrome-776165961bbf)
