@@ -7,6 +7,7 @@
 * [proppy](https://github.com/fahad19/proppy) composed props for components
 
 # needs category
+* [redux codesplitting](http://nicolasgallagher.com/redux-modules-and-code-splitting/) redux reducer registry
 * [dset](https://github.com/lukeed/dset) deep set
 * [dlv](https://github.com/developit/dlv) deep get
 * [nanopage](https://github.com/jondashkyle/nanopage) flat content structure for spas
