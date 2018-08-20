@@ -106,6 +106,7 @@
 * [uniform](https://github.com/AudithSoftworks/Uniform) styleable form elements (jQuery)
 
 # Frameworks
+* [mineralUI](http://mineral-ui.com/) accessible, themeable pattern library
 * [IBM carbon](http://carbondesignsystem.com/)
 * [inclusive components](https://inclusive-components.design/)
 * [ebay-mind patterns](https://ebay.gitbooks.io/mindpatterns/content/)
