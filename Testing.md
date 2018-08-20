@@ -2,6 +2,7 @@
 - [requestbin](https://github.com/Runscope/requestbin) debug webhooks
 - [webhint](https://webhint.io/) app testing (axe for a11y)
 - [mkcert](https://github.com/FiloSottile/mkcert) local development certificates (certs)
+- [dumper](https://github.com/zeeshanu/dumper.js) nice logging for objects
 
 # Distributed systems
 * [mininet](https://github.com/mafintosh/mininet)
