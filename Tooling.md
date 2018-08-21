@@ -1,5 +1,6 @@
 - [ndb](https://github.com/GoogleChromeLabs/ndb) node debugger (chrome)
 - [pretty ms](https://github.com/sindresorhus/pretty-ms)
+- [signale](https://github.com/klauscfhq/signale) console logging
 - [ink](https://github.com/vadimdemedes/ink) react for cli apps
 
 # IDE
