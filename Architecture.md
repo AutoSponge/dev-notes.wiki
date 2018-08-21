@@ -54,6 +54,7 @@
 * [wasabi](https://github.com/intuit/wasabi)
 
 # CMS
+* [canner](https://github.com/Canner/canner) react, apollo, cms
 * [netlify-cms](https://github.com/netlify/netlify-cms) git-based cms (built with React)
 
 # Compression
