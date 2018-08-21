@@ -6,6 +6,9 @@
 - [boardgame.io](https://github.com/google/boardgame.io)
 - [no more mvc](https://dev.to/mustardsauce/no-more-mvc-4l97) Action Domain Responder pattern
 
+# Education
+- [system design primer](https://github.com/donnemartin/system-design-primer)
+
 # Minimalist
 - [itty.bitty](https://github.com/alcor/itty-bitty)
 
