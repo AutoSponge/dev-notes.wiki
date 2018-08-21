@@ -1,3 +1,4 @@
+* [agadoo](https://www.npmjs.com/package/agadoo) confirm ability to tree-shake a module
 * [jsinspect](https://github.com/danielstjules/jsinspect) copy/paste detection
 * [sucrase](https://github.com/alangpierce/sucrase) alternative to babel for modern targets
 * [jarvis](https://github.com/zouhir/jarvis) webpack dashboard
