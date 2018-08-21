@@ -1,3 +1,4 @@
+- [more accessible presentations](https://github.com/A11YChi/A11Y-Presentations)
 - [awesome conf practices](https://github.com/kitze/awesome-conference-practices)
 - [confs.tech](https://confs.tech/) list of conferences
 - [confercal](https://www.confercal.com/) list of conferences
