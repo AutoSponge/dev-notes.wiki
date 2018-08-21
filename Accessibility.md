@@ -1,3 +1,4 @@
+- [dynamic font color for background](https://css-tricks.com/switch-font-color-for-different-backgrounds-with-css/)
 - [designing a toggle switch UI component](https://www.sarasoueidan.com/blog/toggle-switch-design/)
 - [svg flowcharts](https://tink.uk/accessible-svg-flowcharts/)
 - [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/) component requirements
