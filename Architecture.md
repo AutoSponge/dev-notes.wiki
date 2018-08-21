@@ -76,6 +76,7 @@
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
 # Serverless
+* [architect](https://arc.codes/?ref=stackshare) simplified functions management
 * [the power of serverless](https://thepowerofserverless.info/)
 * [aws guide](https://dev.to/connor11528/tutorial-for-building-a-web-application-with-amazon-s3-lambda-dynamodb-and-api-gateway)
 * [google cloud functions emulator](https://github.com/GoogleCloudPlatform/cloud-functions-emulator)
