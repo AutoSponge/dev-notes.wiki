@@ -1,1 +1,2 @@
 - [ponyfoo](https://github.com/bevacqua/dotfiles)
+- [zshero](https://github.com/filipekiss/zshero) manage dot files
