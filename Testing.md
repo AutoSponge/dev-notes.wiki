@@ -3,6 +3,7 @@
 - [webhint](https://webhint.io/) app testing (axe for a11y)
 - [mkcert](https://github.com/FiloSottile/mkcert) local development certificates (certs)
 - [dumper](https://github.com/zeeshanu/dumper.js) nice logging for objects
+- [puppeteer recorder](https://github.com/checkly/puppeteer-recorder)
 
 # Distributed systems
 * [mininet](https://github.com/mafintosh/mininet)
