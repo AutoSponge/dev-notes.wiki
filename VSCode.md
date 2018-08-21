@@ -1,3 +1,0 @@
-- [subliminal](https://github.com/gaearon/subliminal)
-- [night owl](https://github.com/sdras/night-owl-vscode-theme)
-- [polacode](https://marketplace.visualstudio.com/items?itemName=pnp.polacode) screenshots of code
