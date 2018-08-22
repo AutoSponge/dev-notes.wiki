@@ -1,3 +1,4 @@
+- [workerDOM](https://github.com/ampproject/worker-dom) move DOM manipulation to a web worker.
 - [turbo-net](https://github.com/mafintosh/turbo-net) high speed TCP for node
 - [leakage](https://github.com/andywer/leakage) memory leak tester for node
 * [dbmonster benchmark](https://github.com/krausest/js-framework-benchmark) compares front-end frameworks
