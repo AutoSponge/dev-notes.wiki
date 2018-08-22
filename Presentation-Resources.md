@@ -1,3 +1,4 @@
+- [codemash cfp](http://www.codemash.org/call-speakers/)
 - [more accessible presentations](https://github.com/A11YChi/A11Y-Presentations)
 - [awesome conf practices](https://github.com/kitze/awesome-conference-practices)
 - [papercall list](https://www.papercall.io/events)
