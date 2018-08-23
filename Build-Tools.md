@@ -1,3 +1,4 @@
+* [getops](https://github.com/JorgeBucaran/getopts) cli arg parsing
 * [loadz0r](https://github.com/surma/rollup-plugin-loadz0r) code splitting even in workers
 * [agadoo](https://www.npmjs.com/package/agadoo) confirm ability to tree-shake a module
 * [jsinspect](https://github.com/danielstjules/jsinspect) copy/paste detection
