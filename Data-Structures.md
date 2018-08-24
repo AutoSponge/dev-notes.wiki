@@ -2,6 +2,7 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+* [react state museum](https://github.com/GantMan/ReactStateMuseum)
 * [microstates](https://github.com/microstates/microstates.js) composeable state machines (similar to set-state?)
 * [reclare](https://github.com/reclarejs/reclare) declarative state management (redux inspired)
 * [time travel debugging in redux (from scratch)](https://levelup.gitconnected.com/build-time-travel-debugging-in-redux-from-scratch-665fea8fc6cc)
