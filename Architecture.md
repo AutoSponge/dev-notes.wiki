@@ -78,26 +78,6 @@
 # Chrome extension
 * [ponyfoo weekly](https://github.com/ponyfoo/ponyfooweekly-extension)
 
-# Serverless
-* [functions samples](https://github.com/firebase/functions-samples) firebase functions examples
-* [architect](https://arc.codes/?ref=stackshare) simplified functions management
-* [the power of serverless](https://thepowerofserverless.info/)
-* [aws guide](https://dev.to/connor11528/tutorial-for-building-a-web-application-with-amazon-s3-lambda-dynamodb-and-api-gateway)
-* [google cloud functions emulator](https://github.com/GoogleCloudPlatform/cloud-functions-emulator)
-* [event-gateway](https://github.com/serverless/event-gateway) pub/sub
-* [scotty](https://github.com/stojanovic/scottyjs) deployments to AWS
-* [serverless-stack.com](http://serverless-stack.com/)
-* [headless](https://headlesscms.org/) resources list
-* [stdlib](https://github.com/stdlib/lib) node6 microservices
-* [aweless](https://github.com/wallix/awless) aws cli tool
-* [stdlib](https://github.com/poly/stdlib)
-* [iron-io](https://github.com/iron-io/functions) OS lambda architecture
-* [apex](https://medium.com/apex-serverless/introducing-apex-800824ffaa70#.wayfnz8rs)
-* [leveros](https://github.com/leveros/leveros)
-* [lambci](https://github.com/lambci/lambci)
-* [facebook chatbot on aws](https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/)
-* [twitterbot on aws](https://medium.com/@emckean/create-a-simple-free-text-driven-twitterbot-with-aws-lambda-node-js-b80e26209f5#.zg9y1bywf)
-
 # Physical web
 * [BLE](https://medium.com/@urish/exploring-the-physical-web-without-buying-beacons-efae51e36c2e#.1vr3678uy)
 
