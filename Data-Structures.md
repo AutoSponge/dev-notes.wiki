@@ -55,6 +55,7 @@
 * [mnemonist](https://yomguithereal.github.io/mnemonist) collection of data structures in js
 
 # GraphQL
+* [prisma](https://github.com/prisma/prisma) DB => graphQL API
 * [PostGraphile](https://www.graphile.org/postgraphile/) GraphQL + postgres
 * [GrAMPS standard](https://gramps.js.org/data-source/data-source-overview/)
 * [scaffolding guide](https://medium.com/@tomlagier/scaffolding-a-rock-solid-graphql-api-b651c2a36438)
