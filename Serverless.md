@@ -1,3 +1,4 @@
+* [fos](https://github.com/anywhichway/fos) function-oriented server
 * [functions samples](https://github.com/firebase/functions-samples) firebase functions examples
 * [architect](https://arc.codes/?ref=stackshare) simplified functions management
 * [the power of serverless](https://thepowerofserverless.info/)
