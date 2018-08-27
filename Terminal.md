@@ -3,4 +3,5 @@
 - [ascii charts](https://github.com/kroitor/asciichart)
 - [turbocolor](https://github.com/jorgebucaran/turbocolor)
 - [um](https://github.com/sinclairtarget/um) personalized man pages
-- [terminal-image](https://github.com/sindresorhus/terminal-image) 
+- [terminal-image](https://github.com/sindresorhus/terminal-image)
+- [tldr](https://github.com/tldr-pages/tldr) simplified man pages
