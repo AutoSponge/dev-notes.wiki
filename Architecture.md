@@ -13,6 +13,7 @@
 
 # Minimalist
 - [itty.bitty](https://github.com/alcor/itty-bitty)
+- [hashify.me](https://github.com/hashify/hashify.me)
 
 
 # Authentication
