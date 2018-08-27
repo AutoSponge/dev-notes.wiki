@@ -7,6 +7,7 @@
 - [react-bits](https://github.com/vasanthk/react-bits) tips and tricks
 
 # Libs
+- [boundless](https://github.com/enigma-io/boundless) component library
 - [svg-annotations](https://github.com/susielu/react-annotation) svg sorcery
 - [downshift](https://github.com/paypal/downshift) paypal component lib
 - [describe-component](https://github.com/suchipi/describe-component) test helpers
