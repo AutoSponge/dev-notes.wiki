@@ -1,3 +1,4 @@
+* [realworld example app](https://github.com/sveltejs/realworld)
 * [PWA in preact](https://github.com/feross/bitmidi.com) - bitmidi
 * [front-end case studies](https://github.com/andrew--r/frontend-case-studies)
 * [hacker news pwa clone](https://hnpwa.com/) (similar to todomvc for example app stack)
