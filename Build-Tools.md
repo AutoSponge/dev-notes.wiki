@@ -1,3 +1,5 @@
+* [shimport](https://github.com/Rich-Harris/shimport) Use JavaScript modules in all browsers, including dynamic imports
+* [fastpack](https://github.com/fastpack/fastpack) pack/minify
 * [getops](https://github.com/JorgeBucaran/getopts) cli arg parsing
 * [loadz0r](https://github.com/surma/rollup-plugin-loadz0r) code splitting even in workers
 * [agadoo](https://www.npmjs.com/package/agadoo) confirm ability to tree-shake a module
