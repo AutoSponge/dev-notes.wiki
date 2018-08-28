@@ -1,3 +1,4 @@
+- [extension hot reloader](https://github.com/xpl/crx-hotreload)
 - [webstore upload cli](https://github.com/DrewML/chrome-webstore-upload-cli)
 - [PWA as extension](https://dev.to/samthor/shipping-pwas-as-chrome-extensions-3l5c)
 - [architecture/storage](https://checklyhq.com/blog/2018/08/creating-a-chrome-extension-in-2018-the-good-the-bad-and-the-meh/)
