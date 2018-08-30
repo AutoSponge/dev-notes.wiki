@@ -1,3 +1,4 @@
+- [parcel plugin](https://github.com/kevincharm/parcel-plugin-web-extension)
 - [extension hot reloader](https://github.com/xpl/crx-hotreload)
 - [webstore upload cli](https://github.com/DrewML/chrome-webstore-upload-cli)
 - [PWA as extension](https://dev.to/samthor/shipping-pwas-as-chrome-extensions-3l5c)
