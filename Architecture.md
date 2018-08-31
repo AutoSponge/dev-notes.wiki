@@ -1,3 +1,4 @@
+- [discharge](https://github.com/brandonweiss/discharge) deploy static sites to S3
 - [publii](https://github.com/GetPublii/Publii) desktop cms
 - [zero-tier networks controller UI](https://github.com/key-networks/ztncui)
 - [cms.js](https://github.com/cameroncowden/cms.js) cms static site generator (beaker)
