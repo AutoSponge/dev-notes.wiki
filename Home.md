@@ -5,6 +5,7 @@
 - [packagemap](https://github.com/guybedford/packagemap-polyfill)
 - [unpkg](https://blog.codepen.io/2017/08/11/using-resources-npm-codepen/)
 - SRI?
+- how to disseminate updates?
 could npm be used to host the resources? a cdn?
 
 
