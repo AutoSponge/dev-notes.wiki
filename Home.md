@@ -3,6 +3,8 @@
 - hashify
 - [mdx](https://github.com/mdx-js/mdx)
 - [packagemap](https://github.com/guybedford/packagemap-polyfill)
+- [unpkg](https://blog.codepen.io/2017/08/11/using-resources-npm-codepen/)
+could npm be used to host the resources?
 
 
 investigate kafka, samza and log projections (event source db?)
