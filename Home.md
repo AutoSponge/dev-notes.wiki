@@ -1,3 +1,9 @@
+# hashy
+- itty bitty
+- hashify
+- [mdx](https://github.com/mdx-js/mdx)
+- [packagemap](https://github.com/guybedford/packagemap-polyfill)
+
 
 investigate kafka, samza and log projections (event source db?)
 
