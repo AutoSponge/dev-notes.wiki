@@ -171,6 +171,7 @@
 * [basket.js](https://github.com/addyosmani/basket.js) (store assets in localStorage)
 * [clusterize](http://nexts.github.io/Clusterize.js/) (display large datasets)
 * [page.js](https://github.com/visionmedia/page.js) (routing)
+* [navaid](https://www.npmjs.com/package/navaid) (routing)
 * [layzr](https://github.com/callmecavs/layzr.js) (scrset img loading)
 * [dom-handler](https://github.com/WebReflection/dom-handler) (event bus)
 * [collections](http://www.collectionsjs.com/)
