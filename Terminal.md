@@ -6,3 +6,4 @@
 - [terminal-image](https://github.com/sindresorhus/terminal-image)
 - [tldr](https://github.com/tldr-pages/tldr) simplified man pages
 - [kleur](https://github.com/lukeed/kleur) fast terminal color lib
+- [bat](https://github.com/sharkdp/bat) replacement for `cat`
