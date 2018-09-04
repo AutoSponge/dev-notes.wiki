@@ -6,6 +6,7 @@
 - [unpkg](https://blog.codepen.io/2017/08/11/using-resources-npm-codepen/)
 - SRI?
 - how to disseminate updates?
+- [fast md parser](https://dev.to/adhocore/4-years-ago-i-challenged-myself-to-write-smallest-and-fastest-markdown-parser-4i0)
 could npm be used to host the resources? a cdn?
 
 
