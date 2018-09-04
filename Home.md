@@ -7,7 +7,8 @@
 - SRI?
 - how to disseminate updates?
 - [marked](https://github.com/markedjs/marked), [snarkdown](https://github.com/developit/snarkdown)
-could npm be used to host the resources? a cdn?
+- [remark](https://remark.js.org/) plugin approach (for authoring/rendering).
+- could npm be used to host the resources? a cdn?
 
 
 investigate kafka, samza and log projections (event source db?)
