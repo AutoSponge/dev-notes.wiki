@@ -2,6 +2,7 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+* [dotparser](https://github.com/anvaka/dotparser) graph viz parser
 * [value-sort](https://github.com/mafintosh/value-sort) Fast and iterable data structure for sorting bounded values
 * [doxl](https://github.com/anywhichway/doxl) query JS objects
 * [react state museum](https://github.com/GantMan/ReactStateMuseum)
