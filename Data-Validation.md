@@ -1,3 +1,4 @@
+* [schema-typed](https://github.com/rsuite/schema-typed)
 * [promised-hooks](https://github.com/sebelga/promised-hooks#readme) AOP for apis
 * [ow](https://github.com/sindresorhus/ow) function argument validation
 * [superstruct](https://github.com/ianstormtaylor/superstruct)
