@@ -1,3 +1,4 @@
+- [design system resources list](https://github.com/dbanksdesign/Design-Systems-Resources)
 - [emoji cursor](https://www.emojicursor.app/)
 - [grid by example](https://gridbyexample.com/)
 - [evergreen](https://github.com/segmentio/evergreen) react ui framework (by segment)
