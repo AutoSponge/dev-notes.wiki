@@ -1,3 +1,4 @@
+- [style dictionary](https://github.com/amzn/style-dictionary)
 - [design system resources list](https://github.com/dbanksdesign/Design-Systems-Resources)
 - [emoji cursor](https://www.emojicursor.app/)
 - [grid by example](https://gridbyexample.com/)
