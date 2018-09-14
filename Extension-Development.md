@@ -1,3 +1,4 @@
+- [chrome webstore uploader](https://github.com/DrewML/chrome-webstore-upload)
 - [parcel plugin](https://github.com/kevincharm/parcel-plugin-web-extension)
 - [extension hot reloader](https://github.com/xpl/crx-hotreload)
 - [webstore upload cli](https://github.com/DrewML/chrome-webstore-upload-cli)
