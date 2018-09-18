@@ -1,3 +1,4 @@
+* [ice-box](https://github.com/noffle/ice-box) immutable build artifacts from piping folders of files
 * [lyo](https://github.com/bokub/lyo) browser-compatible node/npm packages
 * [microsoft's build tools](https://github.com/Microsoft/web-build-tools)
 * [shimport](https://github.com/Rich-Harris/shimport) Use JavaScript modules in all browsers, including dynamic imports
