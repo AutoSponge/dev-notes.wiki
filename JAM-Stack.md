@@ -70,6 +70,7 @@ jspm
 
 # State
 - [strapi](https://strapi.io/) node-based CMS
+- [vapid](https://github.com/vapid/vapid) CMS simplified
 
 # Routing
 * [gibon](https://github.com/tunnckoCore/gibon)
