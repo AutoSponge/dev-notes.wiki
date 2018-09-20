@@ -1,3 +1,4 @@
+- [blessed](http://blessedjs.org/) a high level terminal interface API for node.js
 - [svg-term](https://github.com/marionebl/svg-term-cli)
 - [ink](https://github.com/vadimdemedes/ink)
 - [ascii charts](https://github.com/kroitor/asciichart)
