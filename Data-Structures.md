@@ -2,6 +2,8 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+
+* [pure-store](https://github.com/gunn/pure-store) immutable store (compare to redux)
 * [sqorn](https://github.com/lusakasa/sqorn) js lib for creating SQL queries.
 * [dotparser](https://github.com/anvaka/dotparser) graph viz parser
 * [value-sort](https://github.com/mafintosh/value-sort) Fast and iterable data structure for sorting bounded values
