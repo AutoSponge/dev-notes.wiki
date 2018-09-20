@@ -2,6 +2,7 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+* [sqorn](https://github.com/lusakasa/sqorn) js lib for creating SQL queries.
 * [dotparser](https://github.com/anvaka/dotparser) graph viz parser
 * [value-sort](https://github.com/mafintosh/value-sort) Fast and iterable data structure for sorting bounded values
 * [doxl](https://github.com/anywhichway/doxl) query JS objects
