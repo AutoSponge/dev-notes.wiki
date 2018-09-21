@@ -52,6 +52,7 @@
 * [big list of naughty strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [tressa](https://github.com/WebReflection/tressa) tiny test framework
 * [vanilla code coverage](https://github.com/WebReflection/vanilla-code-coverage) coverage for tressa
+* [c8](https://github.com/bcoe/c8) native node/v8 coverage (compatible with istanbul/nyc)
 * [testcafe](https://github.com/DevExpress/testcafe) e2e/browser testing
 * [css-selector-test](https://github.com/rodneyrehm/css-selector-test) unit tests for css
 * [stonemason](https://www.npmjs.com/package/stonemason) microservice stubs
