@@ -1,3 +1,4 @@
+- [shell basics](https://dev.to/ahmedmusallam/bash-from-scratch-learn-enough-bash-to-write-your-own-scripts-189f)
 - [blessed](http://blessedjs.org/) a high level terminal interface API for node.js
 - [svg-term](https://github.com/marionebl/svg-term-cli)
 - [ink](https://github.com/vadimdemedes/ink)
