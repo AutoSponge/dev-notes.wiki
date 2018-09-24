@@ -1,3 +1,4 @@
+- [idlize](https://github.com/GoogleChromeLabs/idlize) idle until urgent pattern
 - [garie](https://github.com/boyney123/garie) OSS web performance monitoring
 - [v8 tooling benchmark](https://github.com/v8/web-tooling-benchmark)
 - [progressive tooling](https://github.com/GoogleChromeLabs/progressive-tooling) collection of tools
