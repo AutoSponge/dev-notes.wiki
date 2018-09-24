@@ -1,3 +1,4 @@
+- [CSS indexes](https://drafts.csswg.org/indexes/) specifications for all CSS properties
 - [colorbox](https://www.colorbox.io/)
 - [style dictionary](https://github.com/amzn/style-dictionary)
 - [design system resources list](https://github.com/dbanksdesign/Design-Systems-Resources)
