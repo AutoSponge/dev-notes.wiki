@@ -38,6 +38,7 @@
 * [bankai](https://github.com/yoshuawuyts/bankai) browserify wrapper
 
 # Static Builders
+* [11ty](https://github.com/11ty/eleventy/)
 * [gatsby](https://www.gatsbyjs.org/) react static site builder
 * [react-static](https://github.com/nozzle/react-static)
 * [spike](https://github.com/static-dev/spike) webpack-based
