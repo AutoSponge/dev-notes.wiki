@@ -1,3 +1,4 @@
+- [syntax highlighting](https://github.com/ericwbailey/a11y-syntax-highlighting)
 - [designing for color blind users](https://www.secretstache.com/blog/designing-for-color-blind-users/)
 - [braille neue](http://brailleneue.com/) combined typeface with braille
 - [colorable](https://colorable.jxnblk.com/) manipulate color
