@@ -1,3 +1,4 @@
+- [blink-diff](https://github.com/yahoo/blink-diff) image comparison
 - [looks same](https://github.com/gemini-testing/looks-same) image comparison
 - [resemble](https://github.com/HuddleEng/Resemble.js) image analysis
 - [image segementation](https://github.com/AKSHAYUBHAT/ImageSegmentation)
