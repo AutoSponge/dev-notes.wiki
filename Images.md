@@ -1,3 +1,4 @@
+- [resemble](https://github.com/HuddleEng/Resemble.js) image analysis
 - [image segementation](https://github.com/AKSHAYUBHAT/ImageSegmentation)
 - [dom-to-image](https://github.com/tsayen/dom-to-image) create img from dom node using canvas
 - [lazysizes](https://github.com/aFarkas/lazysizes)
