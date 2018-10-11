@@ -25,6 +25,7 @@ convert [crooked](https://github.com/jbtronics/CrookedStyleSheets) to node and a
 
 # Modules
 - [import](https://github.com/WebReflection/import.js) dynamic import polyfill
+- [zet](https://github.com/terkelg/zet) extends Set for union, intersection, and diff methods
 
 # Frameworks
 - [guide to frameworks](https://javascriptreport.com/the-ultimate-guide-to-javascript-frameworks/)
