@@ -1,3 +1,4 @@
+- [looks same](https://github.com/gemini-testing/looks-same) image comparison
 - [resemble](https://github.com/HuddleEng/Resemble.js) image analysis
 - [image segementation](https://github.com/AKSHAYUBHAT/ImageSegmentation)
 - [dom-to-image](https://github.com/tsayen/dom-to-image) create img from dom node using canvas
