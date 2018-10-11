@@ -1,5 +1,6 @@
 # Tools
 - [rete](https://github.com/retejs/rete) flow-based programming (visual programming)
+- [coding with chrome](https://github.com/google/coding-with-chrome)
 
 # Git
 * [git training utils](https://github.com/github/training-utils)
