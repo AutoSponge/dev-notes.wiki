@@ -7,6 +7,7 @@
 * [picodom](https://github.com/picodom/picodom)/[ultradom](https://github.com/jorgebucaran/ultradom) lightweight renderer (h/hyperscript)
 
 # Diffing
+* [domdiff](https://github.com/WebReflection/domdiff)
 * [dom-splicer](https://github.com/WebReflection/dom-splicer)
 * [dominion](https://github.com/Gozala/dominion) off-thread 
 * [asm-dom](https://github.com/mbasso/asm-dom) vdom impl based on wasm/asm
