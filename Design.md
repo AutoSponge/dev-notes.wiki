@@ -1,3 +1,4 @@
+- [GrapesJS](https://github.com/artf/grapesjs) visual template builder
 - [CSS indexes](https://drafts.csswg.org/indexes/) specifications for all CSS properties
 - [colorbox](https://www.colorbox.io/)
 - [style dictionary](https://github.com/amzn/style-dictionary)
