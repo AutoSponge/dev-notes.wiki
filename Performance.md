@@ -1,3 +1,4 @@
+- [perfume](https://github.com/Zizzamia/perfume.js) measure First (Contentful) Paint, Time to Interactive and First Input Delay
 - [idlize](https://github.com/GoogleChromeLabs/idlize) idle until urgent pattern
 - [idle-until-urgent](https://github.com/TehShrike/idle-until-urgent)
 - [garie](https://github.com/boyney123/garie) OSS web performance monitoring
