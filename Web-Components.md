@@ -1,3 +1,4 @@
+- [preact-custom-element](https://github.com/bspaulding/preact-custom-element) 
 - [hybrids js](https://github.com/hybridsjs/hybrids) UI library for creating Web Components with simple and functional API
 - [custom element boilerplate](https://github.com/github/custom-element-boilerplate)
 - [custom elements framework compat](https://custom-elements-everywhere.com/) 
