@@ -1,3 +1,4 @@
+- [aria-query](https://github.com/A11yance/aria-query) 
 - [autocomplete](https://github.com/alphagov/accessible-autocomplete)
 - [syntax highlighting](https://github.com/ericwbailey/a11y-syntax-highlighting)
 - [designing for color blind users](https://www.secretstache.com/blog/designing-for-color-blind-users/)
