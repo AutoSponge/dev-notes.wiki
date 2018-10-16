@@ -3,6 +3,7 @@
 
 # new
 
+* [rosmaro](https://github.com/lukaszmakuch/rosmaro) visual and functional approach to state machines
 * [pure-store](https://github.com/gunn/pure-store) immutable store (compare to redux)
 * [sqorn](https://github.com/lusakasa/sqorn) js lib for creating SQL queries.
 * [dotparser](https://github.com/anvaka/dotparser) graph viz parser
