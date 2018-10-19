@@ -22,6 +22,7 @@
 * [redux codesplitting](http://nicolasgallagher.com/redux-modules-and-code-splitting/) redux reducer registry
 * [dset](https://github.com/lukeed/dset) deep set
 * [dlv](https://github.com/developit/dlv) deep get
+* [mb](https://github.com/burakcan/mb) deep get
 * [nanopage](https://github.com/jondashkyle/nanopage) flat content structure for spas
 * [raganwald on statemachines](http://raganwald.com/2018/03/03/reflections.html)
 * [immer](https://github.com/mweststrate/immer) immutable state
