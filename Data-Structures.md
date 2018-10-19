@@ -19,6 +19,7 @@
 * [proppy](https://github.com/fahad19/proppy) composed props for components
 
 # needs category
+* [rdflib](https://github.com/linkeddata/rdflib.js) read/write rdf sparql n3
 * [redux codesplitting](http://nicolasgallagher.com/redux-modules-and-code-splitting/) redux reducer registry
 * [dset](https://github.com/lukeed/dset) deep set
 * [dlv](https://github.com/developit/dlv) deep get
