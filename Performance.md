@@ -1,3 +1,4 @@
+- [razzle](https://github.com/jaredpalmer/razzle) SSR and hot module replacement (multi-framework)
 - [perfume](https://github.com/Zizzamia/perfume.js) measure First (Contentful) Paint, Time to Interactive and First Input Delay
 - [idlize](https://github.com/GoogleChromeLabs/idlize) idle until urgent pattern
 - [idle-until-urgent](https://github.com/TehShrike/idle-until-urgent)
