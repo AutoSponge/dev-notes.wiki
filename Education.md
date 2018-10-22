@@ -24,6 +24,7 @@
 * [iroh](https://github.com/maierfelix/Iroh)
 
 # Interviewing
+* [33 js concepts](https://github.com/leonardomso/33-js-concepts)
 * [toptal javascript guide](https://www.toptal.com/javascript#hiring-guide)
 * [awesome questions](https://github.com/MaximAbramchuck/awesome-interview-questions)
 * [interview this](https://github.com/ChiperSoft/InterviewThis) questions for employer
