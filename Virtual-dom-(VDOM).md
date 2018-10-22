@@ -1,3 +1,5 @@
+- [omi](https://github.com/Tencent/omi) small JSX framework
+
 # Virtual document
 * [superfine](https://github.com/jorgebucaran/superfine)
 * [undom](https://github.com/developit/undom) minimalist
