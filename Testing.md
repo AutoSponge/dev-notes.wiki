@@ -1,3 +1,4 @@
+- [riteway](https://github.com/ericelliott/riteway) addon for tape
 - [previs](https://github.com/PaulRosset/previs) local Travis CI
 - [ava fast check](https://github.com/dubzzz/ava-fast-check)
 - [test serviceworkers](https://github.com/GoogleChromeLabs/puppeteer-examples/blob/master/verify_sw_caching.js)
