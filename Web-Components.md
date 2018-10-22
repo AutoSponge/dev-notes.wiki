@@ -1,3 +1,4 @@
+- [registry polyfill](https://github.com/WebReflection/built-in-element)
 - [parsed-element-callback](https://github.com/WebReflection/html-parsed-element)
 - [preact-custom-element](https://github.com/bspaulding/preact-custom-element) 
 - [hybrids js](https://github.com/hybridsjs/hybrids) UI library for creating Web Components with simple and functional API
