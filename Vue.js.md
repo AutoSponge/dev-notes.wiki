@@ -1,3 +1,6 @@
 - [component style guide](https://github.com/pablohpsilva/vuejs-component-style-guide)
 - [using directives](https://css-tricks.com/power-custom-directives-vue/)
-* [weex ui](https://alibaba.github.io/weex-ui/#/) ui kit from alibaba
+- [weex ui](https://alibaba.github.io/weex-ui/#/) ui kit from alibaba
+- https://github.com/vuegg/vuegg create mockups
+- https://vueds.com/ create design systems
+- [veusax](https://lusaxweb.github.io/vuesax/components/) component library
