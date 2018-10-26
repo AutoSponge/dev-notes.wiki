@@ -1,3 +1,0 @@
-- https://github.com/vuegg/vuegg create mockups
-- https://vueds.com/ create design systems
-- [veusax](https://lusaxweb.github.io/vuesax/components/) component library
