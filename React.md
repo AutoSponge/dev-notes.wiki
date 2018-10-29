@@ -10,7 +10,7 @@
 - [react-bits](https://github.com/vasanthk/react-bits) tips and tricks
 
 # Libs
-- [the platform](https://github.com/palmerhq/the-platform) web APIs turned into React components
+- [the platform](https://github.com/palmerhq/the-platform) web APIs turned into React components (hooks and suspense)
 - [reach-ui](https://github.com/reach/reach-ui) accessible foundation for design systems/apps
 - [boundless](https://github.com/enigma-io/boundless) component library
 - [svg-annotations](https://github.com/susielu/react-annotation) svg sorcery
