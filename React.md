@@ -1,3 +1,4 @@
+- [stateful-functions](https://github.com/rektide/stateful-functions) react hooks without react
 - [loadable components](https://github.com/smooth-code/loadable-components) code splitting components
 - [jest-axe](https://github.com/nickcolley/jest-axe)
 - [unstated](https://github.com/jamiebuilds/unstated) state management
