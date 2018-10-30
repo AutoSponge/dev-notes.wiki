@@ -1,3 +1,4 @@
+- [haunted](https://github.com/matthewp/haunted) react hooks api for web components
 - [registry polyfill](https://github.com/WebReflection/built-in-element)
 - [parsed-element-callback](https://github.com/WebReflection/html-parsed-element)
 - [preact-custom-element](https://github.com/bspaulding/preact-custom-element) 
