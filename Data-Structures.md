@@ -3,6 +3,7 @@
 
 # new
 
+* [automerge](https://github.com/automerge/automerge) A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
 * [rxdb](https://github.com/pubkey/rxdb) A realtime Database
 * [rosmaro](https://github.com/lukaszmakuch/rosmaro) visual and functional approach to state machines
 * [pure-store](https://github.com/gunn/pure-store) immutable store (compare to redux)
