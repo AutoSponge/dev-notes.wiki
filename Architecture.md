@@ -203,6 +203,7 @@
 * [node-data](https://github.com/ratneshsinghparihar/Node-Data)
 
 # Messaging
+* [bozz](https://github.com/weview-app/bozz) communication between micro-services with amqp and redis
 * [servicebus](https://github.com/mateodelnorte/servicebus)
 
 # Tools
