@@ -1,3 +1,4 @@
+- [glorious demo](https://github.com/glorious-codes/glorious-demo) simulated demo
 - [a11y syntax highlighting](https://github.com/ericwbailey/a11y-syntax-highlighting)
 - [big](https://github.com/tmcw/big) auto-scale text for presentation slides
 - [codemash cfp](http://www.codemash.org/call-speakers/)
