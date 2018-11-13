@@ -1,3 +1,4 @@
+- [squoosh](https://github.com/GoogleChromeLabs/squoosh) compress images in browser
 - [blink-diff](https://github.com/yahoo/blink-diff) image comparison
 - [looks same](https://github.com/gemini-testing/looks-same) image comparison
 - [resemble](https://github.com/HuddleEng/Resemble.js) image analysis
