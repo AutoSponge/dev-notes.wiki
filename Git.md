@@ -1,3 +1,4 @@
+- [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) pure js git implementation
 - [gatekeeper](https://github.com/prose/gatekeeper) server-side proxy for github integration
 - [awesome actions](https://github.com/sdras/awesome-actions) github actions
 - [git-bug](https://github.com/MichaelMure/git-bug) distributed bug tracking
