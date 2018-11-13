@@ -1,3 +1,4 @@
+- [rawact](https://github.com/sokra/rawact) compile react into native (eliminate React runtime)
 - [retoggle](https://retoggle.debuggable.io/) React hooks for manipulating components
 - [stateful-functions](https://github.com/rektide/stateful-functions) react hooks without react
 - [loadable components](https://github.com/smooth-code/loadable-components) code splitting components
