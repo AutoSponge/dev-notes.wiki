@@ -1,3 +1,4 @@
+- [inclusive design for accessible presentations](https://www.smashingmagazine.com/2018/11/inclusive-design-accessible-presentations/)
 - [pennywise](https://github.com/kamranahmedse/pennywise) float media/webpages on top of all windows
 - [glorious demo](https://github.com/glorious-codes/glorious-demo) simulated demo
 - [a11y syntax highlighting](https://github.com/ericwbailey/a11y-syntax-highlighting)
