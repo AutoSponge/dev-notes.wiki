@@ -1,3 +1,4 @@
+- [netlify-airtable short urls](https://github.com/kentcdodds/airtable-netlify-short-urls)
 - [redbird](https://github.com/OptimalBits/redbird) reverse proxy in js
 - [carlo](https://github.com/GoogleChromeLabs/carlo) Web rendering surface for Node applications
 - [discharge](https://github.com/brandonweiss/discharge) deploy static sites to S3
