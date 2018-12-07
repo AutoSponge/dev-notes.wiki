@@ -53,6 +53,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [futil-js](https://github.com/smartprocure/futil-js) functional utilities
 * [bambi](https://github.com/beardedtim/bambi) functional toolbelt
 * [list](https://github.com/funkia/list)
 * [crocks](https://github.com/evilsoft/crocks) algebraic data types
