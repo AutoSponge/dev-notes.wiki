@@ -2,6 +2,7 @@
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 # new
+* [Range](https://github.com/WebReflection/class-range)
 * [swarm db](https://github.com/gritzko/swarm) RON, CRDT, JSON replicated data
 * [automerge](https://github.com/automerge/automerge) A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
 * [rxdb](https://github.com/pubkey/rxdb) A realtime Database
