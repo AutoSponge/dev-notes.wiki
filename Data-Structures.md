@@ -1,5 +1,6 @@
 # Learning
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
+* [todo mvc state machine](https://codesandbox.io/s/33wr94qv1)
 
 # new
 * [Range](https://github.com/WebReflection/class-range)
