@@ -18,3 +18,6 @@
 
 # Techniques
 * [css-locks](https://fvsch.com/code/css-locks/)
+
+# What not to do
+* [lessons from gutenberg](http://adrianroselli.com/2018/12/lessons-from-gutenberg.html)
