@@ -12,6 +12,7 @@
 - [react-bits](https://github.com/vasanthk/react-bits) tips and tricks
 
 # Libs
+- [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) build form from schema
 - [the platform](https://github.com/palmerhq/the-platform) web APIs turned into React components (hooks and suspense)
 - [reach-ui](https://github.com/reach/reach-ui) accessible foundation for design systems/apps
 - [boundless](https://github.com/enigma-io/boundless) component library
