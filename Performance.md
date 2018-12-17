@@ -1,3 +1,4 @@
+- [catapult](https://github.com/catapult-project/catapult)
 - [worker-dom](https://github.com/ampproject/worker-dom) DOM api in a web-worker
 - [razzle](https://github.com/jaredpalmer/razzle) SSR and hot module replacement (multi-framework)
 - [perfume](https://github.com/Zizzamia/perfume.js) measure First (Contentful) Paint, Time to Interactive and First Input Delay
