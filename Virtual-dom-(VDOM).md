@@ -1,5 +1,6 @@
 - [omi](https://github.com/Tencent/omi) small JSX framework
 - [cssauron](https://github.com/chrisdickinson/cssauron) css selectors for nested object structure (vdom)
+- [htmlparser2](https://github.com/fb55/htmlparser2)
 
 # Virtual document
 * [superfine](https://github.com/jorgebucaran/superfine)
