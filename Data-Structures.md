@@ -3,6 +3,7 @@
 * [todo mvc state machine](https://codesandbox.io/s/33wr94qv1)
 
 # new
+* [cssauron](https://github.com/chrisdickinson/cssauron) css selectors for nested object structure (vdom)
 * [Range](https://github.com/WebReflection/class-range)
 * [swarm db](https://github.com/gritzko/swarm) RON, CRDT, JSON replicated data
 * [automerge](https://github.com/automerge/automerge) A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
