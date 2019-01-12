@@ -1,3 +1,4 @@
+- [afterFrame](https://github.com/andrewiggins/afterframe) run a function after browser renders raf
 - [catapult](https://github.com/catapult-project/catapult)
 - [worker-dom](https://github.com/ampproject/worker-dom) DOM api in a web-worker
 - [razzle](https://github.com/jaredpalmer/razzle) SSR and hot module replacement (multi-framework)
