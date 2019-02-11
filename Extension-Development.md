@@ -1,3 +1,4 @@
+- [webextension-polyfill](https://github.com/mozilla/webextension-polyfill)
 - [chrome extension hotreload](https://github.com/xpl/crx-hotreload)
 - [chrome webstore uploader](https://github.com/DrewML/chrome-webstore-upload)
 - [parcel plugin](https://github.com/kevincharm/parcel-plugin-web-extension)
