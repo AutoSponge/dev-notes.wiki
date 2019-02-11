@@ -3,8 +3,8 @@
 - https://github.com/jermolene/tiddlywiki5
 
 # hashy
-- itty bitty
-- hashify
+- [itty bitty](https://github.com/alcor/itty-bitty)
+- [hashify](https://github.com/hashify/hashify.me)
 - [mdx](https://github.com/mdx-js/mdx)
 - [packagemap](https://github.com/guybedford/packagemap-polyfill)
 - [unpkg](https://blog.codepen.io/2017/08/11/using-resources-npm-codepen/)
