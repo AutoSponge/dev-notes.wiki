@@ -1,3 +1,7 @@
+# note taking
+- https://github.com/zadam/trilium
+- https://github.com/jermolene/tiddlywiki5
+
 # hashy
 - itty bitty
 - hashify
