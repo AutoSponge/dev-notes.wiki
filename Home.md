@@ -69,6 +69,7 @@ convert [crooked](https://github.com/jbtronics/CrookedStyleSheets) to node and a
 * [vomit](https://github.com/bredele/vomit)
 
 # Needs Category
+* [workbox](https://github.com/googlechrome/workbox) JavaScript libraries for Progressive Web Apps
 * 📓 [go-live checklist](https://github.com/spatie/checklist-going-live)
 * [hyperscript for inferno](https://github.com/terinjokes/inferno-hyperscript)
 * [setup developer mac](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
