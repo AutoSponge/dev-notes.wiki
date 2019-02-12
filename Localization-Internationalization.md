@@ -1,3 +1,4 @@
+* [PPP](https://github.com/rwieruch/purchasing-power-parity) Make your products affordable for everyone around the world
 * [js-lingui](https://github.com/lingui/js-lingui) i18n with React macro
 * [franc](https://github.com/wooorm/franc) language detection
 * [language-list](https://github.com/umpirsky/language-list)
