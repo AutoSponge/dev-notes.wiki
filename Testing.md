@@ -1,3 +1,4 @@
+- [browslerless](https://github.com/joelgriffith/browserless) Chrome as a service in docker
 - [puppeteer-cluster](https://github.com/thomasdondorf/puppeteer-cluster)
 - [riteway](https://github.com/ericelliott/riteway) addon for tape
 - [previs](https://github.com/PaulRosset/previs) local Travis CI
