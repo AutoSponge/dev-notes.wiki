@@ -1,4 +1,4 @@
-- [chromatic](https://blog.hichroma.com/introducing-chromatic-ui-testing-for-react-c5cc01a79aaa) qa components
+- [chromatic](https://www.chromaticqa.com/) qa components
 - [react-bus](https://github.com/goto-bus-stop/react-bus)
 - [rawact](https://github.com/sokra/rawact) compile react into native (eliminate React runtime)
 - [retoggle](https://retoggle.debuggable.io/) React hooks for manipulating components
