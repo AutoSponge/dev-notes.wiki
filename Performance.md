@@ -1,3 +1,4 @@
+- [puppeteer-performance](https://automationrhapsody.com/performance-testing-in-the-browser/)
 - [rendering on the web](https://developers.google.com/web/updates/2019/02/rendering-on-the-web) - strategies for rendering and their pro/cons
 - [afterFrame](https://github.com/andrewiggins/afterframe) run a function after browser renders raf
 - [catapult](https://github.com/catapult-project/catapult)
