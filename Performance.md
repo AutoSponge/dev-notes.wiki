@@ -1,5 +1,6 @@
 - [puppeteer-performance](https://automationrhapsody.com/performance-testing-in-the-browser/)
   - [another](https://marmelab.com/blog/2018/07/18/accessibility-performance-testing-puppeteer.html)
+  - [another](https://michaljanaszek.com/blog/test-website-performance-with-puppeteer#customPageMetrics)
 - [rendering on the web](https://developers.google.com/web/updates/2019/02/rendering-on-the-web) - strategies for rendering and their pro/cons
 - [afterFrame](https://github.com/andrewiggins/afterframe) run a function after browser renders raf
 - [catapult](https://github.com/catapult-project/catapult)
