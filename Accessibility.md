@@ -1,3 +1,4 @@
+- [pitfalls of high contrast mode](https://www.scottohara.me/blog/2019/02/12/high-contrast-aria-and-images.html)
 - [cupper hugo theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
 - [tabbable](https://github.com/davidtheclark/tabbable)
 - [togglific](https://medium.com/@svinkle/introducing-togglific-1d824708ecc1) toggle animations
