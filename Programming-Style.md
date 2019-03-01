@@ -6,6 +6,7 @@
 * [z](https://z-pattern-matching.github.io/) pattern matching lib (similar to where-filter)
 
 # Async
+* [backoff and retry promises](https://philbooth.me/blog/back-off-and-retry-using-javascript-arrays-and-promises)
 * [awaity](https://github.com/asfktz/Awaity.js)
 * [greenlet](https://github.com/developit/greenlet) move async fn to a worker
 * [CAF](https://github.com/getify/CAF) cancellable async functions (AbortController, cancelable, cancellable, abortable, fetch, signal, token)
