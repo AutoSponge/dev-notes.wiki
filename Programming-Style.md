@@ -33,6 +33,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [flowage](https://github.com/mtrunkat/flowage) Easy transformations and filtering for NodeJS object streams.
 * [mhysa](https://github.com/Wenzil/Mhysa) dep-free stream utilities
 * [msgpack-streams](https://github.com/dominictarr/msgpack-stream)
 * [callbag-html](https://github.com/Risto-Stevcev/callbag-html)
