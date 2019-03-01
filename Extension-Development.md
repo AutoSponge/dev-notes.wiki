@@ -1,3 +1,4 @@
+- [puppeteer screenshot tool](https://github.com/sindresorhus/capture-website)
 - [webextension-polyfill](https://github.com/mozilla/webextension-polyfill)
 - [chrome extension hotreload](https://github.com/xpl/crx-hotreload)
 - [chrome webstore uploader](https://github.com/DrewML/chrome-webstore-upload)
