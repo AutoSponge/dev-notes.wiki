@@ -1,3 +1,4 @@
+- [puppeteer as dev server](https://ericbidelman.com/posts/2019/02/pptrstagingserver)
 - [ndb](https://github.com/GoogleChromeLabs/ndb) node debugger (chrome)
 - [pretty ms](https://github.com/sindresorhus/pretty-ms)
 - [signale](https://github.com/klauscfhq/signale) console logging
