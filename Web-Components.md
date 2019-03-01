@@ -1,3 +1,4 @@
+- [constructable stylesheets](https://developers.google.com/web/updates/2019/02/constructable-stylesheets) good for themes
 - [haunted](https://github.com/matthewp/haunted) react hooks api for web components
 - [registry polyfill](https://github.com/WebReflection/built-in-element)
 - [parsed-element-callback](https://github.com/WebReflection/html-parsed-element)
