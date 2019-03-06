@@ -19,6 +19,9 @@
 - [front-end perf checklist 2018](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/)
 - [node-clinic](https://www.nearform.com/blog/introducing-node-clinic-a-performance-toolkit-for-node-js-developers/)
 
+# Testing tools
+- [k6](https://github.com/loadimpact/k6)
+
 # Transpiler optimizations
 - [faster.js](https://github.com/vzhou842/faster.js) babel optimizations
 
