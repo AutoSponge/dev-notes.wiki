@@ -1,3 +1,4 @@
+-[puppeteer-extra](https://github.com/berstend/puppeteer-extra) plugins for puppeteer
 - [smoke](https://github.com/sinedied/smoke/) file-based mock server with recording capabilities
 - [puppeteer-loadtest](https://www.npmjs.com/package/puppeteer-loadtest)
 - [browslerless](https://github.com/joelgriffith/browserless) Chrome as a service in docker
