@@ -1,3 +1,4 @@
+- [chrome launcher](https://github.com/GoogleChrome/chrome-launcher)
 - [puppeteer screenshot tool](https://github.com/sindresorhus/capture-website)
 - [webextension-polyfill](https://github.com/mozilla/webextension-polyfill)
 - [chrome extension hotreload](https://github.com/xpl/crx-hotreload)
