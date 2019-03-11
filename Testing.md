@@ -1,3 +1,4 @@
+- [awesome puppeteer](https://github.com/transitive-bullshit/awesome-puppeteer)
 - [docker puppeteer](https://github.com/buildkite/docker-puppeteer)
 - [puppeteer-extra](https://github.com/berstend/puppeteer-extra) plugins for puppeteer
 - [smoke](https://github.com/sinedied/smoke/) file-based mock server with recording capabilities
