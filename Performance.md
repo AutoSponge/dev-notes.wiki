@@ -1,3 +1,4 @@
+- [uuid](https://gist.github.com/jed/982883)
 - [puppeteer-performance](https://automationrhapsody.com/performance-testing-in-the-browser/)
   - [another](https://marmelab.com/blog/2018/07/18/accessibility-performance-testing-puppeteer.html)
   - [another](https://michaljanaszek.com/blog/test-website-performance-with-puppeteer#customPageMetrics)
