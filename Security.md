@@ -1,3 +1,4 @@
+- [secret audit](https://secretaudit.com/)
 - [test extensions](https://thehackerblog.com/tarnish/#)
 - [bXSS](https://github.com/LewisArdern/bXSS) detect blind xss vulnerabilities
 - [vuln-regex-detector](https://github.com/davisjam/vuln-regex-detector) detect vulnerable regexp
