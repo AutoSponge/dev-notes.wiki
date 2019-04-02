@@ -1,3 +1,4 @@
+- [accessible name calculation](https://github.com/WhatSock/w3c-alternative-text-computation)
 - [accessibility insights](https://github.com/Microsoft/accessibility-insights-web) auto+guided tests
 - [pitfalls of high contrast mode](https://www.scottohara.me/blog/2019/02/12/high-contrast-aria-and-images.html)
 - [cupper hugo theme](https://github.com/zwbetz-gh/cupper-hugo-theme)
