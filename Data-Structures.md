@@ -1,3 +1,5 @@
+- [dat-shopping-list](https://github.com/jimpick/dat-shopping-list) example pwa using dat
+
 # Learning
 * [algorithms](https://github.com/trekhleb/javascript-algorithms)
 * [todo mvc state machine](https://codesandbox.io/s/33wr94qv1)
