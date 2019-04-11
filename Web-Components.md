@@ -1,3 +1,4 @@
+- [a11y disclosure example](https://andy-bell.design/wrote/a-progressive-disclosure-component/)
 - [mdn examples](https://github.com/mdn/web-components-examples)
 - [design systems with web components](https://blog.ionicframework.com/build-your-next-design-system-with-web-components/)
     - [morningstar system](http://designsystem.morningstar.com/)
