@@ -1,2 +1,3 @@
 - [state machine cat](https://github.com/sverweij/state-machine-cat) draw state charts
 - [state-viz](https://github.com/statecharts/xstate-viz)
+- [rosmaro](https://rosmaro.js.org/) simple state machines with visualizer
