@@ -1,3 +1,5 @@
+- [resource list](https://marcysutton.com/web-accessibility-resources)
+- [resource list #2](https://a11y-style-guide.com/style-guide/section-resources.html)
 - [style form controls](https://scottaohara.github.io/a11y_styled_form_controls/) Scott O'hara
 - [accessible name calculation](https://github.com/WhatSock/w3c-alternative-text-computation)
 - [accessibility insights](https://github.com/Microsoft/accessibility-insights-web) auto+guided tests
