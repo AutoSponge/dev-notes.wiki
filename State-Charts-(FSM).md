@@ -1,3 +1,7 @@
 - [state machine cat](https://github.com/sverweij/state-machine-cat) draw state charts
 - [state-viz](https://github.com/statecharts/xstate-viz)
 - [rosmaro](https://rosmaro.js.org/) simple state machines with visualizer
+- [📹intro to xstate](https://www.youtube.com/watch?v=73Ch_EL4YVc)
+- [📹xstate and gatsby](https://www.youtube.com/watch?v=czi24DqUfSA&list=PLz8Iz-Fnk_eTpvd49Sa77NiF8Uqq5Iykx&index=2&t=175s)
+- [gatsby using xstate](https://github.com/gatsbyjs/gatsby/pull/11897)
+    - 
