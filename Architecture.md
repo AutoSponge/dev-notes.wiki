@@ -1,3 +1,4 @@
+- [commons host](https://commons.host/) FOSS CDN built on node
 - [nexe](https://github.com/nexe/nexe) single executable file from node project
 - [application holotypes](https://jasonformat.com/application-holotypes/)
 - [design diagrams as code](https://dev.to/raoulmeyer/infrastructure-diagrams-as-code-3f3j)
