@@ -1,4 +1,5 @@
 - [📹building a cli app](https://www.youtube.com/watch?v=s2h28p4s-Xs&feature=youtu.be)
+- [building a cli app](https://www.twilio.com/blog/how-to-build-a-cli-with-node-js)
 - [fx](https://github.com/antonmedv/fx) JSON processing in the terminal
 - [shell basics](https://dev.to/ahmedmusallam/bash-from-scratch-learn-enough-bash-to-write-your-own-scripts-189f)
 - [blessed](http://blessedjs.org/) a high level terminal interface API for node.js
