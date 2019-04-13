@@ -1,3 +1,4 @@
+- [privacy rating in duckduckgo](https://duckduckgo.com/app)
 - [linting configs](https://medium.com/greenwolf-security/linting-for-bugs-vulnerabilities-49bc75a61c6) for js
 - [secret audit](https://secretaudit.com/)
 - [test extensions](https://thehackerblog.com/tarnish/#)
