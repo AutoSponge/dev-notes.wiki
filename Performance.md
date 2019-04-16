@@ -1,3 +1,4 @@
+- [assemblyscript](https://github.com/AssemblyScript/assemblyscript) Typescript => WASM
 - [native img lazyload](https://github.com/scott-little/lazyload)
 - [uuid](https://gist.github.com/jed/982883)
 - [puppeteer-performance](https://automationrhapsody.com/performance-testing-in-the-browser/)
