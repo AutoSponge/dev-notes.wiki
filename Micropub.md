@@ -1,0 +1,2 @@
+- [micropub.rocks](https://micropub.rocks/) validation
+- [indieweb](https://indieweb.org/Micropub) wiki
