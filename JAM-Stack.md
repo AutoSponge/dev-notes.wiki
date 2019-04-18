@@ -10,6 +10,8 @@
 - [search bar](https://dev.to/rpalo/search-your-site-via-the-omnibar---even-static-sites-41m)
 - [schnack](https://github.com/schn4ck/schnack) comments for static sites
 
+- [micropub media endpoint](https://github.com/koddsson/micropub-media-endpoint) serve micropub from s3
+
 # BaaS
 
 * [awesome-baas](https://github.com/rogerjin12/awesome-baas)
