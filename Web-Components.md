@@ -1,3 +1,4 @@
+- [material web components](https://github.com/material-components/material-components-web-components)
 - [vanillawc](https://github.com/vanillawc/vanillawc) vanilla js web components
 - [hidde preso](https://talks.hiddedevries.nl/jvlLvb/its-the-markup-that-matters)
 - [bolt design system](https://boltdesignsystem.com/)
