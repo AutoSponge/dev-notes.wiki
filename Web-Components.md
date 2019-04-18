@@ -1,3 +1,4 @@
+- [vanillawc](https://github.com/vanillawc/vanillawc) vanilla js web components
 - [hidde preso](https://talks.hiddedevries.nl/jvlLvb/its-the-markup-that-matters)
 - [bolt design system](https://boltdesignsystem.com/)
 - [tonic](https://github.com/heapwolf/tonic)
