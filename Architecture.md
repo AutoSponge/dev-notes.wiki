@@ -26,6 +26,8 @@
 # Minimalist
 - [itty.bitty](https://github.com/alcor/itty-bitty)
 - [hashify.me](https://github.com/hashify/hashify.me)
+    - related research:
+        - [unsafe url characters](https://perishablepress.com/stop-using-unsafe-characters-in-urls/)
 
 
 # Authentication
