@@ -1,3 +1,4 @@
+- [zustand](https://github.com/drcmda/zustand) simple store for react
 - [ipld](https://ipld.io/) linked data for hashes(?) **needs deep dive**
 - [chrome file storage](https://github.com/random-access-storage/random-access-chrome-file)
 - [dat-shopping-list](https://github.com/jimpick/dat-shopping-list) example pwa using dat
