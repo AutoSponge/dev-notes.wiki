@@ -1,3 +1,4 @@
+- [ikonate](https://github.com/mikolajdobrucki/ikonate) accessible SVG icons
 - [critical axis](http://www.criticalaxis.org/) project that collects and analyzes disability representation in media
 - [resource list](https://marcysutton.com/web-accessibility-resources)
 - [resource list #2](https://a11y-style-guide.com/style-guide/section-resources.html)
