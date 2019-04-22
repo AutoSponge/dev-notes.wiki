@@ -36,6 +36,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [stringio](https://github.com/rauschma/stringio) stream strings
 * [intro to browser streams](https://deanhume.com/experimenting-with-the-streams-api/) ndjson
 * [flowage](https://github.com/mtrunkat/flowage) Easy transformations and filtering for NodeJS object streams.
 * [mhysa](https://github.com/Wenzil/Mhysa) dep-free stream utilities
