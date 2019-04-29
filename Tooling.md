@@ -1,3 +1,4 @@
+- [watchme](https://github.com/vsoch/watchme) watches web pages for changes
 - [dumper](https://github.com/ziishaned/dumper.js) pretty variable inspector for your Node.js applications
 - [typescript from jsDoc](https://slides.com/bahmutov/ts-without-ts#/)
 - [puppeteer as dev server](https://ericbidelman.com/posts/2019/02/pptrstagingserver)
