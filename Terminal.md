@@ -1,3 +1,5 @@
+
+- [pastel](https://github.com/vadimdemedes/pastel) framework for ink apps
 - [📹building a cli app](https://www.youtube.com/watch?v=s2h28p4s-Xs&feature=youtu.be)
 - [building a cli app](https://www.twilio.com/blog/how-to-build-a-cli-with-node-js)
 - [fx](https://github.com/antonmedv/fx) JSON processing in the terminal
