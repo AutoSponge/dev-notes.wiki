@@ -1,5 +1,6 @@
 - [zustand](https://github.com/drcmda/zustand) simple store for react
 - [ipld](https://ipld.io/) linked data for hashes(?) **needs deep dive**
+    - [js-ipld-http-storage](https://github.com/mikeal/js-ipld-http-storage)
 - [chrome file storage](https://github.com/random-access-storage/random-access-chrome-file)
 - [dat-shopping-list](https://github.com/jimpick/dat-shopping-list) example pwa using dat
 - [diff-match-match](https://github.com/google/diff-match-patch/wiki/Language:-JavaScript) plain text diff
