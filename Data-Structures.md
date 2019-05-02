@@ -1,3 +1,4 @@
+- [hypermerge](https://github.com/automerge/hypermerge) Node.js library for building p2p collaborative applications without any server infrastructure
 - [zustand](https://github.com/drcmda/zustand) simple store for react
 - [ipld](https://ipld.io/) linked data for hashes(?) **needs deep dive**
     - [js-ipld-http-storage](https://github.com/mikeal/js-ipld-http-storage)
