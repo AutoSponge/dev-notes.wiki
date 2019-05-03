@@ -1,3 +1,4 @@
+* [faastjs](https://faastjs.org/) Serverless batch computing made simple
 * [clasp](https://github.com/google/clasp) google apps script
 * [fos](https://github.com/anywhichway/fos) function-oriented server
 * [functions samples](https://github.com/firebase/functions-samples) firebase functions examples
