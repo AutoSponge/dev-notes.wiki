@@ -49,6 +49,9 @@
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
+# Gaming
+- [sekiro](https://www.ign.com/articles/2019/04/05/sekiro-accessibility-in-games-is-about-far-more-than-difficulty)
+
 # Legal
 - [map of wcag adoption](https://www.3playmedia.com/2017/08/22/countries-that-have-adopted-wcag-standards-map/?utm_content=bufferd1c57&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [what happens when you get sued](http://www.karlgroves.com/2015/08/16/what-happens-when-you-get-sued-for-your-inaccessible-website/)
