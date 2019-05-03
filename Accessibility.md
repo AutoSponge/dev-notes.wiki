@@ -97,6 +97,7 @@
 * [what-input](https://www.npmjs.com/package/what-input) detect mouse or keyboard and style appropriately
 
 # Examples
+* [gatsby](https://github.com/marcysutton/empathy-driven-development)
 * [accessible combobox](https://github.com/schne324/combobo)
 * [practical aria](http://w3c.github.io/aria-practices/examples/)
 * [IDV](https://developer.paciellogroup.com/blog/2018/01/inclusive-design-principle-provide-a-comparable-experience/) Integrated Described Video example
