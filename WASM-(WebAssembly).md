@@ -1,0 +1,2 @@
+- [async-wasm](https://github.com/hyperdivision/async-wasm) asynchronous external JS calls in WASM
+- [assemblyscript](https://github.com/AssemblyScript/assemblyscript) TypeScript to WebAssembly compiler
