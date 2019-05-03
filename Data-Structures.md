@@ -1,3 +1,5 @@
+- [use-profunctor-state](https://github.com/staltz/use-profunctor-state) React Hook for state management with profunctor lenses
+
 - [peerfs](https://github.com/karissa/peerfs) A multiwriter peer-to-peer filesystem.
 - [hypermerge](https://github.com/automerge/hypermerge) Node.js library for building p2p collaborative applications without any server infrastructure
 - [zustand](https://github.com/drcmda/zustand) simple store for react
