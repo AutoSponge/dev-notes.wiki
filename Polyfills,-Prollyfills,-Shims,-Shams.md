@@ -1,3 +1,4 @@
+* [globalThis](https://mathiasbynens.be/notes/globalthis)
 * [dimport](https://github.com/lukeed/dimport) dynamic import (IE support)
 * [ungap](https://github.com/ungap) a collection (separate)
 * [polyfill](https://github.com/inexorabletash/polyfill) a collection
