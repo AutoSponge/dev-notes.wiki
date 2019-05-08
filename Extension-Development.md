@@ -1,3 +1,4 @@
+- [content worker](https://github.com/Rob--W/chrome-api/tree/master/worker_proxy)
 - [xhr-puppeteer](https://github.com/jtassin/pending-xhr-puppeteer)
 - [chrome launcher](https://github.com/GoogleChrome/chrome-launcher)
 - [puppeteer screenshot tool](https://github.com/sindresorhus/capture-website)
