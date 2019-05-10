@@ -1,3 +1,4 @@
+- [puppeteer examples](https://github.com/checkly/puppeteer-examples)
 - [karmatic](https://github.com/developit/karmatic) headless testing w/ Karma, Webpack, Jasmine, SauceLabs
 - [majestic](https://github.com/Raathigesh/majestic/) Jest viewer
 - [awesome puppeteer](https://github.com/transitive-bullshit/awesome-puppeteer)
