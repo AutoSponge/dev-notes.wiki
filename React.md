@@ -1,3 +1,4 @@
+- [react-static](https://github.com/nozzle/react-static) progressive static react sites
 - [use-machine](https://github.com/carloslfu/use-machine) xstate + react hooks
 - [cosmos](https://github.com/react-cosmos/react-cosmos) alt to storybook
 - [hook flow diagram](https://github.com/donavon/hook-flow)
