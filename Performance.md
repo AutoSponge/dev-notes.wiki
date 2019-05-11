@@ -1,3 +1,4 @@
+- [the tool](https://www.npmjs.com/package/thetool) CLI tool captures cpu, memory profiles for node
 - [assemblyscript](https://github.com/AssemblyScript/assemblyscript) Typescript => WASM
 - [native img lazyload](https://github.com/scott-little/lazyload)
 - [uuid](https://gist.github.com/jed/982883)
