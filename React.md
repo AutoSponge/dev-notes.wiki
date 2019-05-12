@@ -15,6 +15,7 @@
 
 # Articles
 
+- [SVG icons](https://css-tricks.com/creating-svg-icon-system-react/) (a11y issue with repeated ids)
 - [react-a11y](http://simplyaccessible.com/article/react-a11y/)
 - [react-bits](https://github.com/vasanthk/react-bits) tips and tricks
 
