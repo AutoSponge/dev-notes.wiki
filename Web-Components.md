@@ -1,3 +1,4 @@
+- [framework integration](https://glitch.com/@sergicontre/web-components-interoperability-lab)
 - [design systems](https://speakerdeck.com/stefannhs/the-art-of-building-framework-independent-design-systems)
 - [bruck](https://github.com/Heydon/bruck) A prototyping system built with web components and the Houdini Paint API
 - [wicked-elements](https://github.com/WebReflection/wicked-elements)
