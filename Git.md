@@ -1,3 +1,4 @@
+- [hum](https://hub.github.com/) cli tool for github workflows
 - [ebi](https://github.com/Financial-Times/ebi) GitHub repositories contents search
 - [glitch-deploy](https://github.com/glitch-tools/glitch-deploy)
 - [devhub](https://github.com/devhubapp/devhub) organization tool for github
