@@ -1,0 +1,1 @@
+- [palindrom](https://github.com/Palindrom/Palindrom) two-way data binding between local and remote JSON models
