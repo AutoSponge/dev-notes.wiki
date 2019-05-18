@@ -1,3 +1,4 @@
+- [mdp](https://github.com/visit1985/mdp) presentations/slides in the terminal
 - [runjs](https://projects.lukehaas.me/runjs/) repl for macos
 - [vscode typer](https://github.com/jevakallio/vscode-hacker-typer)
 - [inclusive design for accessible presentations](https://www.smashingmagazine.com/2018/11/inclusive-design-accessible-presentations/)
