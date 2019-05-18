@@ -1,4 +1,5 @@
 - [terminal](https://unix.stackexchange.com/questions/131702/is-there-any-cli-terminal-slideshow-app) presentations/slides in the terminal
+    - [kittik](https://github.com/ghaiklor/kittik/)
 - [runjs](https://projects.lukehaas.me/runjs/) repl for macos
 - [vscode typer](https://github.com/jevakallio/vscode-hacker-typer)
 - [inclusive design for accessible presentations](https://www.smashingmagazine.com/2018/11/inclusive-design-accessible-presentations/)
