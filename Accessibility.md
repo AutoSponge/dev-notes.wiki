@@ -52,6 +52,7 @@
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
 # Gaming
+- [trivia](https://docs.google.com/forms/d/e/1FAIpQLSetKe1k9wZ5v79jpL2vv2kK96Ni2h-xyUj9tIN8ZJgj-0b7rQ/viewform)
 - [ubisoft accessible design workshop](https://www.youtube.com/watch?v=6Qt595H2vRY&feature=youtu.be)
 - [sekiro](https://www.ign.com/articles/2019/04/05/sekiro-accessibility-in-games-is-about-far-more-than-difficulty)
 - 📃[the fight](https://www.gameinformer.com/2019/05/15/the-fight-to-make-games-accessible-for-everyone)
