@@ -53,6 +53,17 @@
 
 # Gaming
 - [sekiro](https://www.ign.com/articles/2019/04/05/sekiro-accessibility-in-games-is-about-far-more-than-difficulty)
+- 📃[the fight](https://www.gameinformer.com/2019/05/15/the-fight-to-make-games-accessible-for-everyone)
+- [can i play that?](http://www.caniplaythat.com/)
+- [dager system](https://dagersystem.com/) disability game review
+- [braille controller](https://www.gameinformer.com/2019/05/06/new-microsoft-patent-reveals-braille-controller-for-visually-impaired-gamers)
+- [able gamers](https://ablegamers.org/) -> [twitch](https://www.twitch.tv/ablegamers)
+- [xac on switch](https://www.theverge.com/2018/11/26/18113054/microsoft-adaptive-controller-gaming-disabilities-nintendo-switch-compatible)
+- [nintendo shade](https://medium.com/s/thenewnew/nintendos-new-games-are-hell-for-people-with-disabilities-8e9d6b2182e9)
+- [cybersmile](https://www.cybersmile.org/news/twitch-provides-new-career-platform-for-disabled-streamers) career platform for gamers with disabilities (twitch)
+- [accessible streamers](https://discord.me/accessiblestreamers) discord
+- [grant money](https://www.engadget.com/2014/01/12/ablegamers-foundation-raised-over-100k-in-2013/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZW5nYWRnZXQuY29tLzIwMTYvMDgvMjIvd2Vla2xvbmctdHdpdGNoLW1hcmF0aG9uLXNob3djYXNlcy1zdHJlYW1lcnMtd2l0aC1kaXNhYmlsaXRpZXMv&guce_referrer_sig=AQAAACkqJ3TIDYg13jwVYhj994SCgj8Kco9Q-il1BX6lr2yTsaDcZs636sfg4gHcBOi1MWOmrdHbB-izvmEbht5ZnC6b7aA8Dcd81LU7XUyjSB8o8xGvEsurXeXe6LiA02osi1zRjWlKPjrbMKuah5ijPodQKZB6A-mE8y3whnYt62-X)
+- [twitch showcase](https://www.engadget.com/2016/08/22/weeklong-twitch-marathon-showcases-streamers-with-disabilities/) and [twitchcon panel 2017](http://streamersquare.com/streaming-with-disabilities-twitchcon-2017/)
 
 # Legal
 - [map of wcag adoption](https://www.3playmedia.com/2017/08/22/countries-that-have-adopted-wcag-standards-map/?utm_content=bufferd1c57&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
