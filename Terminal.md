@@ -1,3 +1,4 @@
+- [gotty](https://github.com/yudai/gotty) terminal broadcast over web
 - [gluegun](https://github.com/infinitered/gluegun) toolkit for building Node-powered CLIs
 - [ntl](https://www.npmjs.com/package/ntl) npm run scripts interactive terminal
 - [pastel](https://github.com/vadimdemedes/pastel) framework for ink apps
