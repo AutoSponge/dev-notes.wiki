@@ -1,3 +1,4 @@
+- [PE disclosure](https://andy-bell.design/wrote/a-progressive-disclosure-component/)
 - [lazy-img](https://github.com/deckgo/deckdeckgo/tree/master/webcomponents/lazy-img)
 - [framework integration](https://glitch.com/@sergicontre/web-components-interoperability-lab)
 - [design systems](https://speakerdeck.com/stefannhs/the-art-of-building-framework-independent-design-systems)
