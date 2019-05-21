@@ -13,6 +13,7 @@
 - actions:
     - in options object
     - uses `assign` to update context from `event` data (`(ctx, evt) => assign({prop: evt.prop})`
+    - communications, update UI, etc.
 
 research: onDone, onError, onEntry, onExit
 
