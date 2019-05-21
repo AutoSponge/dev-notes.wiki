@@ -18,13 +18,13 @@
 - services:
     - in options object
     - used for communication between "actors"
-- invoking:
-    - used for promises, callbacks, and other machines (onDone, onError)
+    - invoking:
+        - used for promises, callbacks, and other machines (onDone, onError)
 - activities:
     - on-going actions
 
 
-
+# Resources
 - [react-automata](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605) xstate patterns with react
 - [UI complexity with state charts](https://medium.com/@carloslfu/tackling-ui-complexity-with-state-machines-b3f1eb6d1a97)
 - [state machine cat](https://github.com/sverweij/state-machine-cat) draw state charts
