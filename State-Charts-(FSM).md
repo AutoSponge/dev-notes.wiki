@@ -13,27 +13,16 @@
 - actions:
     - in options object
     - uses `assign` to update context from `event` data (`(ctx, evt) => assign({prop: evt.prop})`
-    - communications, update UI, etc.
+    - "fire-and-forget" side effects
+    - works like hooks "before, after, during"
+- services:
+    - in options object
+    - used for communication between "actors"
+- invoking:
+    - used for promises, callbacks, and other machines (onDone, onError)
+- activities:
+    - on-going actions
 
-research: onDone, onError, onEntry, onExit
-
-```js
-      loading: {
-        onEntry: 'clearCounter',
-        invoke: {
-          id: 'getData',
-          src: 'getData',
-          onDone: {
-            target: 'idle',
-            actions: 'updateData'
-          },
-          onError: {
-            target: 'error',
-            actions: 'updateErrMsg'
-          }
-        }
-      }
-```
 
 
 - [react-automata](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605) xstate patterns with react
