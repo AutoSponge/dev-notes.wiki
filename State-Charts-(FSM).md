@@ -6,7 +6,7 @@
 - states:
     - in config
     - camelCase
-    - state/status words: loggedIn, loggedOut, loading
+    - state/status words: loggedIn, loggedOut, loading (i.e., the X state)
 
 
 - [react-automata](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605) xstate patterns with react
