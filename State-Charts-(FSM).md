@@ -1,5 +1,5 @@
 # Conventions
-- actions/events:
+- events:
     - SNAKE_CASE and all caps
     - "NAMESPACE.WITH_DOT" (must be quoted) // !verify need
     - verb words (e.g., SUMBIT, CLICK) or state-based event (e.g., FAIL => FAILURE)
@@ -10,6 +10,9 @@
 - services:
     - in options object
     - main mode of carrying external stimuli (events) to the machine
+- actions:
+    - in options object
+    - uses `assign` to update context from `event` data (`(ctx, evt) => assign({prop: evt.prop})`
 
 research: onDone, onError, onEntry, onExit
 
