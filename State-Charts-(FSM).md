@@ -1,3 +1,15 @@
+# Conventions
+- actions:
+    - in options object
+    - SNAKE_CASE and all caps
+    - "NAMESPACE.WITH_DOT" (must be quoted) // !verify need
+    - verb words (e.g., SUMBIT, CLICK) or state-based event (e.g., FAIL => FAILURE)
+- states:
+    - in config
+    - camelCase
+    - state/status words: loggedIn, loggedOut, loading
+
+
 - [react-automata](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605) xstate patterns with react
 - [UI complexity with state charts](https://medium.com/@carloslfu/tackling-ui-complexity-with-state-machines-b3f1eb6d1a97)
 - [state machine cat](https://github.com/sverweij/state-machine-cat) draw state charts
