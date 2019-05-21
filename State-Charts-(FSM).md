@@ -7,6 +7,29 @@
     - in config
     - camelCase
     - state/status words: loggedIn, loggedOut, loading (i.e., "the X state")
+- services:
+    - in options object
+    - main mode of carrying external stimuli (events) to the machine
+
+research: onDone, onError, onEntry, onExit
+
+```js
+      loading: {
+        onEntry: 'clearCounter',
+        invoke: {
+          id: 'getData',
+          src: 'getData',
+          onDone: {
+            target: 'idle',
+            actions: 'updateData'
+          },
+          onError: {
+            target: 'error',
+            actions: 'updateErrMsg'
+          }
+        }
+      }
+```
 
 
 - [react-automata](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605) xstate patterns with react
