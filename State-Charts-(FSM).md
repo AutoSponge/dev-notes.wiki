@@ -1,6 +1,5 @@
 # Conventions
-- actions:
-    - in options object
+- actions/events:
     - SNAKE_CASE and all caps
     - "NAMESPACE.WITH_DOT" (must be quoted) // !verify need
     - verb words (e.g., SUMBIT, CLICK) or state-based event (e.g., FAIL => FAILURE)
