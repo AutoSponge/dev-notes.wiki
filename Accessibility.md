@@ -1,3 +1,10 @@
+# needs review
+- [aria-api](https://github.com/xi/aria-api) accName calc
+- [visual-aria](https://github.com/accdc/visual-aria)
+- [a11y-tools](https://github.com/prettydiff/a11y-tools)
+
+
+# links
 - [a11y checker for epub](https://daisy.github.io/ace/rules/html/)
 - [tablesaw](https://github.com/filamentgroup/tablesaw) responsive tables
 - [email accessibility](https://www.emailonacid.com/blog/article/email-development/email-accessibilty-in-2017/)
