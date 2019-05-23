@@ -2,6 +2,9 @@
 - [aria-api](https://github.com/xi/aria-api) accName calc
 - [visual-aria](https://github.com/accdc/visual-aria)
 - [a11y-tools](https://github.com/prettydiff/a11y-tools)
+- [aom](https://wicg.github.io/aom/demos/#1) or [this](https://tink.uk/playing-with-the-accessibility-object-model-aom/)
+
+`var c = await window.getComputedAccessibleNode($0)`
 
 
 # links
