@@ -1,3 +1,4 @@
+- [weightless components](https://weightless.dev/) material inspired 
 - [PE disclosure](https://andy-bell.design/wrote/a-progressive-disclosure-component/)
 - [lazy-img](https://github.com/deckgo/deckdeckgo/tree/master/webcomponents/lazy-img)
 - [framework integration](https://glitch.com/@sergicontre/web-components-interoperability-lab)
