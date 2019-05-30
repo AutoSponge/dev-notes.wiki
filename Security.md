@@ -1,3 +1,4 @@
+- [vuln-regex-detector](https://github.com/davisjam/vuln-regex-detector) ReDOS check
 - [twistlock](https://www.twistlock.com/) security for docker containers
 - [privacy rating in duckduckgo](https://duckduckgo.com/app)
 - [linting configs](https://medium.com/greenwolf-security/linting-for-bugs-vulnerabilities-49bc75a61c6) for js
