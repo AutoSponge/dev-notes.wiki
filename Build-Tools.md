@@ -69,3 +69,4 @@
 - [runtime jsx](https://medium.com/the-guild/implementing-a-runtime-version-of-jsx-78e004bf432e)
 - [replace jsx with template literals](https://medium.com/the-guild/implementing-a-runtime-version-of-jsx-78e004bf432e)
 - [stand-alone or browserify](https://github.com/alexmingoia/jsx-transform)
+- [parcel](https://parceljs.org/recipes.html)
