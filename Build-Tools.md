@@ -63,3 +63,9 @@
 * [blink-diff](https://github.com/yahoo/blink-diff)
 * [babel-starter-kit](https://github.com/kriasoft/babel-starter-kit) [article](https://medium.com/@tarkus/how-to-build-and-publish-es6-modules-today-with-babel-and-rollup-4426d9c7ca71)
 * [postHTML](https://github.com/posthtml/posthtml) transform html/xml with js
+
+# JSX
+- [buble-react](https://github.com/yamafaktory/buble-react-rollup-starter)
+- [runtime jsx](https://medium.com/the-guild/implementing-a-runtime-version-of-jsx-78e004bf432e)
+- [replace jsx with template literals](https://medium.com/the-guild/implementing-a-runtime-version-of-jsx-78e004bf432e)
+- [stand-alone or browserify](https://github.com/alexmingoia/jsx-transform)
