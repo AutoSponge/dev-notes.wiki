@@ -2,6 +2,7 @@
 - [webextension polyfill](https://www.npmjs.com/package/webextension-polyfill)
 
 # Links
+- [firefox examples](https://github.com/Standard8/example-webextension)
 - [content worker](https://github.com/Rob--W/chrome-api/tree/master/worker_proxy)
 - [xhr-puppeteer](https://github.com/jtassin/pending-xhr-puppeteer)
 - [chrome launcher](https://github.com/GoogleChrome/chrome-launcher)
