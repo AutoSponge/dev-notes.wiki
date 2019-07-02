@@ -1,3 +1,4 @@
+* [serverless offline](https://github.com/dherault/serverless-offline) emulation of aws lamda
 * [design guide](https://developer.amazon.com/designing-for-voice/)
 * [starter kit](https://github.com/AlexSapoznikov/node-alexa-starter-kit)
 * [alexa annotations](https://github.com/cameronhunter/alexa-annotations)
