@@ -19,6 +19,7 @@
 # "Desktop"
 - [deskgap](https://deskgap.com/) alternative to Electron
 - [demokit](https://github.com/runkitdev/demokit/) Electron-based framework for building demos
+- [electron with server example](https://github.com/jlongster/electron-with-server-example)
 
 # Education
 - [system design primer](https://github.com/donnemartin/system-design-primer)
