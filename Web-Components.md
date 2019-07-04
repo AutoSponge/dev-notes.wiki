@@ -7,6 +7,7 @@
 - [bruck](https://github.com/Heydon/bruck) A prototyping system built with web components and the Houdini Paint API
 - [wicked-elements](https://github.com/WebReflection/wicked-elements)
 - [heresy](https://github.com/WebReflection/heresy) React like Custom Elements via V1 API builtin extends
+  - [heresy-ssr](https://github.com/WebReflection/heresy-ssr) SSR
 - [material web components](https://github.com/material-components/material-components-web-components)
 - [vanillawc](https://github.com/vanillawc/vanillawc) vanilla js web components
 - [hidde preso](https://talks.hiddedevries.nl/jvlLvb/its-the-markup-that-matters)
