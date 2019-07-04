@@ -1,3 +1,4 @@
+- [snuggsi](https://github.com/devpunks/snuggsi) Easy Web Components in ~1kB
 - [lit-html server](https://github.com/popeindustries/lit-html-server) streaming server for lit-html templates
 - [weightless components](https://weightless.dev/) material inspired 
 - [PE disclosure](https://andy-bell.design/wrote/a-progressive-disclosure-component/)
