@@ -103,6 +103,7 @@
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
 
 # Reactive
+* [augmentor](https://github.com/WebReflection/augmentor) general purpose, React like hooks
 * [sinuous](https://github.com/luwes/sinuous) small UI lib based on Surplus observables
 * [bulb](https://github.com/nullobject/bulb) 4k library
 * [redux-features](https://github.com/jcoreio/redux-features)
