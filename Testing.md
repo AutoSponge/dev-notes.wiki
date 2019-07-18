@@ -1,3 +1,4 @@
+- [puppetry](https://github.com/dsheiko/puppetry) test framework for non developers
 - [codecept](https://codecept.io/) test framework uses puppeteer/selenium/protractor
 - [tamper](https://github.com/google/tamperchrome) chrome extension for modifying req/res
 - [puppeteer examples](https://github.com/checkly/puppeteer-examples)
