@@ -16,6 +16,9 @@
 * [todo mvc state machine](https://codesandbox.io/s/33wr94qv1)
 
 # new
+
+
+* [rethinkdb](https://www.rethinkdb.com/)open-source database for the realtime web
 * [grakn](https://grakn.ai/) AI hypergraph database
 * [ImortalDB](https://github.com/gruns/ImmortalDB) KV storage for browser
 * [cssauron](https://github.com/chrisdickinson/cssauron) css selectors for nested object structure (vdom)
