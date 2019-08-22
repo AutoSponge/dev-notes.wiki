@@ -1,2 +1,3 @@
 - [relative paths in node](https://gist.github.com/branneman/8048520)
-- dependabot
+- dependabot (github marketplace)
+- task-completed (github marketplace)
