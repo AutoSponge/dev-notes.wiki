@@ -1,3 +1,5 @@
+- [guidelines](https://github.com/goldbergyoni/javascript-testing-best-practices)
+- [stryker.io](https://stryker-mutator.io/) mutation testing (test the tests)
 - [puppetry](https://github.com/dsheiko/puppetry) test framework for non developers
 - [codecept](https://codecept.io/) test framework uses puppeteer/selenium/protractor
 - [tamper](https://github.com/google/tamperchrome) chrome extension for modifying req/res
