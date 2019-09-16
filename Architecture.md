@@ -17,6 +17,7 @@
 - [no more mvc](https://dev.to/mustardsauce/no-more-mvc-4l97) Action Domain Responder pattern
 
 # "Desktop"
+- [nodeGUI](https://github.com/nodegui/nodegui)
 - [deskgap](https://deskgap.com/) alternative to Electron
 - [demokit](https://github.com/runkitdev/demokit/) Electron-based framework for building demos
 - [electron with server example](https://github.com/jlongster/electron-with-server-example)
