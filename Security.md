@@ -24,6 +24,7 @@
 * [env variables](https://diogomonica.com/2017/03/27/why-you-shouldnt-use-env-variables-for-secret-data/)
 
 # Tools
+* [metasec.js](https://github.com/LewisArdern/metasecjs) combination linter/scanner
 * [nano-id](https://github.com/ai/nanoid) replacement for uuid generator (URL-safe)
 * [serialize-javascript](https://github.com/yahoo/serialize-javascript) serialize fn, regex and json
 * [dompurify](https://github.com/cure53/DOMPurify) html sanitizer
