@@ -1,4 +1,5 @@
 # needs review
+- [expedia a11y guidelines](https://accessibility.expedia.biz/)
 - [aria-api](https://github.com/xi/aria-api) accName calc
 - [visual-aria](https://github.com/accdc/visual-aria)
 - [a11y-tools](https://github.com/prettydiff/a11y-tools)
