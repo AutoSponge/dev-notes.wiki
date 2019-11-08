@@ -163,6 +163,7 @@
 * [pure state](https://github.com/MaiaVictor/PureState) The stupidest state management library that works.
 * [derivablejs](https://github.com/ds300/derivablejs)
 * [xstate](https://github.com/davidkpiano/xstate) FSM finite state machine
+* [state machine cat](https://github.com/sverweij/state-machine-cat) document state machines in graphviz notation
 * [rosmaro](https://rosmaro.js.org/) visual programming FSMs
 * [nanostate](https://github.com/choojs/nanostate)
 
