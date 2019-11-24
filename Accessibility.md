@@ -66,6 +66,7 @@
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
 # Gaming
+- [2019 review](https://www.youtube.com/watch?v=vi98rAn4uXE)
 - [gaming blind](https://www.ami.ca/category/documentaries/media/gaming-blind)
 - [trivia](https://docs.google.com/forms/d/e/1FAIpQLSetKe1k9wZ5v79jpL2vv2kK96Ni2h-xyUj9tIN8ZJgj-0b7rQ/viewform)
 - [ubisoft accessible design workshop](https://www.youtube.com/watch?v=6Qt595H2vRY&feature=youtu.be)
