@@ -1,3 +1,6 @@
+# Declarative
+- [alpine](https://github.com/alpinejs/alpine) attribute syntax for common functionality
+
 # Standards
 * [bem](http://getbem.com/)
   * [suitcss](http://suitcss.github.io/)
