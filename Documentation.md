@@ -1,3 +1,4 @@
+* [teamprompts](https://teamprompts.com/#/all) prompts for team meetings
 * [docz](https://github.com/pedronauck/docz) mdx-based documentation server
 * [markdown table](https://github.com/wooorm/markdown-table)
 * [gitdown](https://github.com/grnd/gitdown) helpers for git-flavored markdown
