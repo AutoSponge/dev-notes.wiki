@@ -1,4 +1,5 @@
 # needs review
+- [metrics](https://www.deque.com/blog/accessibility-program-fundamentals-choosing-the-right-accessibility-metrics/) metrics for an a11y program
 - [deque a11y heuristics](https://drive.google.com/file/d/1GYlEqdOxq7RdKxG_Od7GzrBh_iYEfNBY/view)
 - [expedia a11y guidelines](https://accessibility.expedia.biz/)
 - [aria-api](https://github.com/xi/aria-api) accName calc
