@@ -1,3 +1,4 @@
+- [macos-key-cast](https://github.com/karaggeorge/macos-key-cast)
 - [terminal](https://unix.stackexchange.com/questions/131702/is-there-any-cli-terminal-slideshow-app) presentations/slides in the terminal
     - [kittik](https://github.com/ghaiklor/kittik/)
 - [runjs](https://projects.lukehaas.me/runjs/) repl for macos
