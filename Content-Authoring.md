@@ -1,3 +1,4 @@
+- [basecamp policies](https://github.com/basecamp/policies) good example policy files
 - [some advice on alt text](https://twitter.com/RobotHugsComic/status/949324465191694337)
 - [markdown-magic](https://github.com/DavidWells/markdown-magic) updating markdown files
 
