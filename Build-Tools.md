@@ -1,3 +1,4 @@
+* [lighthouse action](https://github.com/treosh/lighthouse-ci-action/) gh action for lighthouse ci
 * [scripty](https://github.com/testdouble/scripty) npm scripts helper
 * [np](https://github.com/sindresorhus/np) A better `npm publish`
 * [packem](https://github.com/packem/packem) js build tool made with rust for speed
