@@ -1,3 +1,8 @@
+# Core Dev Tools
+- [caniuse](https://caniuse.com/)
+- [whocanuse](https://whocanuse.com/)
+- [a11ysupport](https://a11ysupport.io/)
+
 # note taking
 - https://github.com/zadam/trilium
 - https://github.com/jermolene/tiddlywiki5
