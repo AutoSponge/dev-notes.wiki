@@ -1,3 +1,4 @@
+- [ipt](https://github.com/ruyadorno/ipt) interactive pipe to
 - [js-fire](https://github.com/hobochild/js-fire) automatically generating command line interfaces (CLIs) from most js objects
 - [gotty](https://github.com/yudai/gotty) terminal broadcast over web
 - [gluegun](https://github.com/infinitered/gluegun) toolkit for building Node-powered CLIs
