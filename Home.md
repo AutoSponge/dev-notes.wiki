@@ -15,10 +15,11 @@
 - [packagemap](https://github.com/guybedford/packagemap-polyfill)
 - [unpkg](https://blog.codepen.io/2017/08/11/using-resources-npm-codepen/)
 - SRI?
-- how to disseminate updates?
+- how to disseminate updates? service worker?
 - [marked](https://github.com/markedjs/marked), [snarkdown](https://github.com/developit/snarkdown)
 - [remark](https://remark.js.org/) plugin approach (for authoring/rendering).
 - could npm be used to host the resources? a cdn?
+- [ketting](https://github.com/badgateway/ketting) Hypermedia client for javascript supports HAL, JSON:API, Siren, Web Linking (HTTP Link Header)
 
 
 investigate kafka, samza and log projections (event source db?)
