@@ -25,3 +25,6 @@
 - [extensionizr](https://extensionizr.com/)
 - [devtools example with panel](https://github.com/dematerializer/chrome-devtools-extension-template)
 - [HMR middleware](https://medium.com/front-end-hacking/hot-reloading-extensions-using-webpack-cdfa0e4d5a08)
+
+# Examples
+- [duck-duck-go extension](https://github.com/duckduckgo/duckduckgo-privacy-extension)
