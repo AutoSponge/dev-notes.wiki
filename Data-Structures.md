@@ -125,6 +125,7 @@
 * [graflow](https://github.com/pmros/graflow) streams as a graph structure
 
 # Queue
+- [nsq](https://nsq.io/) realtime distributed messaging platform
 - [bull](https://github.com/OptimalBits/bull) persistent message queue based on redis
 - [workq](https://github.com/delvedor/workq) minimalist queue with async/await support
 
