@@ -1,4 +1,5 @@
 - [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/)
+- [reduced motion](https://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/) using picture element
 
 # needs review
 - [colorbrindly](https://github.com/oftheheadland/Colorblindly) chrome extension simulating color blindness
