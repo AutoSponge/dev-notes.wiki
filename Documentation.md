@@ -6,3 +6,4 @@
 * [js sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
 * [railroad diagrams](https://github.com/tabatkins/railroad-diagrams)
 - [oss contribution "rules"](https://twitter.com/lfredolo/status/1203447544229044225)
+- [basecamp policies](https://github.com/basecamp/policies)
