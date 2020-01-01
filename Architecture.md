@@ -1,3 +1,4 @@
+- [ketting](https://github.com/badgateway/ketting) Hypermedia client for javascript supports HAL, JSON:API, Siren, Web Linking (HTTP Link Header)
 - [ctr.run](https://ctr.run/) container run (on-demand Docker builds)
 - [pipedream](https://pipedream.com/) workflow integration tool
 - [commons host](https://commons.host/) FOSS CDN built on node
