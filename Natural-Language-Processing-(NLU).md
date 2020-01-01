@@ -1,1 +1,2 @@
 - [bot press](https://github.com/botpress/botpress)
+- [NLP in node](https://blog.logrocket.com/natural-language-processing-for-node-js/)
