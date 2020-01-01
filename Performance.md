@@ -1,3 +1,4 @@
+- [benny](https://github.com/caderek/benny) simple benchmarking framework
 - [front-end perf roundup](https://paper.dropbox.com/doc/Draft-Front-End-Performance-Checklist-2020-Please-add-your-comments-TQq0j3asMeEV6a1TRZGpS) front-end performance article roundup from smashing mag
 - [crypto-hash](https://github.com/sindresorhus/crypto-hash) async hashing in node
 - [the tool](https://www.npmjs.com/package/thetool) CLI tool captures cpu, memory profiles for node
