@@ -1,3 +1,4 @@
+- [input masking](https://github.com/estelle/input-masking) does not use placeholder
 - [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/)
 - [reduced motion](https://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/) using picture element
 
