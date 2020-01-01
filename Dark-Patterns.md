@@ -1,1 +1,2 @@
 - [trick notifications](https://twitter.com/brian_d_vaughn/status/1193943800156053504)
+- [responsive fail](https://twitter.com/smrtgirl/status/1200535188972785664)
