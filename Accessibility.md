@@ -1,7 +1,7 @@
 - [w3c curricula](https://www.w3.org/WAI/curricula/) open curricula
     - [edX course](https://www.edx.org/course/web-accessibility-introduction)
 - [input masking](https://github.com/estelle/input-masking) does not use placeholder
-- [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/)
+- [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/) and [aria charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [reduced motion](https://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/) using picture element
 
 # needs review
