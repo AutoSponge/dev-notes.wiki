@@ -1,4 +1,5 @@
 - [variable naming](https://twitter.com/mgechev/status/1206469066183106566)
+- [readable code](https://twitter.com/getify/status/1201496819143970820)
 
 # Declarative
 - [alpine](https://github.com/alpinejs/alpine) attribute syntax for common functionality
