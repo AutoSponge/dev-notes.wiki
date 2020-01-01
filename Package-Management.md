@@ -1,4 +1,5 @@
 - [github as registry](https://github.com/features/package-registry)
+  - [guide](https://dev.to/joeattardi/how-to-publish-an-npm-package-to-npm-and-github-package-registry-simultaneously-using-github-actions-213a)
 - [mrm](https://www.npmjs.com/package/mrm) config helper
 - [gleb's secret sauce](https://github.com/bahmutov/nice-package/blob/master/package.json) and [generator](https://github.com/bahmutov/generator-node-bahmutov)
 
