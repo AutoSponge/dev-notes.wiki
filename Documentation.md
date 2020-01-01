@@ -7,3 +7,4 @@
 * [railroad diagrams](https://github.com/tabatkins/railroad-diagrams)
 - [oss contribution "rules"](https://twitter.com/lfredolo/status/1203447544229044225)
 - [basecamp policies](https://github.com/basecamp/policies)
+- [avoid biased language](https://twitter.com/chadloder/status/1202360823114452992)
