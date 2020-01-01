@@ -8,6 +8,7 @@
 - https://github.com/jermolene/tiddlywiki5
 
 # hashy
+- [JSONCrush](https://github.com/KilledByAPixel/JSONCrush) Compress JSON into URL friendly strings
 - [itty bitty](https://github.com/alcor/itty-bitty)
 - [hashify](https://github.com/hashify/hashify.me)
 - [mdx](https://github.com/mdx-js/mdx)
