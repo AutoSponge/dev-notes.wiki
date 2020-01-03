@@ -3,6 +3,7 @@
 
 # Declarative
 - [alpine](https://github.com/alpinejs/alpine) attribute syntax for common functionality
+- [tailwind](https://tailwindcss.com/) for the css
 
 # Standards
 * [bem](http://getbem.com/)
