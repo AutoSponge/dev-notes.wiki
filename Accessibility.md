@@ -1,3 +1,4 @@
+- [quantifying a11y](https://www.dropbox.com/s/sohv9n3b6s87wy4/Quantifying%20web%20accessibility-5.docx?dl=0)
 - [w3c curricula](https://www.w3.org/WAI/curricula/) open curricula
     - [edX course](https://www.edx.org/course/web-accessibility-introduction)
 - [input masking](https://github.com/estelle/input-masking) does not use placeholder
