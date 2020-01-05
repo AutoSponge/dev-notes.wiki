@@ -1,3 +1,4 @@
 - [relative paths in node](https://gist.github.com/branneman/8048520)
 - dependabot (github marketplace)
 - task-completed (github marketplace)
+- [bots for better OSS](https://www.twilio.com/blog/6-bots-better-open-source-project)
