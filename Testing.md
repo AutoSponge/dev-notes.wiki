@@ -69,7 +69,7 @@
 * [roast.it](https://www.npmjs.com/package/roast.it) minimal test runner
 * [taper](https://www.npmjs.com/package/taper) tap test runner
 * [eshost-cli](https://github.com/bterlson/eshost-cli) host various runtimes in parallel
-* [zora](https://github.com/lorenzofox3/zora)
+* [zora](https://github.com/lorenzofox3/zora) Fast javascript testing library for nodejs and browsers
 * [big list of naughty strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [tressa](https://github.com/WebReflection/tressa) tiny test framework
 * [vanilla code coverage](https://github.com/WebReflection/vanilla-code-coverage) coverage for tressa
