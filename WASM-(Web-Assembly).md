@@ -1,2 +1,3 @@
 - [async-wasm](https://github.com/hyperdivision/async-wasm) asynchronous external JS calls in WASM
 - [assemblyscript](https://github.com/AssemblyScript/assemblyscript) TypeScript to WebAssembly compiler
+- [TurboScript](https://github.com/01alchemist/TurboScript) parallel programming in Typescript
