@@ -1,3 +1,4 @@
+- [sazerac](https://github.com/sazeracjs/sazerac) data-driven testing
 - [mock-fs](https://github.com/tschaub/mock-fs) mock file system for node
 - [postwoman](https://github.com/liyasthomas/postwoman) postman clone HTTP client
 - [courgette](https://github.com/canvaspixels/courgette) e2e tests with protractor + cucumber
