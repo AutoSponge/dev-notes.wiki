@@ -9,6 +9,9 @@
 - https://github.com/zadam/trilium
 - https://github.com/jermolene/tiddlywiki5
 
+# Productivity
+- [cerebroapp](https://cerebroapp.com/) productivity app for mac/windows with JS api
+
 # hashy
 - [JSONCrush](https://github.com/KilledByAPixel/JSONCrush) Compress JSON into URL friendly strings
 - [itty bitty](https://github.com/alcor/itty-bitty)
