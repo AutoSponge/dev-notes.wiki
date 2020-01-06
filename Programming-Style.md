@@ -140,12 +140,12 @@
 * [kefir](https://github.com/rpominov/kefir) (reactive lib)
 * [freezer](https://github.com/arqex/freezer) (data structure)
 * [flyd](https://github.com/paldepind/flyd) (streams, ramda, fantasy-land)
+  - [tutorial](https://meiosis.js.org/tutorial/03-streams.html)
 * [webrx](https://github.com/WebRxJS/WebRx) (ie9+ rxjs framework)
 * [observable, future, promise](https://github.com/ReactiveX/RxJS/issues/752#issuecomment-161234549)
 * [immutable libs](https://gist.github.com/jlongster/bce43d9be633da55053f)
 * [seamless-immutable](https://github.com/rtfeldman/seamless-immutable) (backward compat immutable)
 * [most](https://github.com/cujojs/most) (rxjs alternative)
-* [flyd](https://github.com/paldepind/flyd) (rxjs alternative based on ramda)
 * [ogen](https://github.com/ericelliott/ogen) observable generators
 * [ee3](https://github.com/primus/EventEmitter3) (high-performance eventEmitter)
 
