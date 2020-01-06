@@ -169,6 +169,7 @@
 * [robot3](https://www.npmjs.com/package/@danburzo/robot3) FSM 
 * [state machine cat](https://github.com/sverweij/state-machine-cat) document state machines in graphviz notation
 * [rosmaro](https://rosmaro.js.org/) visual programming FSMs
+* [FSM as promised](https://github.com/vstirbu/fsm-as-promised) finite state machine library using ES6 promises
 * [nanostate](https://github.com/choojs/nanostate)
 
 # Iterable
