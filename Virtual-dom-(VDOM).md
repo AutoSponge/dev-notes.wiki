@@ -1,3 +1,4 @@
+- [redom](https://github.com/redom/redom/) 2k lib for creating UI
 - [pelo](https://github.com/shuhei/pelo) SSR of tagged template literal dom libraries
 - [lighterhtml](https://github.com/WebReflection/lighterhtml)
 - [omi](https://github.com/Tencent/omi) small JSX framework
