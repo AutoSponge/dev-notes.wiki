@@ -15,6 +15,7 @@
 * [git workshopper](https://github.com/jlord/git-it)
 
 # Algorithms
+* [visualgo](https://visualgo.net/) visualize algorithms
 * [javascript-algorithms](https://mgechev.github.io/javascript-algorithms/)
 * [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)
 * [build-your-own-x](https://github.com/danistefanovic/build-your-own-x)
