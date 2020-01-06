@@ -23,6 +23,7 @@
 * [set-dom](https://www.npmjs.com/package/set-dom)
 * [diffhtml](https://www.npmjs.com/package/diffhtml) react inspired vdom
 * [incremental-dom](https://github.com/google/incremental-dom) (google's dom diffing)
+    - [ecosystem](https://github.com/google/incremental-dom/blob/master/ECOSYSTEM.md) several vdom projects
 * [nanomorph](https://github.com/yoshuawuyts/nanomorph) (yoshua's diffing lib)
 * [morphdom](https://www.npmjs.com/package/morphdom) (dom diffing)
 * [virtual-dom](https://github.com/Matt-Esch/virtual-dom)
