@@ -1,3 +1,4 @@
+- [lightcrawler](https://github.com/github/lightcrawler) crawl site running lighthouse
 - [perf.rocks](https://perf.rocks/) articles and tools
 - [benny](https://github.com/caderek/benny) simple benchmarking framework
 - [front-end perf roundup](https://paper.dropbox.com/doc/Draft-Front-End-Performance-Checklist-2020-Please-add-your-comments-TQq0j3asMeEV6a1TRZGpS) front-end performance article roundup from smashing mag
