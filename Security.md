@@ -1,3 +1,4 @@
+- [detect.location](https://github.com/KrauseFx/detect.location) using iOS photos access to get location data
 - [metasploit](https://www.offensive-security.com/metasploit-unleashed/) free ethical hacking course
 - [JWT](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
 - [vuln-regex-detector](https://github.com/davisjam/vuln-regex-detector) ReDOS check
