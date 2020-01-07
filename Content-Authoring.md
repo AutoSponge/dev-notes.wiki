@@ -2,6 +2,9 @@
 - [basecamp policies](https://github.com/basecamp/policies) good example policy files
 - [some advice on alt text](https://twitter.com/RobotHugsComic/status/949324465191694337)
 - [markdown-magic](https://github.com/DavidWells/markdown-magic) updating markdown files
+- [avoid biased language](https://twitter.com/chadloder/status/1202360823114452992)
+  - [theirwords](https://github.com/onebrightlight/theirwords)
+  - [selfdefined](https://www.selfdefined.app/)
 
 # Semantics
 - [readability analyzer](https://datayze.com/readability-analyzer.php)
