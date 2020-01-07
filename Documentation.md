@@ -7,3 +7,4 @@
 * [railroad diagrams](https://github.com/tabatkins/railroad-diagrams)
 - [oss contribution "rules"](https://twitter.com/lfredolo/status/1203447544229044225)
 - [basecamp policies](https://github.com/basecamp/policies)
+- [google inclusive documentation guide](https://developers.google.com/style/inclusive-documentation)
