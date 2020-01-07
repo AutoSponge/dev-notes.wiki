@@ -58,6 +58,7 @@
 - [JSONette-html](https://github.com/anywhichway/jasonette-html) native and web app as json
 
 # RPC
+* [groa](https://github.com/GroaJS/groa) gRPC for Koa
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
 * [hemera](https://hemerajs.github.io/hemera-site/) microservices built on nats
