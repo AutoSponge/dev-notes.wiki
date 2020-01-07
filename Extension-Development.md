@@ -2,6 +2,7 @@
 - [webextension polyfill](https://www.npmjs.com/package/webextension-polyfill)
 
 # Links
+- [crx](https://github.com/oncletom/crx) command line app for packing Google Chrome extensions
 - [testing/mocks discussions](https://github.com/mozilla/web-ext/issues/497)
 - [firefox examples](https://github.com/Standard8/example-webextension)
 - [content worker](https://github.com/Rob--W/chrome-api/tree/master/worker_proxy)
