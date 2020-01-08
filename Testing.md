@@ -1,3 +1,4 @@
+- [instant-vrt](https://github.com/salesforce-ux/instant-vrt) Visual regression testing based on HTML and computed styles (instead of pixel diffs)
 - [sazerac](https://github.com/sazeracjs/sazerac) data-driven testing
 - [mock-fs](https://github.com/tschaub/mock-fs) mock file system for node
 - [postwoman](https://github.com/liyasthomas/postwoman) postman clone HTTP client
