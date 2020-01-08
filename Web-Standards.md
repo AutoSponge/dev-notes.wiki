@@ -1,4 +1,5 @@
 * [web share api](https://codeburst.io/the-web-share-api-is-here-cb651d84eccd)
+* [cache api](https://jsbin.com/yibivak/edit?html,output) browser [caches](https://developer.mozilla.org/en-US/docs/Web/API/CacheStorage) for use in window or worker
 
 # Accessibility
 * https://www.w3.org/standards/webdesign/accessibility
