@@ -8,3 +8,4 @@
 - [oss contribution "rules"](https://twitter.com/lfredolo/status/1203447544229044225)
 - [basecamp policies](https://github.com/basecamp/policies)
 - [google inclusive documentation guide](https://developers.google.com/style/inclusive-documentation)
+- [pull requests for everyone](https://github.com/catheraaine/github-pull-requests-for-everyone)
