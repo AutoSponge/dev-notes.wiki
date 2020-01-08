@@ -1,3 +1,4 @@
+- [osmi](https://osmihelp.org/) open source mental illness (resources for tech community)
 - [notifications](https://inclusive-components.design/notifications/) ARIA live messages
 - [accessible font features](https://twitter.com/arnauddelafosse/status/968152203839115264)
 - [abilityjobs](https://abilityjobs.com/) job board for PWD
