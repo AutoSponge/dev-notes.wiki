@@ -37,6 +37,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [pull-stream](https://github.com/pull-stream/pull-stream) minimal streams
 * [dom-stream](https://github.com/ampproject/amphtml/pull/9428) stream dom updates
 * [ynez](https://github.com/erulabs/ynez) toolkit for building streaming real-time applications using Node.js and Redis5 Streams
 * [stringio](https://github.com/rauschma/stringio) stream strings
