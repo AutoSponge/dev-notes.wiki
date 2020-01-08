@@ -115,6 +115,7 @@
 * [hypernova](https://github.com/airbnb/hypernova) server-side render of js views
 
 # Server-side
+* [nact](https://github.com/ncthbrt/nact) node actors, like redux for the server
 * [cacache](https://github.com/npm/cacache) npm's content-addressable cache
 * [headers we don't want](https://www.fastly.com/blog/headers-we-dont-want)
 * [polka](https://github.com/lukeed/polka) highly performant Express.js alternative
