@@ -1,4 +1,4 @@
-- [alternative communication in browser](https://github.com/cboard-org) app
+- [cboard](https://github.com/cboard-org) alternative communication in browser
 - [osmi](https://osmihelp.org/) open source mental illness (resources for tech community) [preso](https://speakerdeck.com/xiehan/jsconfis-empathy-as-a-service-supporting-mental-health-in-the-tech-workplace)
 - [notifications](https://inclusive-components.design/notifications/) ARIA live messages
 - [accessible font features](https://twitter.com/arnauddelafosse/status/968152203839115264)
