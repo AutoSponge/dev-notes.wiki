@@ -13,6 +13,9 @@
 # Authn/Authz
 * [login with](https://login-with.com/) 3rd-party stateless login
 
+# Design
+- [passwords](https://www.ncsc.gov.uk/collection/passwords) advice for designing password features in systems
+
 # Resources
 * [csp evaluator](https://csp-evaluator.withgoogle.com/)
 * [OWASP](https://www.owasp.org/index.php/Main_Page)
