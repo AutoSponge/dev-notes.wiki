@@ -5,6 +5,7 @@
 # Declarative
 - [alpine](https://github.com/alpinejs/alpine) attribute syntax for common functionality
 - [tailwind](https://tailwindcss.com/) for the css
+- [stimulus](https://m.signalvnoise.com/stimulus-1-0--a-modest-javascript-framework-for-the-html-you-already-have/)
 
 # Standards
 * [bem](http://getbem.com/)
