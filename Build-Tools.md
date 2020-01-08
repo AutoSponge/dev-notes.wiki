@@ -12,7 +12,7 @@
 * [getops](https://github.com/JorgeBucaran/getopts) cli arg parsing
 * [loadz0r](https://github.com/surma/rollup-plugin-loadz0r) code splitting even in workers
 * [agadoo](https://www.npmjs.com/package/agadoo) confirm ability to tree-shake a module
-* [jsinspect](https://github.com/danielstjules/jsinspect) copy/paste detection
+* [jsinspect](https://github.com/danielstjules/jsinspect) copy/paste detection ([article](https://elijahmanor.com/js-copypaste-detect/))
 * [sucrase](https://github.com/alangpierce/sucrase) alternative to babel for modern targets
 * [jarvis](https://github.com/zouhir/jarvis) webpack dashboard
 * [sfo](https://github.com/btholt/sfo) zero config dev server
