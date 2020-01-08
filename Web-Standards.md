@@ -1,6 +1,7 @@
 * [web share api](https://codeburst.io/the-web-share-api-is-here-cb651d84eccd)
 * [cache api](https://jsbin.com/yibivak/edit?html,output) browser [caches](https://developer.mozilla.org/en-US/docs/Web/API/CacheStorage) for use in window or worker
 * [on-change](https://github.com/sindresorhus/on-change) example of Proxy and Reflect (with links to others)
+* [structured cloning](https://dassur.ma/things/deep-copy/) deep copy JSON
 
 # Accessibility
 * https://www.w3.org/standards/webdesign/accessibility
