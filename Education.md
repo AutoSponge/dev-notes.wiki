@@ -3,6 +3,7 @@
 - [front-end interview questions](https://performancejs.com/post/hde6d32/The-Best-Frontend-JavaScript-Interview-Questions-%28written-by-a-Frontend-Engineer%29) [answers](https://github.com/bcherny/frontend-interview-questions)
 - [web interview](https://github.com/prettydiff/wisdom/blob/master/Web_Interview.md)
 - [how the interviewee sees it](https://dev.to/sloan/as-an-under-represented-minority-what-do-you-watch-out-for-when-job-hunting-88j)
+- [most clever line of js](https://blog.bloomca.me/2017/11/08/the-most-clever-line-of-javascript.html)
 
 # Tools
 - [rete](https://github.com/retejs/rete) flow-based programming (visual programming)
