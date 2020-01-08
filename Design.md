@@ -1,3 +1,4 @@
+- [fontdrop](https://fontdrop.info/) explain font data
 - [no style design system](https://nostyle.herokuapp.com/)
 - [tailwind](https://tailwindcss.com/) utility css framework
 - [responsive typography](https://adrianroselli.com/2019/12/responsive-type-and-zoom.html)
