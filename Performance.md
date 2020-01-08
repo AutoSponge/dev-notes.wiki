@@ -1,3 +1,4 @@
+- [imaging-heap](https://github.com/filamentgroup/imaging-heap) cli tool to check responsive image markup
 - [buffer-reuse-pool](https://github.com/mafintosh/buffer-reuse-pool)
 - [speedscope](https://github.com/jlfwong/speedscope#usage) flamegraph for various formats
 - [testmysite](https://www.thinkwithgoogle.com/feature/testmysite/) benchmarked mobile speed score from Google
