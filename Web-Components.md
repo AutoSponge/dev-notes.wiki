@@ -1,3 +1,4 @@
+- [canjs](https://github.com/canjs/canjs) StacheElement creates web component from mustache template class
 - [duet](https://www.duetds.com/) duet design system
 - [nrk core](https://static.nrk.no/core-components/latest/index.html) accessible unstyled custom elements
 - [snuggsi](https://github.com/devpunks/snuggsi) Easy Web Components in ~1kB
