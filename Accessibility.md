@@ -1,3 +1,4 @@
+- [TPG mobile testing guide](https://developer.paciellogroup.com/blog/2017/11/mobile-accessibility-testing-guide-for-android-and-ios-free/)
 - [list of courses](https://github.com/mgifford/a11y-courses/blob/master/README.md)
 - [disability inclusion questions](https://disabilityin.org/wp-content/uploads/2019/06/Annual_DEI_Questions.pdf)
 - [quantifying a11y](https://www.dropbox.com/s/sohv9n3b6s87wy4/Quantifying%20web%20accessibility-5.docx?dl=0)
