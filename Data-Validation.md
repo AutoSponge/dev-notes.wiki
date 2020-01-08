@@ -1,3 +1,4 @@
+* [schm](https://github.com/diegohaz/schm) composable JSON schemas
 * [simdjson](https://github.com/lemire/simdjson) parse/validate json at high speed (C++)
 * [joqular](https://github.com/anywhichway/joqular) JOQULAR (JavaScript Object Query Language Representation) for JSON data matching, transformation, validation and extraction
 * [joi](https://github.com/hapijs/joi) object schema validation
