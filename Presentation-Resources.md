@@ -1,3 +1,4 @@
+- [powerpoint tips](https://twitter.com/ea_accessible/status/968592657848193024)
 - [spectacle](https://formidable.com/open-source/spectacle/) React.js based library for creating sleek presentations using JSX syntax that gives you the ability to live demo your code.
 - [js to SVG flowchart](https://github.com/Bogdan-Lyashenko/js-code-to-svg-flowchart)
 - [webcaptioner](https://webcaptioner.com/) captions for presentations
