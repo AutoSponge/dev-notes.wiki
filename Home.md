@@ -8,6 +8,8 @@
 # note taking
 - https://github.com/zadam/trilium
 - https://github.com/jermolene/tiddlywiki5
+- https://github.com/yoshuawuyts/knowledge
+- https://github.com/RichardLitt/meta-knowledge
 
 # Productivity
 - [cerebroapp](https://cerebroapp.com/) productivity app for mac/windows with JS api
