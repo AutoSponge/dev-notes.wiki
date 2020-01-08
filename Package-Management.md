@@ -1,3 +1,4 @@
+- [tasksfile](https://github.com/pawelgalazka/tasksfile) move package.json run commands to a tasks file
 - [github as registry](https://github.com/features/package-registry)
   - [guide](https://dev.to/joeattardi/how-to-publish-an-npm-package-to-npm-and-github-package-registry-simultaneously-using-github-actions-213a)
 - [mrm](https://www.npmjs.com/package/mrm) config helper
