@@ -1,3 +1,4 @@
+- [planning accessible event](https://www.americanbar.org/content/dam/aba/administrative/mental_physical_disability/Accessible_Meetings_Toolkit.authcheckdam.pdf)
 - [disability etiquette guide](https://www.unitedspinal.org/disability-etiquette/)
 - [cboard](https://github.com/cboard-org) alternative communication in browser
 - [osmi](https://osmihelp.org/) open source mental illness (resources for tech community) [preso](https://speakerdeck.com/xiehan/jsconfis-empathy-as-a-service-supporting-mental-health-in-the-tech-workplace)
