@@ -64,6 +64,16 @@
 # Object-oriented (OOP)
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
+# Flow-based
+- [Riven](https://github.com/XXIIVV/Riven) minimal flow-based framework
+- [Flood](https://github.com/pboyer/flood)
+- [litegraph](https://github.com/jagenjo/litegraph.js)
+- [flowy](https://github.com/alyssaxuu/flowy)
+- [noflo](https://github.com/noflo/noflo)
+- [nodered](https://nodered.org/)
+- [meemoo](https://meemoo.org/)
+- [rhei](https://github.com/brodavi/rhei.js)
+
 # Functional
 * [combinators](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
 * [futil-js](https://github.com/smartprocure/futil-js) functional utilities
