@@ -1,1 +1,2 @@
 - [facilitator instincts](https://medium.com/eightshapes-llc/8-instincts-of-great-facilitators-98b93a5e9fc)
+- [leader qualities](https://medium.com/@keavy/who-i-want-to-work-for-b04ce972c202)
