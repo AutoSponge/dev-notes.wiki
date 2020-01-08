@@ -1,3 +1,5 @@
+* [web share api](https://codeburst.io/the-web-share-api-is-here-cb651d84eccd)
+
 # Accessibility
 * https://www.w3.org/standards/webdesign/accessibility
 * https://www.w3.org/TR/aria-in-html/#checklist (custom controls)
