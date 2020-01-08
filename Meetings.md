@@ -1,0 +1,1 @@
+- [facilitator instincts](https://medium.com/eightshapes-llc/8-instincts-of-great-facilitators-98b93a5e9fc)
