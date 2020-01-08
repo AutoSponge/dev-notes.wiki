@@ -65,6 +65,7 @@
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
 # Functional
+* [combinators](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
 * [futil-js](https://github.com/smartprocure/futil-js) functional utilities
 * [bambi](https://github.com/beardedtim/bambi) functional toolbelt
 * [list](https://github.com/funkia/list)
@@ -102,6 +103,7 @@
 * [core-decorators](https://www.npmjs.com/package/core-decorators) (fn decorators)
 * [immu](https://github.com/scottcorgan/immu) (immutable)
 * [mori](https://github.com/swannodette/mori) (immutable)
+* [es5 immutable array fns](https://gist.github.com/anantDD/3d6651f03489e7baf9c3f345495eebbc)
 * [universal mixin](https://github.com/WebReflection/universal-mixin) (decorators)
 * es6 template literals - [whitespace](http://www.2ality.com/2016/05/template-literal-whitespace.html), [html](http://www.2ality.com/2015/01/template-strings-html.html), [regexp](http://www.2ality.com/2012/12/template-strings-xregexp.html)
 * [hyperapp](https://www.npmjs.com/package/hyperapp)
