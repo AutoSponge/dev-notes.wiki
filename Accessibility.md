@@ -50,6 +50,7 @@
 - [braille neue](http://brailleneue.com/) combined typeface with braille
 - [colorable](https://colorable.jxnblk.com/) manipulate color
 - [colorbrewer](http://colorbrewer2.org/#type=diverging&scheme=BrBG&n=11) a11y color palettes for data visualization.
+- [image palette](https://github.com/FormidableLabs/image-palette) accessible color palette from image
 - [styled form controls](https://developer.paciellogroup.com/blog/2018/07/short-note-on-the-accessibility-of-styled-form-controls/)
 - [dynamic font color for background](https://css-tricks.com/switch-font-color-for-different-backgrounds-with-css/)
 - [designing a toggle switch UI component](https://www.sarasoueidan.com/blog/toggle-switch-design/)
