@@ -1,3 +1,4 @@
+- [redux-bundler](https://github.com/HenrikJoreteg/redux-bundler) pattern for reuse of redux reducers and associated actions, selectors, etc.
 - [dbdiagram](https://dbdiagram.io/home) database diagraming tool
 - [pg-structure](https://www.pg-structure.com/) reverse engineer postgres database structure
 - [sublet](https://github.com/lukeed/sublet) subscription (? similar to set-state?)
