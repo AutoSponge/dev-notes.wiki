@@ -1,3 +1,4 @@
+- [critical](https://github.com/addyosmani/critical) Extract & Inline Critical-path CSS in HTML pages
 - [lightcrawler](https://github.com/github/lightcrawler) crawl site running lighthouse
 - [perf.rocks](https://perf.rocks/) articles and tools
 - [benny](https://github.com/caderek/benny) simple benchmarking framework
