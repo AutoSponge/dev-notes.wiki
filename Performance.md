@@ -1,3 +1,4 @@
+- [buffer-reuse-pool](https://github.com/mafintosh/buffer-reuse-pool)
 - [speedscope](https://github.com/jlfwong/speedscope#usage) flamegraph for various formats
 - [testmysite](https://www.thinkwithgoogle.com/feature/testmysite/) benchmarked mobile speed score from Google
 - [wedgetail](https://github.com/ojkelly/wedgetail) time functions in node tests
