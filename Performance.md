@@ -1,3 +1,4 @@
+- [speedscope](https://github.com/jlfwong/speedscope#usage) flamegraph for various formats
 - [testmysite](https://www.thinkwithgoogle.com/feature/testmysite/) benchmarked mobile speed score from Google
 - [wedgetail](https://github.com/ojkelly/wedgetail) time functions in node tests
 - [nectar js](https://github.com/NectarJS/nectarjs) JS cross-platform compiler
