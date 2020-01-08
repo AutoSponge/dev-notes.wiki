@@ -1,3 +1,4 @@
+- [30 seconds of css](https://www.30secondsofcode.org/css/p/1)
 - [30 seconds of code](https://github.com/30-seconds/30-seconds-of-code#readme)
 - [math as code (JS)](https://github.com/Jam3/math-as-code)
 - [regexly](https://regexly.chipto.io/) regexp playground
