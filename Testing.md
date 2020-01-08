@@ -1,3 +1,4 @@
+- [js best practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
 - [mobile-friendly](https://search.google.com/test/mobile-friendly) google mobile checker
 - [sass-true](https://github.com/oddbird/true) sass unit tests
 - [puppeteer examples](https://github.com/puppeteer/examples)
