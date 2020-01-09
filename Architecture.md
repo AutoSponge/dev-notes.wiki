@@ -58,6 +58,7 @@
 - [JSONette-html](https://github.com/anywhichway/jasonette-html) native and web app as json
 
 # RPC
+* [remote-function](https://github.com/lindell/remote-function)
 * [groa](https://github.com/GroaJS/groa) gRPC for Koa
 * [message-pack rpc](http://npmjs.com/package/msgpack5rpc)
 * [JSON-RPC](https://github.com/qaap/rpc-websockets)
