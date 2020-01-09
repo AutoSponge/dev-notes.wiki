@@ -1,3 +1,4 @@
+- [types of testing](https://twitter.com/bahmutov/status/1064486474027069441) examples in cypress
 - [taiko](https://github.com/getgauge/taiko) remote control for chrome/chromium
 - [kakapo](https://github.com/devlucky/Kakapo.js) mocking framework with server, router, database
 - [js best practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
