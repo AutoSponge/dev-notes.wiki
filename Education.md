@@ -1,3 +1,4 @@
+- [the mental impact of tech interviews](https://docs.google.com/presentation/d/11KNhc9lcZeTc8OMrT8ABtLHOIf2COKKQ0S-vKqn6JIc/edit#slide=id.g44670d1eb8_0_13)
 - [front-end interview process](https://dev.to/emmawedekind/decoding-the-front-end-interview-process-14dl)
 - [30 seconds of css](https://www.30secondsofcode.org/css/p/1)
 - [30 seconds of code](https://github.com/30-seconds/30-seconds-of-code#readme)
