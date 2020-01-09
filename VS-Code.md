@@ -5,3 +5,4 @@
 - [FOSS version binaries](https://github.com/VSCodium/vscodium)
 - plugin: bracket pair colorizer
 - settings: workbench.fontAliasing: "antialiased"
+  - `editor.codeActionsOnSave: {source.organizeImports: true}`
