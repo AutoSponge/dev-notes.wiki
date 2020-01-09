@@ -1,3 +1,4 @@
+* [discharge](https://github.com/brandonweiss/discharge) deploy static sites to AWS S3
 * [faastjs](https://faastjs.org/) Serverless batch computing made simple
 * [clasp](https://github.com/google/clasp) google apps script
 * [fos](https://github.com/anywhichway/fos) function-oriented server
