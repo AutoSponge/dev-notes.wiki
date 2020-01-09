@@ -48,6 +48,7 @@
 * [msgpack-streams](https://github.com/dominictarr/msgpack-stream)
 * [callbag-html](https://github.com/Risto-Stevcev/callbag-html)
 * [pocket.io](https://github.com/WebReflection/pocket.io) minimalistic replacement for socket.io
+* [clusterWS](https://github.com/ClusterWS/ClusterWS) Lightweight, fast and powerful framework for building scalable WebSocket applications
 * [child process streams](http://2ality.com/2018/05/child-process-streams.html)
 * [async-stream-generator](https://github.com/MattMorgis/async-stream-generator)
 * [callbag](https://github.com/staltz/callbag-basics)
