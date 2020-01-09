@@ -1,3 +1,4 @@
+- [turbo-json-parse](https://github.com/mafintosh/turbo-json-parse)
 - [tmp-cache](https://github.com/lukeed/tmp-cache) es6 LRU cache
 - [fromfrom](https://github.com/tomi/fromfrom) transform sequences (iterables) of data from one format to another
 - [redux-bundler](https://github.com/HenrikJoreteg/redux-bundler) pattern for reuse of redux reducers and associated actions, selectors, etc.
