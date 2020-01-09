@@ -1,4 +1,5 @@
 - [subliminal](https://github.com/gaearon/subliminal/blob/master/README.md)
+- [pull requests](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
 - [night owl](https://github.com/sdras/night-owl-vscode-theme)
 - [comment-tagged-templates](https://marketplace.visualstudio.com/items?itemName=bierner.comment-tagged-templates#overview)
 - [polacode](https://marketplace.visualstudio.com/items?itemName=pnp.polacode) screenshots of code
