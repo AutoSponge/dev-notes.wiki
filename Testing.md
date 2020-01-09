@@ -1,3 +1,4 @@
+- [taiko](https://github.com/getgauge/taiko) remote control for chrome/chromium
 - [kakapo](https://github.com/devlucky/Kakapo.js) mocking framework with server, router, database
 - [js best practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
 - [mobile-friendly](https://search.google.com/test/mobile-friendly) google mobile checker
