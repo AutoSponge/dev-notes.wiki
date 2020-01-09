@@ -6,3 +6,4 @@
 - plugin: bracket pair colorizer
 - settings: workbench.fontAliasing: "antialiased"
   - `editor.codeActionsOnSave: {source.organizeImports: true}`
+- live share
