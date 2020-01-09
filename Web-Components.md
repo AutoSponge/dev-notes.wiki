@@ -1,3 +1,4 @@
+- [progressive menu with details](https://github.com/muan/details-on-details)
 - [h-include](https://github.com/gustafnk/h-include)
 - [canjs](https://github.com/canjs/canjs) StacheElement creates web component from mustache template class
 - [duet](https://www.duetds.com/) duet design system
