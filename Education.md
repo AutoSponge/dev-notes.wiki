@@ -8,6 +8,7 @@
 - [how the interviewee sees it](https://dev.to/sloan/as-an-under-represented-minority-what-do-you-watch-out-for-when-job-hunting-88j)
 - [most clever line of js](https://blog.bloomca.me/2017/11/08/the-most-clever-line-of-javascript.html)
 - [a11y interview](https://scottaohara.github.io/accessibility_interview_questions/)
+- [mock interview questions](https://github.com/charliegerard/mock-interview-questions)
 
 # Tools
 - [rete](https://github.com/retejs/rete) flow-based programming (visual programming)
