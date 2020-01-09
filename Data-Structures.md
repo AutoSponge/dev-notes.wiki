@@ -1,3 +1,4 @@
+- [alasql](https://github.com/agershun/alasql) SQL database in the browser
 - [turbo-json-parse](https://github.com/mafintosh/turbo-json-parse)
 - [tmp-cache](https://github.com/lukeed/tmp-cache) es6 LRU cache
 - [fromfrom](https://github.com/tomi/fromfrom) transform sequences (iterables) of data from one format to another
