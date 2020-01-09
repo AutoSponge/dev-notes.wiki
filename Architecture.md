@@ -127,6 +127,7 @@
 * [express-fp](https://github.com/OliverJAsh/express-fp) type safe handlers for express
 * [resify-cors](https://github.com/Tabcorp/restify-cors-middleware) full w3c spec CORS impl.
 * [electro](https://github.com/pnegahdar/electro) gh-pages self-hosted
+* [hexnut](https://github.com/francisrstokes/hexnut) express/koa like framework for web sockets
 * [razorframe](http://www.razorfra.me/) socket.io + clusters + 
 * [fastify](https://github.com/fastify/fastify)
 * [zeit/next.js](https://github.com/zeit/next.js) server-rendered react apps
