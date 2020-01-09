@@ -1,3 +1,4 @@
+* [simplish](https://www.simplish.org/) simplify/summarize writing
 * [teamprompts](https://teamprompts.com/#/all) prompts for team meetings
 * [docz](https://github.com/pedronauck/docz) mdx-based documentation server
 * [markdown table](https://github.com/wooorm/markdown-table)
