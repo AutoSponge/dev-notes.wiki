@@ -4,3 +4,4 @@
 - [bots for better OSS](https://www.twilio.com/blog/6-bots-better-open-source-project)
 - [synt](https://github.com/brentlintner/synt) find similar functions in souce
 - [badgen](https://badgen.net/) generate badges for repos
+- [signale](https://github.com/klaussinani/signale) custom logger
