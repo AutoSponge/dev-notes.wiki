@@ -1,3 +1,4 @@
+- [toJSON and toHTML](https://gist.github.com/sstur/7379870)
 - [redom](https://github.com/redom/redom/) 2k lib for creating UI
 - [pelo](https://github.com/shuhei/pelo) SSR of tagged template literal dom libraries
 - [lighterhtml](https://github.com/WebReflection/lighterhtml)
