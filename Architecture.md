@@ -1,3 +1,4 @@
+- [redis-streams-aggregator](https://github.com/erulabs/redis-streams-aggregator)
 - [microjs](http://microjs.com/) micro-frameworks and micro-libraries
 - [slonik](https://github.com/gajus/slonik) PostgreSQL client with strict types ([caching](https://dev.to/gajus/a-declarative-way-to-cache-postgresql-queries-using-node-js-4fbo))
 - [ketting](https://github.com/badgateway/ketting) Hypermedia client for javascript supports HAL, JSON:API, Siren, Web Linking (HTTP Link Header)
