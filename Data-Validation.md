@@ -1,3 +1,4 @@
+* [v8n](https://github.com/imbrn/v8n) fluent API. Customizable. Reusable validation library
 * [schm](https://github.com/diegohaz/schm) composable JSON schemas
 * [simdjson](https://github.com/lemire/simdjson) parse/validate json at high speed (C++)
 * [joqular](https://github.com/anywhichway/joqular) JOQULAR (JavaScript Object Query Language Representation) for JSON data matching, transformation, validation and extraction
