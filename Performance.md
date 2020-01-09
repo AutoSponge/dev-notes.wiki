@@ -1,3 +1,4 @@
+- [quicklink](https://github.com/GoogleChromeLabs/quicklink) prefetch in idle time
 - [progressive tooling](https://progressivetooling.com/)
 - [serviceworker recipies](https://serviceworke.rs/)
 - [imaging-heap](https://github.com/filamentgroup/imaging-heap) cli tool to check responsive image markup
