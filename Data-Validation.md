@@ -1,3 +1,4 @@
+* [forgJs](https://github.com/oussamahamdaoui/forgJs) lightweight validator
 * [v8n](https://github.com/imbrn/v8n) fluent API. Customizable. Reusable validation library
 * [schm](https://github.com/diegohaz/schm) composable JSON schemas
 * [simdjson](https://github.com/lemire/simdjson) parse/validate json at high speed (C++)
