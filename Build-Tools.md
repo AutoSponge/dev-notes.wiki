@@ -1,3 +1,4 @@
+* [modern script loading](https://jasonformat.com/modern-script-loading/)
 * [fusebox](https://github.com/fuse-box/fuse-box) fast js bundler/loader with a comprehensive API 
 * [lighthouse action](https://github.com/treosh/lighthouse-ci-action/) gh action for lighthouse ci
 * [scripty](https://github.com/testdouble/scripty) npm scripts helper
