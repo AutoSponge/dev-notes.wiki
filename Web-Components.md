@@ -1,3 +1,4 @@
+- [how to publish wc to npm](https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/)
 - [lwc](https://lwc.dev/) lightning (salesforce)
 - [tatl](https://github.com/hankchizljaw/tatl)
 - [ui5 (SAP)](https://github.com/sap/ui5-webcomponents) enterprise wc
