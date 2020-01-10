@@ -1,3 +1,4 @@
+- [speaking guide](https://www.cfpland.com/guides/speaking/)
 - [gist-press](https://gist-press.com/)
 - [pinker](https://github.com/WithoutHaste/Pinker) UML and class diagrams
 - [speak-extension](https://github.com/charliegerard/speak-extension) auto caption extension
