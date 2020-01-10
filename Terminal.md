@@ -1,3 +1,4 @@
+- [iTerm2 setup](https://www.stefanjudis.com/blog/declutter-emojify-and-prettify-your-iterm2-terminal/)
 - [cliffy](https://github.com/drew-y/cliffy) Framework for Interactive CLIs
 - [terminal-kit](https://github.com/cronvel/terminal-kit)
 - [ipt](https://github.com/ruyadorno/ipt) interactive pipe to
