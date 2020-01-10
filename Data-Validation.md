@@ -1,3 +1,4 @@
+* [normalizr](https://github.com/paularmstrong/normalizr) nested JSON object schemas
 * [mikro-orm](https://github.com/mikro-orm/mikro-orm) TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns
 * [forgJs](https://github.com/oussamahamdaoui/forgJs) lightweight validator
 * [v8n](https://github.com/imbrn/v8n) fluent API. Customizable. Reusable validation library
