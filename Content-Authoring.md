@@ -1,3 +1,4 @@
+- [paperbits](https://demo.paperbits.io/) draggable content authoring (a11y issues w/ keyboard from quick test)
 - [alistapart style guide](https://alistapart.com/about/style-guide/)
 - [accessibility for content creators](https://caitlinthefirst.github.io/)
 - [basecamp policies](https://github.com/basecamp/policies) good example policy files
