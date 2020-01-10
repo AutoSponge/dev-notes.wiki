@@ -1,3 +1,4 @@
+- [npkill](https://github.com/voidcosmos/npkill)
 - [codemods](https://medium.com/onfido-tech/metaprogramming-in-javascript-with-jscodeshift-8c72ae56759c) with [jscodeshift](https://github.com/facebook/jscodeshift)
 - [esprint](https://github.com/pinterest/esprint) faster eslint runner (parallel)
 - ["buildless" development](https://dev.to/open-wc/on-the-bleeding-edge-3cb8), [another](https://formidable.com/blog/2019/no-build-step/)
