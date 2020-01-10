@@ -1,3 +1,4 @@
+- [wouter](https://github.com/molefrog/wouter) router with hooks
 - [inclusive-sortable-table](https://github.com/benrobertsonio/react-inclusive-sortable-table)
 - [reach-ui](https://reacttraining.com/reach-ui/) accessible components
 - [esx](https://github.com/esxjs/esx) JSX alternative based on tagged templates
