@@ -1,3 +1,5 @@
+- [webhint](https://marketplace.visualstudio.com/items?itemName=webhint.vscode-webhint) uses axe-core
+- [web a11y](https://marketplace.visualstudio.com/items?itemName=MaxvanderSchee.web-accessibility) uses regexp pattern checks
 - [subliminal](https://github.com/gaearon/subliminal/blob/master/README.md)
 - [pull requests](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
 - [night owl](https://github.com/sdras/night-owl-vscode-theme)
