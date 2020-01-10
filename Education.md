@@ -1,3 +1,4 @@
+- [farmhash](https://github.com/lovell/farmhash) Node.js implementation of FarmHash, Google's family of high performance hash functions
 - [stream visualizer](https://whatwg-stream-visualizer.glitch.me/)
 - [the mental impact of tech interviews](https://docs.google.com/presentation/d/11KNhc9lcZeTc8OMrT8ABtLHOIf2COKKQ0S-vKqn6JIc/edit#slide=id.g44670d1eb8_0_13)
 - [front-end interview process](https://dev.to/emmawedekind/decoding-the-front-end-interview-process-14dl)
