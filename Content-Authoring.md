@@ -1,3 +1,4 @@
+- [alistapart style guide](https://alistapart.com/about/style-guide/)
 - [accessibility for content creators](https://caitlinthefirst.github.io/)
 - [basecamp policies](https://github.com/basecamp/policies) good example policy files
 - [some advice on alt text](https://twitter.com/RobotHugsComic/status/949324465191694337)
