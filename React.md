@@ -1,4 +1,4 @@
-- 📄[thinking in hooks](https://wattenberger.com/blog/react-hooks)
+- 📄[thinking in hooks](https://wattenberger.com/blog/react-hooks) and [usehooks](https://usehooks.com/)
 - [publish to npm](https://www.twilio.com/blog/release-custom-react-component-hook-effect-npm-package)
 - [wouter](https://github.com/molefrog/wouter) router with hooks
 - [inclusive-sortable-table](https://github.com/benrobertsonio/react-inclusive-sortable-table)
