@@ -1,3 +1,4 @@
+- [betterer](https://github.com/phenomnomnominal/betterer) make incremental changes to the codebase
 - [was-tdd](https://github.com/bahmutov/was-tdd) checks out tests and code separately (good for bug fix PR)
 - [relative paths in node](https://gist.github.com/branneman/8048520)
 - dependabot (github marketplace)
