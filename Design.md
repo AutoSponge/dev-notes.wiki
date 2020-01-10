@@ -1,3 +1,4 @@
+- [every-layout](https://every-layout.dev/)
 - [uibot](https://www.uibot.app/) generated design
 - [css snippets](https://justmarkup.com/articles/2018-03-27-collection-of-css-snippets/)
 - [fontdrop](https://fontdrop.info/) explain font data
