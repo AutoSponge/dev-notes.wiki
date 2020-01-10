@@ -1,3 +1,4 @@
+- [interviewing lessons](https://firstround.com/review/my-lessons-from-interviewing-400-engineers-over-three-startups/)
 - [JavaScript for impatient programmers](https://exploringjs.com/impatient-js) ebook
 - [explaining streams](https://johnlindquist.com/explaining-streams-to-rich-harris)
 - [goalkicker](https://goalkicker.com/) free programming ebooks
