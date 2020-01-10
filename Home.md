@@ -15,6 +15,9 @@
 # Productivity
 - [cerebroapp](https://cerebroapp.com/) productivity app for mac/windows with JS api
 
+# Color Theory/Code Stuff
+- [HSL RGB](https://blog.logrocket.com/how-to-manipulate-css-colors-with-javascript-fb547113a1b8/)
+
 # hashy
 - [JSONCrush](https://github.com/KilledByAPixel/JSONCrush) Compress JSON into URL friendly strings
 - [itty bitty](https://github.com/alcor/itty-bitty)
