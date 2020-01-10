@@ -1,3 +1,4 @@
+- [autoserver](https://github.com/ehmicky/autoserver) Create a full-featured REST/GraphQL API from a configuration file
 - [cube.js](https://github.com/cube-js/cube.js) Open Source Analytics Framework (multi-stage SQL query generation)
 - [alasql](https://github.com/agershun/alasql) SQL database in the browser
 - [turbo-json-parse](https://github.com/mafintosh/turbo-json-parse)
