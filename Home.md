@@ -6,6 +6,7 @@
 - [css reference](https://cssreference.io/)
 - [software engineering code of ethics](https://ethics.acm.org/code-of-ethics/software-engineering-code/)
 - [graspjs](http://www.graspjs.com/) search and modify code (AST)
+- [bundlephobia](https://bundlephobia.com/) find the cost of adding a npm package to your bundle
 
 # note taking
 - https://github.com/zadam/trilium
