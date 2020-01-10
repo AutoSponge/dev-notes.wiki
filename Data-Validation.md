@@ -6,7 +6,7 @@
 * [simdjson](https://github.com/lemire/simdjson) parse/validate json at high speed (C++)
 * [joqular](https://github.com/anywhichway/joqular) JOQULAR (JavaScript Object Query Language Representation) for JSON data matching, transformation, validation and extraction
 * [joi](https://github.com/hapijs/joi) object schema validation
-* [yup](https://github.com/jquense/yup) object schema validation (smaller)
+* [yup](https://github.com/jquense/yup) object schema validation (smaller) [json schema to yup](https://www.npmjs.com/package/json-schema-to-yup)
 * [schema-typed](https://github.com/rsuite/schema-typed)
 * [promised-hooks](https://github.com/sebelga/promised-hooks#readme) AOP for apis
 * [ow](https://github.com/sindresorhus/ow) function argument validation
