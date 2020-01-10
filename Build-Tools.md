@@ -1,3 +1,4 @@
+* [snowpack](https://www.snowpack.dev/#optimizing-for-production) generate `/web_modules` automatically from deps
 * [modern script loading](https://jasonformat.com/modern-script-loading/)
 * [fusebox](https://github.com/fuse-box/fuse-box) fast js bundler/loader with a comprehensive API 
 * [lighthouse action](https://github.com/treosh/lighthouse-ci-action/) gh action for lighthouse ci
