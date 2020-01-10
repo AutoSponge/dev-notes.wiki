@@ -1,3 +1,4 @@
+- [explaining streams](https://johnlindquist.com/explaining-streams-to-rich-harris)
 - [goalkicker](https://goalkicker.com/) free programming ebooks
 - [farmhash](https://github.com/lovell/farmhash) Node.js implementation of FarmHash, Google's family of high performance hash functions
 - [stream visualizer](https://whatwg-stream-visualizer.glitch.me/)
