@@ -1,3 +1,4 @@
+- [detect memory leaks with puppeteer](https://media-codings.com/articles/automatically-detect-memory-leaks-with-puppeteer)
 - [types of testing](https://twitter.com/bahmutov/status/1064486474027069441) examples in cypress
 - [taiko](https://github.com/getgauge/taiko) remote control for chrome/chromium
 - [kakapo](https://github.com/devlucky/Kakapo.js) mocking framework with server, router, database
