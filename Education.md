@@ -1,3 +1,4 @@
+- [JavaScript for impatient programmers](https://exploringjs.com/impatient-js) ebook
 - [explaining streams](https://johnlindquist.com/explaining-streams-to-rich-harris)
 - [goalkicker](https://goalkicker.com/) free programming ebooks
 - [farmhash](https://github.com/lovell/farmhash) Node.js implementation of FarmHash, Google's family of high performance hash functions
