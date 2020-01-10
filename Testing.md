@@ -1,3 +1,4 @@
+- [qawolf](https://github.com/qawolf/qawolf) QA Wolf is a free and open source library to create Puppeteer/Jest browser tests and run them in CI
 - [fakingoose](https://github.com/faboulaws/fakingoose) mongoose schemas generating test data
 - [jest-dom](https://github.com/testing-library/jest-dom) custom matchers for dom
 - [detect memory leaks with puppeteer](https://media-codings.com/articles/automatically-detect-memory-leaks-with-puppeteer)
