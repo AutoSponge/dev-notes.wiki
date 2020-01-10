@@ -53,6 +53,7 @@ convert [crooked](https://github.com/jbtronics/CrookedStyleSheets) to node and a
 - [guide to frameworks](https://javascriptreport.com/the-ultimate-guide-to-javascript-frameworks/)
 
 # Other
+* [npmfs](https://github.com/g-harel/npmfs) explore npm source files (helpful when no linked repo)
 * [devrel](https://medium.com/glitch/a-developer-relations-bill-of-rights-21381920e273) developer relations
 * [emojilib](https://github.com/koddsson/emojilib)
 * [regexly](https://regexly.chipto.io/) helps writing regexp
