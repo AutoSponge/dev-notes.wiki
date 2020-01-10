@@ -190,6 +190,7 @@
 
 # Client-side
 * [sarus](https://sarus.anephenix.com/) websocket client
+* [websocket as promised](https://github.com/vitalets/websocket-as-promised)
 * [gio](https://gonzalo123.com/2014/12/01/enclosing-socket-io-websocket-connection-inside-a-html5-sharedworker/) sharedworker websockets
 * [idb keyval](https://github.com/jakearchibald/idb-keyval) db for service worker
 * [duet](https://github.com/colingourlay/duet) multithread apps with web workers
