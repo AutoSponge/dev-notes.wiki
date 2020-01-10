@@ -1,4 +1,4 @@
-- ["buildless" development](https://dev.to/open-wc/on-the-bleeding-edge-3cb8)
+- ["buildless" development](https://dev.to/open-wc/on-the-bleeding-edge-3cb8), [another](https://formidable.com/blog/2019/no-build-step/)
 - [custom builds with webpack context](https://medium.com/front-end-weekly/custom-builds-with-webpack-e15f0f0fdd34)
 - [watchme](https://github.com/vsoch/watchme) watches web pages for changes
 - [dumper](https://github.com/ziishaned/dumper.js) pretty variable inspector for your Node.js applications
