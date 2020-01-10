@@ -5,6 +5,7 @@
 - [html reference](https://htmlreference.io/)
 - [css reference](https://cssreference.io/)
 - [software engineering code of ethics](https://ethics.acm.org/code-of-ethics/software-engineering-code/)
+- [graspjs](http://www.graspjs.com/) search and modify code (AST)
 
 # note taking
 - https://github.com/zadam/trilium
