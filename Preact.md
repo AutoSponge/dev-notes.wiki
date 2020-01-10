@@ -1,3 +1,4 @@
+* [ssr-hydration](https://glitch.com/edit/#!/htm-preact-ssr-hydration)
 * [preact-cli](https://github.com/developit/preact-cli) PWA
 * [preconf](https://github.com/synacor/preconf) partially apply props
 * [i18n](https://github.com/synacor/preact-i18n)
