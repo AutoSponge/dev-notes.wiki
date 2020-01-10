@@ -1,3 +1,4 @@
+- [style-sheet](https://github.com/giuseppeg/style-sheet) Fast styles in JavaScript with support for static CSS extraction.
 - [every-layout](https://every-layout.dev/)
 - [uibot](https://www.uibot.app/) generated design
 - [css snippets](https://justmarkup.com/articles/2018-03-27-collection-of-css-snippets/)
