@@ -1,2 +1,3 @@
 - [midime](https://midi-me.glitch.me/) ML + midi
 - [browser audio tips](https://slides.com/jesseharlin/audio-in-the-browser-protips)
+- [rfxgen](https://github.com/raysan5/rfxgen) sound effects generator
