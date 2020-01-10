@@ -4,6 +4,7 @@
 - [a11ysupport](https://a11ysupport.io/)
 - [html reference](https://htmlreference.io/)
 - [css reference](https://cssreference.io/)
+- [caniemail](https://www.caniemail.com/)
 - [software engineering code of ethics](https://ethics.acm.org/code-of-ethics/software-engineering-code/)
 - [graspjs](http://www.graspjs.com/) search and modify code (AST)
 - [bundlephobia](https://bundlephobia.com/) find the cost of adding a npm package to your bundle
