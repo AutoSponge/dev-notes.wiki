@@ -9,6 +9,7 @@
 * [z](https://z-pattern-matching.github.io/) pattern matching lib (similar to where-filter)
 
 # Async
+* [async-mutex](https://www.npmjs.com/package/async-mutex) locking mechanism across threads
 * [cockatiel](https://github.com/connor4312/cockatiel) express policies such as Backoff, Retry, Circuit Breaker, Timeout, Bulkhead Isolation, and Fallback. Inspired by .NET Polly
 * [backoff and retry promises](https://philbooth.me/blog/back-off-and-retry-using-javascript-arrays-and-promises)
 * [awaity](https://github.com/asfktz/Awaity.js)
