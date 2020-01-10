@@ -1,3 +1,4 @@
+- [preloadable workers](https://gist.github.com/developit/567dde2346d785b2628224fddbf6783c)
 - [quicklink](https://github.com/GoogleChromeLabs/quicklink) prefetch in idle time
 - [progressive tooling](https://progressivetooling.com/)
 - [serviceworker recipies](https://serviceworke.rs/)
