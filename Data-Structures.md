@@ -1,3 +1,4 @@
+- [sqliterally](https://github.com/terkelg/sqliterally) Lightweight SQL query builder
 - [treeverse](https://github.com/npm/treeverse) Walk any kind of tree structure depth- or breadth-first
 - [json-complete](https://github.com/cierelabs/json-complete) better serialization of types and circular refs
 - [autoserver](https://github.com/ehmicky/autoserver) Create a full-featured REST/GraphQL API from a configuration file
