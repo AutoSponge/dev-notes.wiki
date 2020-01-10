@@ -1,3 +1,4 @@
+- [socless](https://twilio-labs.github.io/socless/) SOCless is a serverless framework built to help security teams easily automate their incident response and operations processes
 - [3rd-party CSS attacks](https://jakearchibald.com/2018/third-party-css-is-not-safe/)
 - [detect.location](https://github.com/KrauseFx/detect.location) using iOS photos access to get location data
 - [metasploit](https://www.offensive-security.com/metasploit-unleashed/) free ethical hacking course
