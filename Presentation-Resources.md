@@ -1,3 +1,4 @@
+- [pinker](https://github.com/WithoutHaste/Pinker) UML and class diagrams
 - [speak-extension](https://github.com/charliegerard/speak-extension) auto caption extension
 - [praise](https://github.com/tejasq/jsconf-eu-2018-slides) control slides with SpeechRecognition API
 - [powerpoint tips](https://twitter.com/ea_accessible/status/968592657848193024)
