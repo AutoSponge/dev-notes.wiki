@@ -1,3 +1,4 @@
+* [publish to npm with github actions](https://juffalow.com/javascript/publish-npm-package-with-github-actions)
 * [snowpack](https://www.snowpack.dev/#optimizing-for-production) generate `/web_modules` automatically from deps
 * [modern script loading](https://jasonformat.com/modern-script-loading/)
 * [fusebox](https://github.com/fuse-box/fuse-box) fast js bundler/loader with a comprehensive API 
