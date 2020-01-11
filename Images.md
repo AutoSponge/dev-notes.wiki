@@ -1,3 +1,4 @@
+- [exifer](https://github.com/terkelg/exifer) image metadata library
 - [sharp](https://github.com/lovell/sharp) resize images in node
 - [looks-same](https://github.com/gemini-testing/looks-same)
 - [merge-images](https://github.com/lukechilds/merge-images) merge image layers in browser
