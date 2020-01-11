@@ -1,3 +1,4 @@
+- [config alexjs](https://dev.to/unmock/setting-up-the-alex-js-language-linter-in-your-project-3bpl)
 - [prettier config](https://glebbahmutov.com/blog/configure-prettier-in-vscode/)
 - [npkill](https://github.com/voidcosmos/npkill)
 - [codemods](https://medium.com/onfido-tech/metaprogramming-in-javascript-with-jscodeshift-8c72ae56759c) with [jscodeshift](https://github.com/facebook/jscodeshift)
