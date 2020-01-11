@@ -1,3 +1,4 @@
+* [web sockets shared workers](https://ayushgp.github.io/scaling-websockets-using-sharedworkers/) cross-tab design
 * [kv-storage](https://developers.google.com/web/updates/2019/03/kv-storage) built-in module replacing localStorage
 * [web share api](https://codeburst.io/the-web-share-api-is-here-cb651d84eccd)
 * [cache api](https://jsbin.com/yibivak/edit?html,output) browser [caches](https://developer.mozilla.org/en-US/docs/Web/API/CacheStorage) for use in window or worker
