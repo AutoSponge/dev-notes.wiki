@@ -19,6 +19,16 @@
 # Forms
 * [ppk on native validations](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
 
+# Speech Recognition
+```js
+x = new webkitSpeechRecognition()
+x.continuous = true
+x.interimResults = true
+x.onresult = x => console.log(x.results[0][0].transcript)
+x.start()
+
+```
+
 # HTML, CSS, JS, DOM
 * [dialog polyfill](https://github.com/GoogleChrome/dialog-polyfill)
 * [pup](https://github.com/ericchiang/pup) parsing HTML at the command line
