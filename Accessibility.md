@@ -1,3 +1,4 @@
+- [single paragraph contrast](https://css-tricks.com/a-whole-bunch-of-places-to-consider-contrast-in-a-single-paragraph/?utm_content=111232843&utm_medium=social&utm_source=twitter&hss_channel=tw-105846806)
 - JAWS [aria support](https://freedomscientific.github.io/VFO-standards-support/aria.html) [html support](https://freedomscientific.github.io/VFO-standards-support/html.html)
 - [planning accessible event](https://www.americanbar.org/content/dam/aba/administrative/mental_physical_disability/Accessible_Meetings_Toolkit.authcheckdam.pdf)
 - [disability etiquette guide](https://www.unitedspinal.org/disability-etiquette/)
