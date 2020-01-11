@@ -237,6 +237,7 @@
 - [ebay-font](https://github.com/eBay/ebay-font) font loading utility
 
 # Typography
+- [fluid type sizing with css var](https://hankchizljaw.com/wrote/custom-property-controlled-fluid-type-sizing/)
 - [fonts for data](https://www.typography.com/blog/fonts-for-complex-data)
 - [font inspector](https://opentype.js.org/)
 - [font-smooth](https://www.zachleat.com/web/font-smooth/)
