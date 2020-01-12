@@ -1,3 +1,4 @@
+- [streamline icons](https://streamlineicons.com/free/) 3000 free svg icons
 - [exifer](https://github.com/terkelg/exifer) image metadata library
 - [sharp](https://github.com/lovell/sharp) resize images in node
 - [looks-same](https://github.com/gemini-testing/looks-same)
