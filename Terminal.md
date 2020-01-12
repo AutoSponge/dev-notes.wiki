@@ -1,3 +1,4 @@
+- [arg](https://github.com/zeit/arg) simple argument parsing
 - [iTerm2 setup](https://www.stefanjudis.com/blog/declutter-emojify-and-prettify-your-iterm2-terminal/)
 - [cliffy](https://github.com/drew-y/cliffy) Framework for Interactive CLIs
 - [terminal-kit](https://github.com/cronvel/terminal-kit)
