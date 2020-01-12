@@ -1,3 +1,4 @@
+- [rewrap](https://marketplace.visualstudio.com/items?itemName=stkb.rewrap) better line wrap for comments
 - [webhint](https://marketplace.visualstudio.com/items?itemName=webhint.vscode-webhint) uses axe-core
 - [web a11y](https://marketplace.visualstudio.com/items?itemName=MaxvanderSchee.web-accessibility) uses regexp pattern checks
 - [subliminal](https://github.com/gaearon/subliminal/blob/master/README.md)
