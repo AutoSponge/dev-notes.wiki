@@ -1,3 +1,4 @@
+- [increase parallel workers in node](https://blog.plaid.com/how-we-parallelized-our-node-service-by-30x/)
 - [preloadable workers](https://gist.github.com/developit/567dde2346d785b2628224fddbf6783c)
 - [quicklink](https://github.com/GoogleChromeLabs/quicklink) prefetch in idle time
 - [progressive tooling](https://progressivetooling.com/)
