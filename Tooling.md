@@ -1,3 +1,5 @@
+- [0x](https://www.npmjs.com/package/0x) single-command flamegraph profiling. 
+Discover the bottlenecks and hot paths in your code, with flamegraphs.
 - [config alexjs](https://dev.to/unmock/setting-up-the-alex-js-language-linter-in-your-project-3bpl)
 - [prettier config](https://glebbahmutov.com/blog/configure-prettier-in-vscode/)
 - [npkill](https://github.com/voidcosmos/npkill)
