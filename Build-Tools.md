@@ -1,3 +1,4 @@
+* [axe pipelines](https://github.com/microsoft/axe-pipelines-samples) Azure + Axe
 * [publish to npm with github actions](https://juffalow.com/javascript/publish-npm-package-with-github-actions)
 * [snowpack](https://www.snowpack.dev/#optimizing-for-production) generate `/web_modules` automatically from deps
 * [modern script loading](https://jasonformat.com/modern-script-loading/)
