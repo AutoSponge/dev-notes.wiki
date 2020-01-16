@@ -230,8 +230,9 @@
 * [chrome-ui samples](https://github.com/GoogleChrome/ui-element-samples)
 * [svg-sprite](https://github.com/jkphl/svg-sprite) node tool
 
-# Responsive Emails
-* [mjml article](https://www.smashingmagazine.com/2017/01/making-responsive-html-email-coding-easy-with-mjml/)
+# Emails
+* [email is good](https://email-is-good.com/) general email advice
+* [mjml article](https://www.smashingmagazine.com/2017/01/making-responsive-html-email-coding-easy-with-mjml/) Responsive emails
 
 # Fonts
 - [ebay-font](https://github.com/eBay/ebay-font) font loading utility
