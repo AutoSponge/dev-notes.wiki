@@ -1,3 +1,4 @@
+- [serviceworkies](https://serviceworkies.com/) HTML5 game (free) about service workers
 - [Techtonica curriculum](https://github.com/Techtonica/curriculum) collection of learning from new programmers
 - [interviewing lessons](https://firstround.com/review/my-lessons-from-interviewing-400-engineers-over-three-startups/)
 - [JavaScript for impatient programmers](https://exploringjs.com/impatient-js) ebook
