@@ -1,3 +1,4 @@
+- [V](https://vlang.io/) small, fast, C-speed language (similar to Go)
 - [monitoring performance with the pagespeed insights api](https://dev.to/addyosmani/monitoring-performance-with-the-pagespeed-insights-api-33k7)
 - [increase parallel workers in node](https://blog.plaid.com/how-we-parallelized-our-node-service-by-30x/)
 - [preloadable workers](https://gist.github.com/developit/567dde2346d785b2628224fddbf6783c)
