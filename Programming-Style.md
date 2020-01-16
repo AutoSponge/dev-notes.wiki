@@ -9,6 +9,7 @@
 * [z](https://z-pattern-matching.github.io/) pattern matching lib (similar to where-filter)
 
 # Async
+* [underdash](https://surma.github.io/underdash/) array methods equivalent in iterators
 * [streams with async iteration](https://2ality.com/2019/11/nodejs-streams-async-iteration.html)
 * [timequeue](https://github.com/fent/timequeue.js)
 * [revocable queue](https://github.com/getify/revocable-queue)
