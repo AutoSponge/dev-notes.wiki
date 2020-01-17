@@ -8,6 +8,7 @@
 - [software engineering code of ethics](https://ethics.acm.org/code-of-ethics/software-engineering-code/) or [here](https://www.acm.org/code-of-ethics)
 - [graspjs](http://www.graspjs.com/) search and modify code (AST)
 - [bundlephobia](https://bundlephobia.com/) find the cost of adding a npm package to your bundle
+- [transform.tools](https://transform.tools/) 
 
 # note taking
 - https://github.com/zadam/trilium
