@@ -1,3 +1,4 @@
+- [responsive grid with no media queries](https://hankchizljaw.com/wrote/create-a-responsive-grid-layout-with-no-media-queries-using-css-grid/)
 - [7 GUIs](https://eugenkiss.github.io/7guis/) A GUI Programming Benchmark
 - [style-sheet](https://github.com/giuseppeg/style-sheet) Fast styles in JavaScript with support for static CSS extraction.
 - [every-layout](https://every-layout.dev/)
