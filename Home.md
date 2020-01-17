@@ -9,6 +9,7 @@
 - [graspjs](http://www.graspjs.com/) search and modify code (AST)
 - [bundlephobia](https://bundlephobia.com/) find the cost of adding a npm package to your bundle
 - [transform.tools](https://transform.tools/) 
+- [snippet generator](https://snippet-generator.app/) generate snippets for IDE
 
 # note taking
 - https://github.com/zadam/trilium
