@@ -104,6 +104,7 @@
 * [crypto-async](https://github.com/ronomon/crypto-async)
 * [napajs](https://github.com/Microsoft/napajs) Microsoft multithreaded js runtime
 * [node worker nodes](https://github.com/allegro/node-worker-nodes)
+* [comlink-loader](https://github.com/GoogleChromeLabs/comlink-loader) load modules to a worker
 
 # benchmarker
 - [esbench](https://esbench.com/)
