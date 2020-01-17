@@ -70,6 +70,7 @@
 * [Guide to using WHATWG streams](https://www.sitepen.com/blog/2017/10/02/a-guide-to-faster-web-app-io-and-data-operations-with-streams/)
 
 # Object-oriented (OOP)
+* [enum pattern](https://2ality.com/2020/01/enum-pattern.html)
 * [endow](https://www.npmjs.com/package/endow) super/sub classing with mixins
 * [extending es6 built-ins](http://exploringjs.com/es6/ch_symbols.html#_well-known-symbols)
 
