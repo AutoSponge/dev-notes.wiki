@@ -4,3 +4,4 @@
 - https://github.com/json-schema-faker/json-schema-faker
 
 - [pagedraw](https://pagedraw.io)
+- [es-dev-server](https://www.npmjs.com/package/es-dev-server/) dev server based on modern standards
