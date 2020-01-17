@@ -1,3 +1,4 @@
+- [intro to apis course](https://github.com/craigsdennis/intro-to-apis-course)
 - [grasshopper](https://grasshopper.app/) beginner coding app from google
 - [serviceworkies](https://serviceworkies.com/) HTML5 game (free) about service workers
 - [Techtonica curriculum](https://github.com/Techtonica/curriculum) collection of learning from new programmers
