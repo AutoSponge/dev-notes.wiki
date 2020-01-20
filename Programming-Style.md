@@ -85,6 +85,7 @@
 - [rhei](https://github.com/brodavi/rhei.js)
 
 # Functional
+* [crocks](https://crocks.dev/) collection of well known Algebraic Data Types
 * [FPO](https://github.com/getify/FPO) functional methods like ramda but with named arguments
 * [combinators](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
 * [futil-js](https://github.com/smartprocure/futil-js) functional utilities
