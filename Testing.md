@@ -1,3 +1,4 @@
+- [newman](https://www.npmjs.com/package/newman) run postman test collections from the cli
 - [playwright](https://github.com/Microsoft/playwright) Node library to automate Chromium, Firefox and WebKit browsers (similar to puppeteer)
 - [octo](https://github.com/MozillaSecurity/octo) fuzzing (faker/chance) library from mozilla
 - [oxygen](http://oxygenhq.org/) open source framework and tool-set built on top of Appium, WebdriverIO, and Selenium that significantly simplifies writing and running web automation tests
