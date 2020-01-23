@@ -1,3 +1,4 @@
+- [free training exercise](https://accessibility.blog.gov.uk/2020/01/14/training-people-to-do-accessibility-reviews/) gov.uk fake goose sighting site with a11y errors
 - [free edx a11y course](https://www.edx.org/course/web-accessibility-introduction)
 - [intro to apis course](https://github.com/craigsdennis/intro-to-apis-course)
 - [grasshopper](https://grasshopper.app/) beginner coding app from google
