@@ -10,6 +10,8 @@
 - [bundlephobia](https://bundlephobia.com/) find the cost of adding a npm package to your bundle
 - [transform.tools](https://transform.tools/) 
 - [snippet generator](https://snippet-generator.app/) generate snippets for IDE
+- [node.green](https://node.green/)
+- [es compat](https://kangax.github.io/compat-table/es6/)
 
 # note taking
 - https://github.com/zadam/trilium
