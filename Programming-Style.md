@@ -42,6 +42,7 @@
 * [promise-fun](https://github.com/sindresorhus/promise-fun) collection of promise tools and patterns
 
 # Streams
+* [readable-stream](https://github.com/nodejs/readable-stream) Node-core streams for userland
 * [JSONStream](https://www.npmjs.com/package/JSONStream)
 * [into-stream](https://github.com/sindresorhus/into-stream) Convert a string/promise/array/iterable/buffer/typedarray/arraybuffer/object into a stream
 * [pull-stream](https://github.com/pull-stream/pull-stream) minimal streams
