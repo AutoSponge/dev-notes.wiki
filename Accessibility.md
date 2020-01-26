@@ -1,3 +1,4 @@
+- :book:[accessible office docs](https://pressbooks.library.ryerson.ca/docs/_
 - [color-add](http://www.coloradd.net/) adds symbols to colors
 - [SAPC](https://www.myndex.com/SAPC/) another method for calculating color contrast
 - [single paragraph contrast](https://css-tricks.com/a-whole-bunch-of-places-to-consider-contrast-in-a-single-paragraph/?utm_content=111232843&utm_medium=social&utm_source=twitter&hss_channel=tw-105846806)
