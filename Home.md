@@ -12,6 +12,7 @@
 - [snippet generator](https://snippet-generator.app/) generate snippets for IDE
 - [node.green](https://node.green/)
 - [es compat](https://kangax.github.io/compat-table/es6/)
+- [nodejs.dev](https://nodejs.dev/)
 
 # note taking
 - https://github.com/zadam/trilium
