@@ -54,6 +54,7 @@
 * [proppy](https://github.com/fahad19/proppy) composed props for components
 
 # needs category
+* [reduxology](https://github.com/nebrius/reduxology)
 * [SOLID](https://github.com/solid/solid)
 * [rdflib](https://github.com/linkeddata/rdflib.js) read/write rdf sparql n3
 * [redux codesplitting](http://nicolasgallagher.com/redux-modules-and-code-splitting/) redux reducer registry
