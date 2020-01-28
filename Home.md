@@ -14,6 +14,7 @@
 - [es compat](https://kangax.github.io/compat-table/es6/)
 - [nodejs.dev](https://nodejs.dev/)
 - [tiny-helpers](https://tiny-helpers.dev/) from [Stefan Judis](https://www.stefanjudis.com/)
+- [javascript.info](https://javascript.info/)
 
 # note taking
 - https://github.com/zadam/trilium
