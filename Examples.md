@@ -1,3 +1,4 @@
+* [nodetube](https://nodetube.live/) self-hosted youtube clone
 * [manyverse](https://github.com/staltz/manyverse) cyclejs, dat, multi-platform
 * [realworld example app](https://github.com/sveltejs/realworld)
 * [PWA in preact](https://github.com/feross/bitmidi.com) - bitmidi
