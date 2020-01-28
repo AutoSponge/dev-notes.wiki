@@ -1,3 +1,4 @@
+- [usePersistedState hook](https://codesandbox.io/s/quirky-jackson-bfd0c)
 - [measuring performance](https://www.debugbear.com/blog/measuring-react-app-performance) and [profiling](https://building.calibreapp.com/debugging-react-performance-with-react-16-and-chrome-devtools-c90698a522ad)
 - 📄[thinking in hooks](https://wattenberger.com/blog/react-hooks) and [usehooks](https://usehooks.com/) and [closer look at hooks](https://www.codebeast.dev/react-memoize-hooks-useRef-useCallback-useMemo/)
 - [publish to npm](https://www.twilio.com/blog/release-custom-react-component-hook-effect-npm-package)
