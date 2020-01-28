@@ -1,7 +1,7 @@
 - 📄 [axesslab](https://axesslab.com/accessible-datepickers/)
 - 📄 [webaxe](http://www.webaxe.org/accessible-date-pickers/)
 - 📄 [gov.uk patterns](https://design-system.service.gov.uk/patterns/dates/)
-- 🔨 :atom: [how-to react](https://blog.logrocket.com/how-to-build-an-accessible-date-picker-component-in-react/)
+- 📄 🔨 :atom: [how-to react](https://blog.logrocket.com/how-to-build-an-accessible-date-picker-component-in-react/)
 - 🎥 [Designing a Date Field](https://www.youtube.com/watch?v=jFDRXVs44bo)
 
 ## Good Examples
