@@ -2,6 +2,7 @@
 - 📄 [webaxe](http://www.webaxe.org/accessible-date-pickers/)
 - 📄 [gov.uk patterns](https://design-system.service.gov.uk/patterns/dates/)
 - 🔨 :atom: [how-to react](https://blog.logrocket.com/how-to-build-an-accessible-date-picker-component-in-react/)
+- 🎥 [Designing a Date Field](https://www.youtube.com/watch?v=jFDRXVs44bo)
 
 ## Good Examples
 - ⚙️ [whatsock](http://whatsock.com/tsg/Coding%20Arena/ARIA%20Date%20Pickers/ARIA%20Date%20Picker%20(Basic)/demo.htm)
