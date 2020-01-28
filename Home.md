@@ -13,6 +13,7 @@
 - [node.green](https://node.green/)
 - [es compat](https://kangax.github.io/compat-table/es6/)
 - [nodejs.dev](https://nodejs.dev/)
+- [tiny-helpers](https://tiny-helpers.dev/) from [Stefan Judis](https://www.stefanjudis.com/)
 
 # note taking
 - https://github.com/zadam/trilium
