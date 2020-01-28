@@ -1,3 +1,4 @@
+- [jest + puppeteer](https://jestjs.io/docs/en/puppeteer)
 - [miragejs](https://github.com/miragejs/miragejs) API and app prototyping tool
 - [newman](https://www.npmjs.com/package/newman) run postman test collections from the cli
 - [playwright](https://github.com/Microsoft/playwright) Node library to automate Chromium, Firefox and WebKit browsers (similar to puppeteer)
