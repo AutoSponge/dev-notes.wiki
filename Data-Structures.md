@@ -1,3 +1,4 @@
+- [JSON-LD](https://github.com/digitalbazaar/jsonld.js) JSON-ld in JS
 - [nano-sql](https://github.com/ClickSimply/Nano-SQL) universal layer for node and browser
 - [sqliterally](https://github.com/terkelg/sqliterally) Lightweight SQL query builder
 - [treeverse](https://github.com/npm/treeverse) Walk any kind of tree structure depth- or breadth-first
