@@ -1,3 +1,4 @@
+* [htm + hooks](https://codepen.io/developit/pen/NWPorQg?editors=0110)
 * [ssr-hydration](https://glitch.com/edit/#!/htm-preact-ssr-hydration)
 * [preact-cli](https://github.com/developit/preact-cli) PWA
 * [preconf](https://github.com/synacor/preconf) partially apply props
