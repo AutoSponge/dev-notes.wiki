@@ -71,6 +71,7 @@ x.start()
 * [microformats](http://microformats.org/wiki/microformats2)
   * [guide](http://html5doctor.com/microformats/)
   * [microdata](http://html5doctor.com/microdata/)
+  * [microdata and accessibility (readability mode)](https://scottvinkle.me/blogs/blog/how-html-microdata-helps-with-accessibility)
 * [AMP](https://developers.google.com/structured-data/carousels/top-stories#markup_specification)
 
 # Digital Publications (DPUB)
