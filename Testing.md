@@ -1,3 +1,4 @@
+- [jest-lite](https://github.com/kvendrik/jest-lite) jest (minimal) in the browser
 - [jest + puppeteer](https://jestjs.io/docs/en/puppeteer)
 - [miragejs](https://github.com/miragejs/miragejs) API and app prototyping tool
 - [newman](https://www.npmjs.com/package/newman) run postman test collections from the cli
