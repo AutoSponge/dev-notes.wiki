@@ -1,0 +1,6 @@
+- https://developer.visa.com/pages/accessibility
+- https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/
+- http://www.bbc.co.uk/accessibility/guides/
+- https://accessibility.voxmedia.com/
+- https://accessibility.digital.gov/
+- https://www.w3.org/WAI/tips/writing/
