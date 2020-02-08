@@ -57,6 +57,7 @@
 - [iplayer wireframes from bbc](https://www.smashingmagazine.com/2015/02/bbc-iplayer-accessibility-case-study/)
 - [how-to bbc](https://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 - [sketch app resource](https://www.sketchappsources.com/free-source/3929-accessibility-annotation-bluelines-sketch-freebie-resource.html)
+- [wireframe (smashing mag)](https://www.smashingmagazine.com/2016/11/wireframe-perfectionist-guide/)
 
 # CSS snippets
 - [collection](https://justmarkup.com/log/2018/03/collection-of-css-snippets/)
