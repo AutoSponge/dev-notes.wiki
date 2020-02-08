@@ -1,3 +1,4 @@
+- [logging in node](https://itnext.io/ultimate-guide-to-concurrent-logging-in-node-js-4e47bd2eae37)
 - [wombat-dressing-room](https://github.com/GoogleCloudPlatform/wombat-dressing-room) team publishing proxy for npm
 - [betterer](https://github.com/phenomnomnominal/betterer) make incremental changes to the codebase
 - [was-tdd](https://github.com/bahmutov/was-tdd) checks out tests and code separately (good for bug fix PR)
