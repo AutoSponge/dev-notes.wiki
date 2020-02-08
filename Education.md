@@ -8,6 +8,7 @@
 - [Techtonica curriculum](https://github.com/Techtonica/curriculum) collection of learning from new programmers
 - [interviewing lessons](https://firstround.com/review/my-lessons-from-interviewing-400-engineers-over-three-startups/)
 - [a11y interview questions](https://medium.com/swlh/accessibility-job-auditions-e09112aa5405)
+- [a11y interview questions (Scott O'hara)](https://scottaohara.github.io/accessibility_interview_questions/)
 - [JavaScript for impatient programmers](https://exploringjs.com/impatient-js) ebook
 - [explaining streams](https://johnlindquist.com/explaining-streams-to-rich-harris)
 - [goalkicker](https://goalkicker.com/) free programming ebooks
