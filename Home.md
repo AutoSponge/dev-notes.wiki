@@ -1,4 +1,5 @@
 # Core Dev Tools
+- [explain shell](https://explainshell.com/)
 - [devdocs](https://devdocs.io/)
 - [caniuse](https://caniuse.com/)
 - [whocanuse](https://whocanuse.com/)
