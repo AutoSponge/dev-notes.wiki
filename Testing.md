@@ -1,3 +1,4 @@
+- [baretest](https://github.com/volument/baretest) minimalist test runner
 - [jest-lite](https://github.com/kvendrik/jest-lite) jest (minimal) in the browser
 - [jest + puppeteer](https://jestjs.io/docs/en/puppeteer)
 - [miragejs](https://github.com/miragejs/miragejs) API and app prototyping tool
