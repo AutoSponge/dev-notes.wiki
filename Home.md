@@ -17,6 +17,7 @@
 - [nodejs.dev](https://nodejs.dev/)
 - [tiny-helpers](https://tiny-helpers.dev/) from [Stefan Judis](https://www.stefanjudis.com/)
 - [javascript.info](https://javascript.info/)
+- [mybrowser](https://mybrowser.fyi/)
 
 # note taking
 - https://github.com/zadam/trilium
