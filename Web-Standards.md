@@ -1,3 +1,4 @@
+* [SSE example](https://gist.github.com/rauschma/5ac9c3b8ed708f244ad1f3ef6e6721cb)
 * [browser 2020](https://github.com/luruke/browser-2020) list of "new" APIs
 * [web sockets shared workers](https://ayushgp.github.io/scaling-websockets-using-sharedworkers/) cross-tab design
 * [kv-storage](https://developers.google.com/web/updates/2019/03/kv-storage) built-in module replacing localStorage
