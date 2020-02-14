@@ -1,3 +1,4 @@
+- [cli best practices](https://github.com/lirantal/nodejs-cli-apps-best-practices)
 - [qp](https://github.com/paybase/qp) query-pipe: command-line (ND)JSON querying
 - [arg](https://github.com/zeit/arg) simple argument parsing
 - [iTerm2 setup](https://www.stefanjudis.com/blog/declutter-emojify-and-prettify-your-iterm2-terminal/)
