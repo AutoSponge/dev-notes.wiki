@@ -1,3 +1,4 @@
+* [rollup plugin visualizer](https://github.com/btd/rollup-plugin-visualizer)
 * [esbuild](https://github.com/evanw/esbuild) fast bundle written in go
 * [ci/cd with docker](https://www.taniarascia.com/continuous-integration-pipeline-docker/)
 * [eslint tree-shaking](https://github.com/lukastaegert/eslint-plugin-tree-shaking)
