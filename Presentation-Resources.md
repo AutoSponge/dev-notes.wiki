@@ -1,3 +1,4 @@
+- [cli slides](https://github.com/joellord/cli-slides)
 - [speaking guide](https://www.cfpland.com/guides/speaking/)
 - [gist-press](https://gist-press.com/)
 - [pinker](https://github.com/WithoutHaste/Pinker) UML and class diagrams
