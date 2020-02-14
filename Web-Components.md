@@ -1,4 +1,4 @@
-- [lion](https://github.com/ing-bank/lion) ING's library
+- [lion](https://github.com/ing-bank/lion) ING's library ([guide](https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/))
 - [accessible components](https://github.com/scottaohara/accessible_components)
 - [working with form controls](https://web.dev/more-capable-form-controls/)
 - [how to publish wc to npm](https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/)
