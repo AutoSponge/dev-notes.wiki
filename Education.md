@@ -1,3 +1,4 @@
+- [Typeof NaN quiz](https://quiz.typeofnan.dev/)
 - [big-o](https://alligator.io/js/big-o-notation/)
 - [roadmaps (frontend)](https://roadmap.sh/frontend)
 - [learnyounode](https://www.npmjs.com/package/learnyounode)
