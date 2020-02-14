@@ -1,3 +1,4 @@
+- [gatsby starter book](https://github.com/SaraVieira/gatsby-starter-book) make EPUB book
 - [open chakra](https://openchakra.app/) visual editor
 - [build a calendar picker](https://blog.logrocket.com/how-to-build-an-accessible-date-picker-component-in-react/)
 - [usePersistedState hook](https://codesandbox.io/s/quirky-jackson-bfd0c)
