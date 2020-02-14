@@ -1,3 +1,4 @@
+- [express openapi validator](https://github.com/cdimascio/express-openapi-validator)
 - [lumberjack](https://github.com/JakePartusch/lumberjack) playwright + axe
 - [baretest](https://github.com/volument/baretest) minimalist test runner
 - [jest-lite](https://github.com/kvendrik/jest-lite) jest (minimal) in the browser
