@@ -1,3 +1,4 @@
+- [open chakra](https://openchakra.app/) visual editor
 - [build a calendar picker](https://blog.logrocket.com/how-to-build-an-accessible-date-picker-component-in-react/)
 - [usePersistedState hook](https://codesandbox.io/s/quirky-jackson-bfd0c)
 - [measuring performance](https://www.debugbear.com/blog/measuring-react-app-performance) and [profiling](https://building.calibreapp.com/debugging-react-performance-with-react-16-and-chrome-devtools-c90698a522ad)
