@@ -1,3 +1,4 @@
+* [ci/cd with docker](https://www.taniarascia.com/continuous-integration-pipeline-docker/)
 * [eslint tree-shaking](https://github.com/lukastaegert/eslint-plugin-tree-shaking)
 * [github actions advent calendar](https://edwardthomson.com/blog/github_actions_advent_calendar.html)
 * [fnm](https://github.com/Schniz/fnm) like nvm but uses reasonML
