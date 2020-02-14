@@ -1,3 +1,4 @@
+- [(massive) resources list](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html)
 - [autocomplete](https://adamsilver.io/articles/building-an-accessible-autocomplete-control/)
 - [mobile a11y](https://mobilea11y.com/resources/)
 - [a11y workshop](https://github.com/marcysutton/js-a11y-workshop) by marcy sutton
