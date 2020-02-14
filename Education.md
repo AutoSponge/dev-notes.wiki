@@ -1,3 +1,4 @@
+- [big-o](https://alligator.io/js/big-o-notation/)
 - [roadmaps (frontend)](https://roadmap.sh/frontend)
 - [learnyounode](https://www.npmjs.com/package/learnyounode)
 - [free training exercise](https://accessibility.blog.gov.uk/2020/01/14/training-people-to-do-accessibility-reviews/) gov.uk fake goose sighting site with a11y errors
