@@ -1,3 +1,4 @@
+- [mirage](https://miragejs.com/) API mocking library
 - [express openapi validator](https://github.com/cdimascio/express-openapi-validator)
 - [lumberjack](https://github.com/JakePartusch/lumberjack) playwright + axe
 - [baretest](https://github.com/volument/baretest) minimalist test runner
