@@ -1,3 +1,4 @@
+* [phoenix](https://github.com/kasper/phoenix) lightweight macOS/OS X window and app manager scriptable with JavaScript
 * [m-cli](https://github.com/rgcr/m-cli) cli management of mac osx
 * [libui](https://github.com/parro-it/libui-node) native ui for node
 * [hammerspoon](http://www.hammerspoon.org/) lua scripting for mac
