@@ -18,6 +18,7 @@
 - [tiny-helpers](https://tiny-helpers.dev/) from [Stefan Judis](https://www.stefanjudis.com/)
 - [javascript.info](https://javascript.info/)
 - [mybrowser](https://mybrowser.fyi/)
+- [wai-aria 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/)
 
 # note taking
 - https://github.com/zadam/trilium
