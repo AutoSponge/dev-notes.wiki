@@ -1,0 +1,2 @@
+- [random encounters](http://www.campaignmastery.com/blog/random-enc-tables-mosw/)
+- [city generator](https://watabou.itch.io/medieval-fantasy-city-generator)
