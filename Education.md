@@ -1,3 +1,4 @@
+- [JS Garden](https://bonsaiden.github.io/JavaScript-Garden/)
 - [web dev quiz](http://davidshariff.com/quiz/)
 - [JS interview questions](https://dev.to/macmacky/70-javascript-interview-questions-5gfi)
 - [Typeof NaN quiz](https://quiz.typeofnan.dev/)
