@@ -1,3 +1,4 @@
+- [learn js for free](https://diydevs.com/learn-javascript/)
 - [JS Garden](https://bonsaiden.github.io/JavaScript-Garden/)
 - [web dev quiz](http://davidshariff.com/quiz/)
 - [JS interview questions](https://dev.to/macmacky/70-javascript-interview-questions-5gfi)
