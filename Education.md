@@ -1,3 +1,4 @@
+- [JS interview questions](https://dev.to/macmacky/70-javascript-interview-questions-5gfi)
 - [Typeof NaN quiz](https://quiz.typeofnan.dev/)
 - [big-o](https://alligator.io/js/big-o-notation/)
 - [roadmaps (frontend)](https://roadmap.sh/frontend)
