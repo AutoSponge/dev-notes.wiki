@@ -19,6 +19,8 @@
 - [javascript.info](https://javascript.info/)
 - [mybrowser](https://mybrowser.fyi/)
 - [wai-aria 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/)
+- [JAWS support](https://freedomscientific.github.io/VFO-standards-support/html.html)
+- [Powermapper support matrix](https://www.powermapper.com/tests/screen-readers/elements/)
 
 # note taking
 - https://github.com/zadam/trilium
