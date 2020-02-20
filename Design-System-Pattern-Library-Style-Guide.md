@@ -4,3 +4,14 @@
 - [deque heuristics](https://drive.google.com/file/d/1GYlEqdOxq7RdKxG_Od7GzrBh_iYEfNBY/view)
 - [microsoft design](https://www.microsoft.com/design)
 - [BBC GEL](https://www.bbc.co.uk/gel)
+- [guide to design systems](https://www.invisionapp.com/inside-design/guide-to-design-systems/)
+- [why build a design system](https://www.uxpin.com/studio/ebooks/design-systems-why-build-one/) (ebook)
+- [building design at scale](https://theblog.adobe.com/introducing-spectrum-adobe-building-design-system-scale/) (Adobe)
+- [building a visual language](https://airbnb.design/building-a-visual-language/) (Airbnb)
+- [building UI design systems](https://medium.com/@notannamolly/building-ui-design-system-fb5dc5b58dc5)
+- [design systems](https://devchat.tv/js-jabber/jsj-397-design-systems-with-kaelig-deloumeau-prigent/) JS Jabber podcast
+- [what how why](https://www.adobe.com/products/xd/design-systems/design-systems-what-how-why.html) (ebook)
+- [building future](https://css-tricks.com/design-systems-building-future/) (css-tricks)
+- [invest in design systems](https://www.invisionapp.com/inside-design/design-systems-value/)
+- Examples
+  - [shopify](https://polaris.shopify.com/)
