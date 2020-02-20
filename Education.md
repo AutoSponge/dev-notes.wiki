@@ -1,3 +1,4 @@
+- [front-end masters handbook (2019)](https://frontendmasters.com/books/front-end-handbook/2019/)
 - [a11y courses](https://github.com/mgifford/a11y-courses) list (paid/free)
 - [memory leaks](https://nolanlawson.com/2020/02/19/fixing-memory-leaks-in-web-applications/)
 - [learn js for free](https://diydevs.com/learn-javascript/)
