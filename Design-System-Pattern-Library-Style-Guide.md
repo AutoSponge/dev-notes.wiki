@@ -16,3 +16,7 @@
 - [invest in design systems](https://www.invisionapp.com/inside-design/design-systems-value/)
 - Examples
   - [shopify](https://polaris.shopify.com/)
+
+## Pattern Library
+- [why bother](https://boagworld.com/design/pattern-library/)
+
