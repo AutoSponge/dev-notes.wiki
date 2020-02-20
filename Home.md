@@ -5,6 +5,7 @@
 - [whocanuse](https://whocanuse.com/)
 - [a11ysupport](https://a11ysupport.io/)
 - [html reference](https://htmlreference.io/)
+- [html5 accessibility](https://www.html5accessibility.com/)
 - [css reference](https://cssreference.io/)
 - [caniemail](https://www.caniemail.com/)
 - [software engineering code of ethics](https://ethics.acm.org/code-of-ethics/software-engineering-code/) or [here](https://www.acm.org/code-of-ethics)
