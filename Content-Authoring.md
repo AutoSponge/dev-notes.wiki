@@ -28,6 +28,8 @@
 - [forcing correct pronunciation](https://www.levelaccess.com/zip-z-p-z-p-forcing-correct-pronunciation-screen-readers/)
 
 # Tools
+- [vale](https://errata-ai.gitbook.io/vale/)
+  - [microsoft example](https://github.com/errata-ai/Microsoft)
 - [pandoc](http://pandoc.org/) convert various markdown formats
 - [remarkdown](https://fvsch.com/code/remarkdown/) style html like it's markdown
 - [readable.io](https://readable.io/)
