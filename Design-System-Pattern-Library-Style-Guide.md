@@ -1,3 +1,4 @@
+- [creating a design system language](https://speckyboy.com/creating-design-system-language/)
 - [design language system](https://uxplanet.org/design-language-system-d438f4aa30e0)
 - [designsytems.com](https://www.designsystems.com/)
 - [building design systems](https://www.smashingmagazine.com/2018/03/building-design-systems-to-improve-work/)
