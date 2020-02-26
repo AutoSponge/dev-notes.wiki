@@ -1,3 +1,4 @@
+- [umn libraries design system](https://umnlibraries.github.io/design-system/)
 - [design ops handbook](https://www.designbetter.co/designops-handbook/introducing-designops)
 - [design systems handbook](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
 - [guide to design systems](https://www.invisionapp.com/inside-design/guide-to-design-systems/)
