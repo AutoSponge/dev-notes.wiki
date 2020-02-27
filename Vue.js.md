@@ -1,3 +1,4 @@
+- [awesome a11y vue](https://github.com/vue-a11y/awesome-a11y-vue)
 - [reactivity in vue2/vue3](https://www.vuemastery.com/blog/Reactivity-Vue2-vs-Vue3/)
 - [accessible routing](https://marcus.io/blog/improved-accessible-routing-vuejs)
 - [component style guide](https://github.com/pablohpsilva/vuejs-component-style-guide)
