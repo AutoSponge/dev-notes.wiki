@@ -1,5 +1,6 @@
 # Core Dev Tools
 - [explain shell](https://explainshell.com/)
+- [front-end tools](https://github.com/enBonnet/Frontend-Tools)
 - [devdocs](https://devdocs.io/)
 - [caniuse](https://caniuse.com/)
 - [whocanuse](https://whocanuse.com/)
