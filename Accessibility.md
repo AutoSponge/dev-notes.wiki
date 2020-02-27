@@ -1,3 +1,4 @@
+- [WCAG summary in plain english](https://theappbusiness.github.io/accessibility-guidelines/)
 - [accessible microcopy](https://www.invisionapp.com/inside-design/writing-accessible-microcopy/)
 - [stark](https://www.getstark.co/pricing/index.html) a11y tools for design UX tools
 - [get started with a11y](https://trailhead.salesforce.com/en/content/learn/trails/get-started-with-web-accessibility) salesforce trailhead
