@@ -1,3 +1,4 @@
+* [guide to proper use of animation](https://uxdesign.cc/the-ultimate-guide-to-proper-use-of-animation-in-ux-10bd98614fa9)
 * [zeu](https://github.com/shzlw/zeu) live dashboard
 * [scrolldir](https://github.com/dollarshaveclub/scrolldir)
 * [layout and mobile views](http://samsarajs.org/)
