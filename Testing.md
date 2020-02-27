@@ -1,3 +1,4 @@
+- [writing good gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)
 - [mirage](https://miragejs.com/) API mocking library
 - [express openapi validator](https://github.com/cdimascio/express-openapi-validator)
 - [lumberjack](https://github.com/JakePartusch/lumberjack) playwright + axe
