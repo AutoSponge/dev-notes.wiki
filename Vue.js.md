@@ -1,3 +1,4 @@
+- [reactivity in vue2/vue3](https://www.vuemastery.com/blog/Reactivity-Vue2-vs-Vue3/)
 - [accessible routing](https://marcus.io/blog/improved-accessible-routing-vuejs)
 - [component style guide](https://github.com/pablohpsilva/vuejs-component-style-guide)
 - [using directives](https://css-tricks.com/power-custom-directives-vue/)
