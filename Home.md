@@ -1,5 +1,5 @@
 # Core Dev Tools
-- [rendering](https://developers.google.com/web/updates/2019/02/rendering-on-the-web)
+- [rendering](https://developers.google.com/web/updates/2019/02/rendering-on-the-web) cheatsheet
 - [cleancss tools](https://www.cleancss.com/) encode, decode, convert, format
 - [awesomejs](https://awesomejs.dev/)
 - [explain shell](https://explainshell.com/)
