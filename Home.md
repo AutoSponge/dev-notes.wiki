@@ -1,4 +1,5 @@
 # Core Dev Tools
+- [awesomejs](https://awesomejs.dev/)
 - [explain shell](https://explainshell.com/)
 - [front-end tools](https://github.com/enBonnet/Frontend-Tools)
 - [devdocs](https://devdocs.io/)
