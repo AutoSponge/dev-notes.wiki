@@ -19,6 +19,7 @@
 - [send](https://github.com/pillarjs/send) accept-range support
 - [netflux](https://coast-team.github.io/netflux/) mesh network for node and browser
 - [kafka for async communication](https://blog.codeship.com/using-apache-kafka-for-asynchronous-communication-in-microservices/)
+- [samsa](https://github.com/trivago/samsa) node.js stream manipulation of event sources
 - [campkit](https://github.com/getcampsite/campkit) serverless microservices with decorators
 - [stacks cli](https://github.com/WeiChiaChang/stacks-cli) stack analysis from command line
 - [boardgame.io](https://github.com/google/boardgame.io)
