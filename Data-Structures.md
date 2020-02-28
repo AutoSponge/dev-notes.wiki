@@ -67,6 +67,7 @@
 * [immer](https://github.com/mweststrate/immer) immutable state
 * [dot-prop immutable](https://github.com/debitoor/dot-prop-immutable)
 * [levelgraph](https://github.com/levelgraph/levelgraph) graph db based on leveldb
+* [levelDB Awesome](https://github.com/Level/awesome)
 * [system designer](https://designfirst.io/designer/)
 * [ODM - system runtime](https://github.com/design-first/system-runtime)
 * [S.js](https://github.com/adamhaile/S) seems very similar to set-state
