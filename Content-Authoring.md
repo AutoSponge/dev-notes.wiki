@@ -1,3 +1,4 @@
+- [w2c writing tips](https://www.w3.org/WAI/tips/writing/)
 - [accessible microcopy](https://www.invisionapp.com/inside-design/writing-accessible-microcopy/)
 - [paperbits](https://demo.paperbits.io/) draggable content authoring (a11y issues w/ keyboard from quick test)
 - [alistapart style guide](https://alistapart.com/about/style-guide/)
