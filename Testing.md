@@ -1,3 +1,4 @@
+- [spec-check](https://github.com/concept-not-found/spec-check) write tests in markdown (similar to jsmd)
 - [puppeteer-recorder](https://www.npmjs.com/package/puppeteer-recorder) record .webm video
 - [cypress video](https://docs.cypress.io/guides/guides/screenshots-and-videos.html#Videos) record video of cypress test
 - [last-hit](https://github.com/last-hit-aab/last-hit) puppeteer recorder and playback
