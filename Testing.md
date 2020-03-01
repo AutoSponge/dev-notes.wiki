@@ -1,3 +1,4 @@
+- [boo-test](https://github.com/rektide/boo-test) simple test runner with readable cases
 - [spec-check](https://github.com/concept-not-found/spec-check) write tests in markdown (similar to jsmd)
 - [puppeteer-recorder](https://www.npmjs.com/package/puppeteer-recorder) record .webm video
 - [cypress video](https://docs.cypress.io/guides/guides/screenshots-and-videos.html#Videos) record video of cypress test
