@@ -1,3 +1,4 @@
+* [google tech writing course](https://developers.google.com/tech-writing)
 * [remark-codesandbox](https://github.com/kevin940726/remark-codesandbox)
 * [simplish](https://www.simplish.org/) simplify/summarize writing
 * [teamprompts](https://teamprompts.com/#/all) prompts for team meetings
