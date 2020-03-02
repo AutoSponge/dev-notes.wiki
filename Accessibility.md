@@ -1,3 +1,4 @@
+- [html the inaccessible parts](https://daverupert.com/2020/02/html-the-inaccessible-parts/)
 - [google disability support team](https://support.google.com/accessibility/answer/7641084?visit_id=636758142434830157-2331324576&rd=1#disability-support)
 - [user testing with disabled people](https://frozenrockets.nl/articles/en/user-testing-with-disabled-people) guide
 - [accessible graphics](https://accessabilly.com/accessible-content-part-5-accessible-graphics/)
