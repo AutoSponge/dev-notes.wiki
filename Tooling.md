@@ -1,3 +1,4 @@
+- [metrics, logs, and traces in js](https://www.swyx.io/writing/js-tools-metrics-logs-traces/)
 - [0x](https://www.npmjs.com/package/0x) single-command flamegraph profiling. 
 Discover the bottlenecks and hot paths in your code, with flamegraphs.
 - [config alexjs](https://dev.to/unmock/setting-up-the-alex-js-language-linter-in-your-project-3bpl)
