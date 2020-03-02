@@ -8,6 +8,7 @@
 
 
 ## Other
+- [jsdoctest](https://github.com/yamadapc/jsdoctest) jsdoc examples as doctests
 - [xplain](https://github.com/bahmutov/xplain) uses unit tests as examples
 - [last-hit](https://github.com/last-hit-aab/last-hit) puppeteer recorder and playback
 - [writing good gherkin](https://techbeacon.com/app-dev-testing/better-behavior-driven-development-4-rules-writing-good-gherkin)
