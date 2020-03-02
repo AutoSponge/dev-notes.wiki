@@ -48,6 +48,10 @@
 - [remarkable](https://github.com/jonschlinkert/remarkable) markdown converter
 
 # Guides
+- [apple style guide](https://help.apple.com/applestyleguide)
+- [google style guide](https://developers.google.com/style)
+- [google technical writing](https://developers.google.com/tech-writing)
+- [microsoft style guide](https://docs.microsoft.com/en-us/style-guide/welcome/)
 - [ux writing like google](https://uxplanet.org/ux-writing-how-to-do-it-like-google-with-this-powerful-checklist-e263cc37f5f1)
 - [plain words](https://speakerdeck.com/biggeidea)
 - [microcopy](https://blog.prototypr.io/7-guidelines-for-writing-accessible-microcopy-8d52575f5d8e)
