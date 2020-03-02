@@ -8,6 +8,7 @@
 
 
 ## Other
+- [google testing blog](https://testing.googleblog.com/)
 - [jsdoctest](https://github.com/yamadapc/jsdoctest) jsdoc examples as doctests
 - [xplain](https://github.com/bahmutov/xplain) uses unit tests as examples
 - [last-hit](https://github.com/last-hit-aab/last-hit) puppeteer recorder and playback
