@@ -27,6 +27,10 @@
 - [JAWS support](https://freedomscientific.github.io/VFO-standards-support/html.html)
 - [Powermapper support matrix](https://www.powermapper.com/tests/screen-readers/elements/)
 
+click fires on mouseup (after mousedown on the same element)
+click fires on keydown for ENTER
+click fires on keyup for SPACE
+
 # note taking
 - https://github.com/zadam/trilium
 - https://github.com/jermolene/tiddlywiki5
