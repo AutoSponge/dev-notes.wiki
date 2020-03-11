@@ -1,3 +1,4 @@
+- [accessibility for designers](https://uxdesign.cc/web-accessibility-standards-an-overview-for-designers-1a4d39f2fe5e)
 - [leonardocolor](https://leonardocolor.io/?colorKeys=%236fa7ff&base=ffffff&ratios=3%2C4.5&mode=CAM02) powerful color tool
 - [AccessAbility 2: A Practical Handbook on Accessible Graphic Design](https://www.rgd.ca/resources/accessibility/access)
 - [toolbox toolbox](https://toolboxtoolbox.com/)
