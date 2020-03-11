@@ -1,3 +1,4 @@
+- [kong](https://github.com/Kong/kong) api gateway (lua)
 - [wolkenkit](https://github.com/thenativeweb/wolkenkit) CQRS event sourcing toolkit
 - [redis-streams-aggregator](https://github.com/erulabs/redis-streams-aggregator)
 - [microjs](http://microjs.com/) micro-frameworks and micro-libraries
