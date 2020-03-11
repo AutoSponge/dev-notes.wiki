@@ -1,3 +1,4 @@
+* [webpack federated modules](https://itnext.io/webpack-5-module-federation-a-game-changer-to-javascript-architecture-bcdd30e02669) explanation blog post
 * [size limit](https://github.com/ai/size-limit) set threshold for js files
 * [rollup plugin visualizer](https://github.com/btd/rollup-plugin-visualizer)
 * [esbuild](https://github.com/evanw/esbuild) fast bundle written in go
