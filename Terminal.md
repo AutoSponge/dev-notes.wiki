@@ -1,3 +1,4 @@
+- [CLUI](https://github.com/replit/clui) pattern of putting GUI into the terminal
 - [cli best practices](https://github.com/lirantal/nodejs-cli-apps-best-practices)
 - [qp](https://github.com/paybase/qp) query-pipe: command-line (ND)JSON querying
 - [arg](https://github.com/zeit/arg) simple argument parsing
