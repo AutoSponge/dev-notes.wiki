@@ -1,3 +1,4 @@
+- [webhint](https://github.com/webhintio/hint) scans sites for accessibility, security, perf, etc.
 - [metrics, logs, and traces in js](https://www.swyx.io/writing/js-tools-metrics-logs-traces/)
 - [0x](https://www.npmjs.com/package/0x) single-command flamegraph profiling. 
 Discover the bottlenecks and hot paths in your code, with flamegraphs.
