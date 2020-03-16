@@ -22,7 +22,7 @@
 - JAWS [aria support](https://freedomscientific.github.io/VFO-standards-support/aria.html) [html support](https://freedomscientific.github.io/VFO-standards-support/html.html)
 - [planning accessible event](https://www.americanbar.org/content/dam/aba/administrative/mental_physical_disability/Accessible_Meetings_Toolkit.authcheckdam.pdf)
 - [disability etiquette guide](https://www.unitedspinal.org/disability-etiquette/)
-- [cboard](https://github.com/cboard-org) alternative communication in browser
+- [cboard](https://github.com/cboard-org) alternative communication in browser (pictures, visual, nonverbal)
 - [osmi](https://osmihelp.org/) open source mental illness (resources for tech community) [preso](https://speakerdeck.com/xiehan/jsconfis-empathy-as-a-service-supporting-mental-health-in-the-tech-workplace)
 - [notifications](https://inclusive-components.design/notifications/) ARIA live messages
 - [accessible font features](https://twitter.com/arnauddelafosse/status/968152203839115264)
