@@ -38,6 +38,10 @@
 - [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/) and [aria charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [reduced motion](https://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/) using picture element
 
+# user testing
+- [fable](https://www.makeitfable.com/)
+- [dac](http://digitalaccessibilitycentre.org/)
+
 # needs review
 - [colorbrindly](https://github.com/oftheheadland/Colorblindly) chrome extension simulating color blindness
 - [interview questions](https://scottaohara.github.io/accessibility_interview_questions/)
