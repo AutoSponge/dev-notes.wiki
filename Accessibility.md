@@ -1,3 +1,4 @@
+- [a11y axioms](https://github.com/accessibility/Axioms)
 - [accessibility for designers](https://uxdesign.cc/web-accessibility-standards-an-overview-for-designers-1a4d39f2fe5e)
 - [html the inaccessible parts](https://daverupert.com/2020/02/html-the-inaccessible-parts/)
 - [google disability support team](https://support.google.com/accessibility/answer/7641084?visit_id=636758142434830157-2331324576&rd=1#disability-support)
