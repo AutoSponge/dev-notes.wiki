@@ -1,3 +1,4 @@
+- [bash scripting guide](https://www.taniarascia.com/how-to-create-and-use-bash-scripts/)
 - [CLUI](https://github.com/replit/clui) pattern of putting GUI into the terminal
 - [cli best practices](https://github.com/lirantal/nodejs-cli-apps-best-practices)
 - [qp](https://github.com/paybase/qp) query-pipe: command-line (ND)JSON querying
