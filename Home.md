@@ -6,6 +6,7 @@
 - [front-end tools](https://github.com/enBonnet/Frontend-Tools)
 - [devdocs](https://devdocs.io/)
 - [caniuse](https://caniuse.com/)
+- [caniunicode](https://mathiasbynens.github.io/caniunicode/)
 - [whocanuse](https://whocanuse.com/)
 - [a11ysupport](https://a11ysupport.io/)
 - [html reference](https://htmlreference.io/)
