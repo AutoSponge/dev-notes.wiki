@@ -1,3 +1,4 @@
+- [webcaptioner](https://webcaptioner.com/) captions in browser
 - [powerpoint accessibility](https://webaim.org/techniques/powerpoint/)
 - [cli slides](https://github.com/joellord/cli-slides)
 - [speaking guide](https://www.cfpland.com/guides/speaking/)
