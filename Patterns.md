@@ -1,3 +1,7 @@
+## Snackbar
+
+- [the problem with snackbars](https://adamsilver.io/articles/the-problem-with-snackbars-and-what-to-use-instead/)
+
 ## Drag and Drop
 
 - [nngroup research](https://www.nngroup.com/articles/drag-drop/)
