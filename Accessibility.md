@@ -1,3 +1,4 @@
+- [JAWS test system in aws workspaces](https://www.24a11y.com/2017/build-cloud-hosted-accessibility-testing-windows-computer-using-amazon-workspaces/)
 - [display modes](https://a11yproject.com/posts/operating-system-and-browser-accessibility-display-modes/)
 - [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
 - [results of tools test](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
