@@ -1,0 +1,32 @@
+## Focus Management
+- [gatsby improvement](https://www.gatsbyjs.org/blog/2020-02-10-accessible-client-side-routing-improvements/)
+- [gatsby research](https://www.gatsbyjs.org/blog/2019-07-11-user-testing-accessible-client-routing/)
+- [aria-activedescendant research](https://zellwk.com/blog/element-focus-vs-aria-activedescendant/)
+
+## Hamburger
+- [example](https://codepen.io/marcysutton/pen/JoQqVw)
+
+### Hamburger Design Checklist
+
+01 — Can we avoid a hamburger icon and show navigation as is?
+02 — If not, what icon do we choose to indicate navigation?
+03 — Is the icon + padding large enough for comfortable tapping?
+04 — Will the icon be at top right, bottom right or floating?
+05 — Can we push the icon down by placing logo on the top?
+06 — What happens when the user clicks/taps on the icon?
+07 — Will nav items appear as full page/partial overlay or slide-in?
+08 — If we use slide-in, do they appear above or below the header?
+09 — How will the icon change on tap or on click?
+10 — Will we have some sort of animation or transition on click?
+11 — What happens when the user opens both search and hamburger?
+12 — Do we expose critical navigation by default on desktop/mobile?
+13 — Can users tap on the same spot to open/close navigation?
+
+## Modal
+- [micro modal](https://github.com/ghosh/Micromodal) {validate}
+
+## Notification
+- [aria-live research](https://moiety.me/research/aria-live/)
+- [toast](https://adrianroselli.com/2020/01/defining-toast-messages.html)
+
+
