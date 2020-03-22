@@ -1,3 +1,9 @@
+## Cards
+
+- [inaccessible cards](https://www.htmhell.dev/17-inaccessible-cards/)
+- [block links are bad](https://css-tricks.com/block-links-are-a-pain-and-maybe-just-a-bad-idea/)
+- [block links, cards](https://adrianroselli.com/2020/02/block-links-cards-clickable-regions-etc.html)
+
 ## Focus Management
 - [gatsby improvement](https://www.gatsbyjs.org/blog/2020-02-10-accessible-client-side-routing-improvements/)
 - [gatsby research](https://www.gatsbyjs.org/blog/2019-07-11-user-testing-accessible-client-routing/)
