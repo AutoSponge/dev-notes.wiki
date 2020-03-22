@@ -1,3 +1,4 @@
+- [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
 - [results of tools test](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 - [using aria-live](https://bitsofco.de/using-aria-live/)
 - [accessibility vs aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa)
