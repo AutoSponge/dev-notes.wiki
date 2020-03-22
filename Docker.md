@@ -1,0 +1,1 @@
+- [scratch node](https://github.com/astefanutti/scratch-node) minimal node container images
