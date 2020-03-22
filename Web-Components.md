@@ -1,3 +1,4 @@
+- [pwa-install](https://github.com/pwa-builder/pwa-install)
 - [es-dev-server](https://www.npmjs.com/package/es-dev-server) A web server for development without bundling
 - [lion](https://github.com/ing-bank/lion) ING's library ([guide](https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/))
 - [a11y components](https://developer.salesforce.com/blogs/2020/01/accessibility-for-web-components.html) by SalesForce
