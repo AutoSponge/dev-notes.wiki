@@ -1,4 +1,5 @@
 - [model-based testing w/ cypress](https://timdeschryver.dev/blog/generated-tests-with-xstate-and-cypress)
+- [model-based testing react](https://www.youtube.com/watch?v=pA3DXExjKqI)
 
 # Conventions
 - event types:
