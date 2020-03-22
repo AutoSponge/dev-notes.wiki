@@ -31,19 +31,19 @@
 
 ### Hamburger Design Checklist
 
-01 — Can we avoid a hamburger icon and show navigation as is?
-02 — If not, what icon do we choose to indicate navigation?
-03 — Is the icon + padding large enough for comfortable tapping?
-04 — Will the icon be at top right, bottom right or floating?
-05 — Can we push the icon down by placing logo on the top?
-06 — What happens when the user clicks/taps on the icon?
-07 — Will nav items appear as full page/partial overlay or slide-in?
-08 — If we use slide-in, do they appear above or below the header?
-09 — How will the icon change on tap or on click?
-10 — Will we have some sort of animation or transition on click?
-11 — What happens when the user opens both search and hamburger?
-12 — Do we expose critical navigation by default on desktop/mobile?
-13 — Can users tap on the same spot to open/close navigation?
+1. — Can we avoid a hamburger icon and show navigation as is?
+1. — If not, what icon do we choose to indicate navigation?
+1. — Is the icon + padding large enough for comfortable tapping?
+1. — Will the icon be at top right, bottom right or floating?
+1. — Can we push the icon down by placing logo on the top?
+1. — What happens when the user clicks/taps on the icon?
+1. — Will nav items appear as full page/partial overlay or slide-in?
+1. — If we use slide-in, do they appear above or below the header?
+1. — How will the icon change on tap or on click?
+1. — Will we have some sort of animation or transition on click?
+1. — What happens when the user opens both search and hamburger?
+1. — Do we expose critical navigation by default on desktop/mobile?
+1. — Can users tap on the same spot to open/close navigation?
 
 ## Modal
 - [micro modal](https://github.com/ghosh/Micromodal) {validate}
