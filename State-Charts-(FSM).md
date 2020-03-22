@@ -1,3 +1,5 @@
+- [model-based testing w/ cypress](https://timdeschryver.dev/blog/generated-tests-with-xstate-and-cypress)
+
 # Conventions
 - event types:
     - SNAKE_CASE and all caps
