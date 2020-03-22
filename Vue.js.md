@@ -1,3 +1,5 @@
+- [vue formulate](https://vueformulate.com/)
+- [vue computed properties and watchers](https://levelup.gitconnected.com/introduction-to-vue-js-computed-properties-and-watchers-2707e4b0413d)
 - [vuetensils](https://vuetensils.stegosource.com/) a11y component library
 - [factor](https://factor.dev/guide/contribution) JS CSM written in vue
 - [awesome a11y vue](https://github.com/vue-a11y/awesome-a11y-vue)
