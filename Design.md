@@ -1,3 +1,4 @@
+- [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
 - [google motion direct](https://github.com/material-motion/direct) helps designers experiment with motion
 - [css.gg](https://github.com/astrit/css.gg) icons (alternative to font-awesome)
 - [accessibility for designers](https://uxdesign.cc/web-accessibility-standards-an-overview-for-designers-1a4d39f2fe5e)
