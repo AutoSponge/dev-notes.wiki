@@ -51,5 +51,7 @@
 ## Notification
 - [aria-live research](https://moiety.me/research/aria-live/)
 - [toast](https://adrianroselli.com/2020/01/defining-toast-messages.html)
+- [toast to toasts](https://www.scottohara.me/blog/2019/07/08/a-toast-to-a11y-toasts.html)
+- [output](https://www.scottohara.me/blog/2019/07/10/the-output-element.html)
 
 
