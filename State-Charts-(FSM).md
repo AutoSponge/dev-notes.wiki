@@ -1,5 +1,6 @@
 - [model-based testing w/ cypress](https://timdeschryver.dev/blog/generated-tests-with-xstate-and-cypress)
 - [model-based testing react](https://www.youtube.com/watch?v=pA3DXExjKqI)
+- [undo/redo in react](https://dev.to/robertbroersma/undo-redo-in-react-using-xstate-23j8)
 
 # Conventions
 - event types:
