@@ -59,6 +59,10 @@
 * [microjs](http://microjs.com/#)
 * [just](https://github.com/angus-c/just) no dep functions
 
+# Decentralized
+- [matrix](https://github.com/matrix-org) collaboration platform
+- [scuttlebutt](https://scuttlebutt.nz/) social network platform
+
 # REST
 * [awesome apis](https://github.com/abhishekbanthia/Awesome-APIs)
 * [express rest api](https://github.com/KunalKapadia/express-mongoose-es6-rest-api)
