@@ -19,6 +19,9 @@
 # FileAPI
 * [FileAPI](https://github.com/mailru/FileAPI) utilities
 
+# WebRTC
+- [jitsi](https://jitsi.org/built-on-jitsi/) video
+
 # Forms
 * [ppk on native validations](https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d)
 
