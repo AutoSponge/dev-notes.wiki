@@ -1,3 +1,4 @@
+- [web security](https://web.stanford.edu/class/cs253/)
 - [making badass developers](https://www.youtube.com/watch?v=FKTxC9pl-WM&feature=youtu.be)
 - [front-end challenges from companies](https://github.com/felipefialho/frontend-challenges)
 - [front-end masters handbook (2019)](https://frontendmasters.com/books/front-end-handbook/2019/)
