@@ -415,3 +415,9 @@
 - [voice over cheatsheet](https://pbs.twimg.com/media/C2kv2rLUkAA4n1B.jpg)
 - [voiceover cheatsheet](http://lab.dotjay.com/notes/voiceover-commands/)
 - [wcag for content authors](https://guides.service.gov.au/content-guide/accessibility-inclusivity/#wcag-2-0-for-content-authors)
+
+## Inventions
+- skype background blur (made by deaf engineer at Microsoft to help read lips of parents in India), https://aneventapart.com/news/post/inclusive-by-design-aea-video
+- typewriter (hansen writing ball) https://incl.ca/the-evolution-of-assistive-technology-into-everyday-products/#_Toc271101948
+- speech to text - https://incl.ca/the-evolution-of-assistive-technology-into-everyday-products/#_Toc270431675
+- text to speech - https://incl.ca/the-evolution-of-assistive-technology-into-everyday-products/#_Toc270431676
