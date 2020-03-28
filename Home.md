@@ -11,6 +11,7 @@
 - [whocanuse](https://whocanuse.com/)
 - [a11ysupport](https://a11ysupport.io/)
 - [html reference](https://htmlreference.io/)
+- [htmldom](https://htmldom.dev/) manage to dom with vanilla js
 - [html5 accessibility](https://www.html5accessibility.com/)
 - [css reference](https://cssreference.io/)
 - [caniemail](https://www.caniemail.com/)
