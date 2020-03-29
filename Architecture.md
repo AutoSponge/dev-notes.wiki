@@ -1,3 +1,4 @@
+- [vcl](https://varnish-cache.org/docs/trunk/users-guide/vcl-syntax.html) varnish configuration language (c-like) for logic in the CDN or edge service
 - [kong](https://github.com/Kong/kong) api gateway (lua)
 - [wolkenkit](https://github.com/thenativeweb/wolkenkit) CQRS event sourcing toolkit
 - [redis-streams-aggregator](https://github.com/erulabs/redis-streams-aggregator)
