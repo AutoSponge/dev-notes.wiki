@@ -1,3 +1,7 @@
+## Autocomplete
+
+- [match-sorter](https://github.com/kentcdodds/match-sorter) good filter-sort
+
 ## Carousel
 
 
