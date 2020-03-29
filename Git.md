@@ -1,3 +1,4 @@
+- [git tips](https://www.smashingmagazine.com/make-life-easier-when-using-git/)
 - [triage](https://github.com/tj/triage) issue tool
 - [official cli](https://github.com/cli/cli)
 - [git-js](https://github.com/steveukx/git-js) git actions in node
