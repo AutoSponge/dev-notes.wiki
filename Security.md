@@ -1,3 +1,4 @@
+- [jsSHA](https://github.com/Caligatio/jsSHA) SHA algos in js
 - [jwt security](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
 - [twistlock](https://www.twistlock.com/)
 - [socless](https://twilio-labs.github.io/socless/) SOCless is a serverless framework built to help security teams easily automate their incident response and operations processes
