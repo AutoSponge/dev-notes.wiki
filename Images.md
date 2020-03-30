@@ -4,7 +4,8 @@
 2. Set the desired `color` style on the parent element
 ```
 
-
+- [svg a11y 2020](https://www.smashingmagazine.com/2020/03/accessible-svgs-inclusiveness-beyond-patterns/) carie
+- [svg 2020](https://vecta.io/blog/best-way-to-embed-svg)
 - [streamline icons](https://streamlineicons.com/free/) 3000 free svg icons
 - [exifer](https://github.com/terkelg/exifer) image metadata library
 - [sharp](https://github.com/lovell/sharp) resize images in node
