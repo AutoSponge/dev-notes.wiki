@@ -1,1 +1,2 @@
 - [DeinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types)
+- [Types](https://www.npmjs.com/~types)
