@@ -1,1 +1,1 @@
-# Typescript
+- [DeinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types)
