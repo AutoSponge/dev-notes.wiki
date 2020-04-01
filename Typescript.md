@@ -4,3 +4,4 @@
 - [openapi3-ts](https://www.npmjs.com/package/openapi3-ts) TypeScript library to help building OpenAPI 3.0.x compliant API contracts.
 - [deno](https://github.com/denoland/deno) Typescript runtime
 - [fast-live-reload](https://github.com/bmustiata/fast-live-reload) live reload tsc
+- [d.ts from JSDoc](https://voxpelli.com/2019/10/use-type-script-3-7-to-generate/)
