@@ -1,0 +1,2 @@
+- [autorest](https://www.npmjs.com/package/autorest) generates client libraries for accessing RESTful web services
+- [swagger-node-codegen](https://www.npmjs.com/package/swagger-node-codegen) generate Node.js ES7-compliant code for your API.
