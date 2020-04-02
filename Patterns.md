@@ -1,3 +1,7 @@
+## Chat (log)
+
+- [w3c aria role=log](https://www.w3.org/WAI/WCAG21/working-examples/aria-role-log/chatlog.html)
+
 ## Autocomplete
 
 - [match-sorter](https://github.com/kentcdodds/match-sorter) good filter-sort
