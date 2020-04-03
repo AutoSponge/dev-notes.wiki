@@ -1,3 +1,4 @@
+- [microsoft disability answer desk (DAD)](https://onedrive.live.com/?authkey=%21AI1PHw%5Fsfsl%5FEbs&cid=AAD86E727642BF50&id=AAD86E727642BF50%21325&parId=root&o=OneUp)
 - [JAWS test system in aws workspaces](https://www.24a11y.com/2017/build-cloud-hosted-accessibility-testing-windows-computer-using-amazon-workspaces/)
 - [display modes](https://a11yproject.com/posts/operating-system-and-browser-accessibility-display-modes/)
 - [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
