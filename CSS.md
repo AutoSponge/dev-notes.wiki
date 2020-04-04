@@ -1,1 +1,2 @@
 - [selectors explained](https://hugogiraudel.github.io/selectors-explained/)
+- [javascript, sass, css and variables](https://css-tricks.com/getting-javascript-to-talk-to-css-and-sass/)
