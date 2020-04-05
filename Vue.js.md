@@ -1,3 +1,4 @@
+- [api mocks with mirage](https://www.smashingmagazine.com/2020/02/api-mocking-mirage-vue-javascript/)
 - [snowpack recipes](https://github.com/pikapkg/snowpack)
 - [express-vue](https://github.com/express-vue/express-vue) vue as the templates to stream
 - [typescript vue starter](https://github.com/Microsoft/TypeScript-Vue-Starter#typescript-vue-starter)
