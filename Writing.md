@@ -1,3 +1,4 @@
+- [intuit content design style guide](https://contentdesign.intuit.com/)
 - [awesome technical writing](https://github.com/BolajiAyodeji/awesome-technical-writing)
 - https://developer.visa.com/pages/accessibility
 - https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/
