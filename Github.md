@@ -1,0 +1,2 @@
+- [awesome actions](https://github.com/sdras/awesome-actions)
+- [act](https://github.com/nektos/act) use actions locally
