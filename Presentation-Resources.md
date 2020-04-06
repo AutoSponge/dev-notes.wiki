@@ -1,6 +1,7 @@
 - [online meetup](https://dev.to/_phzn/running-my-first-online-meetup-o1h)
 - [webcaptioner](https://webcaptioner.com/) captions in browser
 - [powerpoint accessibility](https://webaim.org/techniques/powerpoint/)
+  - [other tips](https://ida.wichita.edu/microsoft-power-point/)
 - [cli slides](https://github.com/joellord/cli-slides)
 - [speaking guide](https://www.cfpland.com/guides/speaking/)
 - [gist-press](https://gist-press.com/)
