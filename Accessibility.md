@@ -143,6 +143,7 @@
 - [twitch showcase](https://www.engadget.com/2016/08/22/weeklong-twitch-marathon-showcases-streamers-with-disabilities/) and [twitchcon panel 2017](http://streamersquare.com/streaming-with-disabilities-twitchcon-2017/)
 
 # Legal
+- [laws and policies list](https://www.w3.org/WAI/policies/)
 - [community college failure](https://nfb.org/about-us/press-room/federal-court-rules-favor-blind-students)
 - [map of wcag adoption](https://www.3playmedia.com/2017/08/22/countries-that-have-adopted-wcag-standards-map/?utm_content=bufferd1c57&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [what happens when you get sued](http://www.karlgroves.com/2015/08/16/what-happens-when-you-get-sued-for-your-inaccessible-website/)
