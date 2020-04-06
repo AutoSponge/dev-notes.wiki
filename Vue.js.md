@@ -19,4 +19,4 @@
 
 ## Examples
 - [vue-meetuper](https://github.com/Jerga99/vue-meetuper)
-- [getting started course](https://github.com/ecofic/course-vue-getting-started)
+- ["growler" app](https://github.com/ecofic/course-vue-getting-started)
