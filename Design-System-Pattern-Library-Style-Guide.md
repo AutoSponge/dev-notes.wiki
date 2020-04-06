@@ -1,3 +1,4 @@
+- [awesome design tokens](https://github.com/sturobson/Awesome-Design-Tokens)
 - [themeable design systems](https://bradfrost.com/blog/post/creating-themeable-design-systems/)
 - [adobe design system series](https://xd.adobe.com/ideas/principles/design-systems/accessibility-in-design-systems/) accessibility
 - [servicenow design system](http://designsystem.servicenow.com/#!/)
