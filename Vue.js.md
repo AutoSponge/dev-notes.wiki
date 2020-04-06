@@ -1,3 +1,4 @@
+- [gridsome](https://gridsome.org/) similar to nuxt and gatsby
 - [enterprise apps](https://levelup.gitconnected.com/building-vue-enterprise-application-part-1-entities-808077f3d2e7)
 - [accessible-app](https://accessible-app.com/) example app and components
 - [api mocks with mirage](https://www.smashingmagazine.com/2020/02/api-mocking-mirage-vue-javascript/)
