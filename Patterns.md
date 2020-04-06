@@ -1,3 +1,7 @@
+## Map
+
+- [accessible maps](https://developer.paciellogroup.com/blog/2020/04/accessible-digital-map-experiences/)
+
 ## Chat (log)
 
 - [w3c aria role=log](https://www.w3.org/WAI/WCAG21/working-examples/aria-role-log/chatlog.html)
