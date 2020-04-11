@@ -1,3 +1,4 @@
+- [data structures and algorithms in javascript](https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript)
 - [simdjson](https://lemire.me/blog/2020/03/31/we-released-simdjson-0-3-the-fastest-json-parser-in-the-world-is-even-better/) fastest json parser
 - [linqer](https://github.com/Siderite/LInQer) LINQ ported to JS, query iterables
 - [JSON-LD](https://github.com/digitalbazaar/jsonld.js) JSON-ld in JS
