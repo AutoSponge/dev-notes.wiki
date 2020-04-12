@@ -1,0 +1,10 @@
+- [scriptlint](https://github.com/peerigon/scriptlint) `npm i scriptlint -D` for npm scripts
+- [destiny](https://github.com/benawad/destiny) for file structures
+- [ls-lint](https://github.com/loeffel-io/ls-lint) for file names/paths
+- [commitlint](https://github.com/conventional-changelog/commitlint) `npm i -D @commitlint/{config-conventional,cli}`
+- [husky](https://github.com/typicode/husky) `npm i husky -D` hooks
+- [documentation](https://github.com/documentationjs/documentation) `npm i -D documentation` lint jsDocs
+- [lint-staged](https://github.com/okonet/lint-staged)
+- [mrm](https://github.com/sapegin/mrm) codemods for your project config files
+- [prettier-eslint](https://github.com/prettier/prettier-eslint) `npm i -D prettier-eslint`
+- [dtslint](https://github.com/Microsoft/dtslint) linting TypeScript declaration (.d.ts) files
