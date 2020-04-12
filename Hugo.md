@@ -1,0 +1,3 @@
+- [opentitan](https://github.com/lowRISC/opentitan)
+- [cupper](https://github.com/ThePacielloGroup/cupper)
+  - [bulb audit](https://github.com/BulbEnergy/bulb-audit)
