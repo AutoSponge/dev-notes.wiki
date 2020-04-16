@@ -1,3 +1,4 @@
+- [pseudo content alt text](https://www.w3.org/TR/css-content-3/#alt)
 - [w2c writing tips](https://www.w3.org/WAI/tips/writing/)
 - [accessible microcopy](https://www.invisionapp.com/inside-design/writing-accessible-microcopy/)
 - [paperbits](https://demo.paperbits.io/) draggable content authoring (a11y issues w/ keyboard from quick test)
