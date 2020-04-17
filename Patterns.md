@@ -1,3 +1,7 @@
+## Menu
+
+- [w3c tutorial](https://www.w3.org/WAI/tutorials/)
+
 ## Map
 
 - [accessible maps](https://developer.paciellogroup.com/blog/2020/04/accessible-digital-map-experiences/)
@@ -12,6 +16,7 @@
 
 ## Carousel
 
+- [w3c tutorial](https://www.w3.org/WAI/tutorials/)
 
 ## "Drop-down"
 
@@ -28,6 +33,10 @@
 ## Drag and Drop
 
 - [nngroup research](https://www.nngroup.com/articles/drag-drop/)
+
+## Table
+
+- [w3c tutorial](https://www.w3.org/WAI/tutorials/)
 
 ## Cards
 
