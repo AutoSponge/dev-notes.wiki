@@ -12,7 +12,7 @@
 - [Guidelines for Writing About People With Disabilities](https://adata.org/factsheet/ADANN-writing) — ADA National Network
 - [Disability Language Style Guide](https://ncdj.org/style-guide/) — National Center on Disability and Journalism
 - [Self-Defined](https://selfdefined.netlify.com/) — Tatiana Mac. A modern dictionary about us. We define our words, but they don’t define us.
-- [Content Style Guide](https://github.com/a11yproject/a11yproject.com/blob/gh-pages/CONTENT_STYLE_GUIDE.md#authoring)
+- [Content Style Guide](https://github.com/a11yproject/a11yproject.com/blob/gh-pages/CONTENT_STYLE_GUIDE.md#authoring) — a11yproject
 - [Ableist Language](https://github.com/a11yproject/a11yproject.com/blob/gh-pages/CONTENT_STYLE_GUIDE.md#ableist-language) — a11yproject
 - [Ableism / Language](https://www.autistichoya.com/p/ableist-words-and-terms-to-avoid.html) — Lydia X Z Brown
 - [alex.js](https://alexjs.com/)
