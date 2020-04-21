@@ -1,3 +1,4 @@
+- [watched-box](https://github.com/Heydon/watched-box) Declarative container queries
 - [color-picker](https://www.npmjs.com/package/color-picker-element)
 - [pwa-auth](https://medium.com/pwabuilder/pwa-auth-a-new-sign-in-component-for-the-modern-web-e8c0257273f0)
 - [Adobe Spectrum](https://opensource.adobe.com/spectrum-web-components/)
