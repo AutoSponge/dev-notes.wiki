@@ -1,6 +1,7 @@
 ## Input type
 
 - [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
+- [enter key hint](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-enterkeyhint-attribute)
 
 ## Comment Thread/Discussion
 
