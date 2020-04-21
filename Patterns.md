@@ -43,6 +43,7 @@
 - [CSS Display Properties](https://adrianroselli.com/2018/02/tables-css-display-properties-and-aria.html)
 - [Responsive](https://adrianroselli.com/2017/11/a-responsive-accessible-table.html)
 - [Ok to use tables](https://adrianroselli.com/2017/11/hey-its-still-ok-to-use-tables.html)
+- [With Screen readers](https://www.24a11y.com/2018/tables-and-beers/) [and](https://codepen.io/stevef/post/tables-tequila-and-beer)
 
 ## Cards
 
