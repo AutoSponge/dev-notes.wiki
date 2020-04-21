@@ -1,3 +1,7 @@
+## Input type
+
+- [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
+
 ## Comment Thread/Discussion
 
 - [role=comment aria-details](https://www.chromestatus.com/feature/4666935918723072)
