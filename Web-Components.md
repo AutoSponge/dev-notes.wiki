@@ -1,3 +1,5 @@
+- [pwa-auth](https://medium.com/pwabuilder/pwa-auth-a-new-sign-in-component-for-the-modern-web-e8c0257273f0)
+- [Adobe Spectrum](https://opensource.adobe.com/spectrum-web-components/)
 - [µce (uce)](https://github.com/WebReflection/uce) custom elements for µhtml (uhtml)
 - [pwa-install](https://github.com/pwa-builder/pwa-install)
 - [es-dev-server](https://www.npmjs.com/package/es-dev-server) A web server for development without bundling
