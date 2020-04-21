@@ -1,3 +1,4 @@
+- [cognitive disability 10 tips](https://www.w3.org/WAI/GL/task-forces/coga/wiki/%E2%80%9Cten_tips%E2%80%9D)
 - [gov.uk posters](https://github.com/alphagov/govdesign)
 - [Domain A11y Audit](https://github.com/MSU-NatSci/DomainAccessibilityAudit) crawler/spider with axe and Selenium
 - [DockYard a11y style guide](https://github.com/DockYard/styleguides/blob/master/ux-dev/accessibility-a11y.md)
