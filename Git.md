@@ -1,3 +1,4 @@
+- [lazygit](https://github.com/jesseduffield/lazygit) cli gui for git
 - [git tips](https://www.smashingmagazine.com/make-life-easier-when-using-git/)
 - [triage](https://github.com/tj/triage) issue tool
 - [official cli](https://github.com/cli/cli)
