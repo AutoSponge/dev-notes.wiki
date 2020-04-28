@@ -1,3 +1,4 @@
+- [web a11y checklist](https://websitesetup.org/web-accessibility-checklist/) (reCaptcha)
 - [a11y for designers](https://uxdesign.cc/accessibility-guidelines-for-a-ux-designer-c3ba775539be)
 - [accessibility cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet/)
 - [WET Web Experience Toolkit](https://github.com/wet-boew/wet-boew)
