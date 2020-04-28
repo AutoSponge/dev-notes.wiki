@@ -1,3 +1,4 @@
+- [a11y for designers](https://uxdesign.cc/accessibility-guidelines-for-a-ux-designer-c3ba775539be)
 - [accessibility cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet/)
 - [WET Web Experience Toolkit](https://github.com/wet-boew/wet-boew)
 - [cognitive disability 10 tips](https://www.w3.org/WAI/GL/task-forces/coga/wiki/%E2%80%9Cten_tips%E2%80%9D)
