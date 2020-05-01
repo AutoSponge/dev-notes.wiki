@@ -1,4 +1,5 @@
 - [color tools](https://stephaniewalter.design/blog/color-accessibility-tools-resources-to-design-inclusive-products/)
+- [wcag2.1 checklist](http://accessw3.com/wcag21-accessibility-checklist.html)
 - [web a11y checklist](https://websitesetup.org/web-accessibility-checklist/) (reCaptcha)
 - [a11y for designers](https://uxdesign.cc/accessibility-guidelines-for-a-ux-designer-c3ba775539be)
 - [accessibility cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet/)
