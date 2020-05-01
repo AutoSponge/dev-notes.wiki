@@ -6,6 +6,7 @@
 - [cognitive disability 10 tips](https://www.w3.org/WAI/GL/task-forces/coga/wiki/%E2%80%9Cten_tips%E2%80%9D)
 - [coga task force design guide](https://www.w3.org/TR/coga-usable/#design-guide)
 - [gov.uk posters](https://github.com/alphagov/govdesign)
+- [wcag2.1 poster](https://intopia.digital/wp-content/uploads/2019/10/2019-WCAG2.1-Map-Intopia-plus-reading-order.pdf)
 - [Domain A11y Audit](https://github.com/MSU-NatSci/DomainAccessibilityAudit) crawler/spider with axe and Selenium
 - [DockYard a11y style guide](https://github.com/DockYard/styleguides/blob/master/ux-dev/accessibility-a11y.md)
 - [html5 element flowchart sectioning elements](https://idoc.pub/documents/html5-element-flowchart-by-html5-doctor-8jlko1y7d845)
