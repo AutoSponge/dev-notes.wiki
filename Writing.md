@@ -1,3 +1,4 @@
+- [basecamp communication guide](https://basecamp.com/guides/how-we-communicate)
 - [intuit content design style guide](https://contentdesign.intuit.com/)
 - [awesome technical writing](https://github.com/BolajiAyodeji/awesome-technical-writing)
 - https://developer.visa.com/pages/accessibility
