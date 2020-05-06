@@ -1,3 +1,4 @@
+- [web vitals extension](https://github.com/GoogleChrome/web-vitals-extension)
 - [simdjson](https://lemire.me/blog/2020/03/31/we-released-simdjson-0-3-the-fastest-json-parser-in-the-world-is-even-better/) fastest json parser
 - [perflink](https://perf.link/) js benchmarks
 - [V](https://vlang.io/) small, fast, C-speed language (similar to Go)
