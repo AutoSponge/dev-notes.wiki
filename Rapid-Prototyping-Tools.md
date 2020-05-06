@@ -5,3 +5,4 @@
 
 - [pagedraw](https://pagedraw.io)
 - [es-dev-server](https://www.npmjs.com/package/es-dev-server/) dev server based on modern standards
+- [vite](https://www.npmjs.com/package/vite) vue3 dev server
