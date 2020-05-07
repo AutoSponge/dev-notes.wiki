@@ -1,3 +1,4 @@
+- [aria roles diagram](https://www.w3.org/TR/wai-aria/#roles_categorization)
 - [orange](https://a11y-guidelines.orange.com/web_EN/index.html) components based on bootstrap
 - [UDL - universal design for learning](http://udlguidelines.cast.org/)
 - [intro curated resources](https://github.com/katekalcevich/accessible-accessibility/blob/master/Learn%20about%20digital%20accessibility.md)
