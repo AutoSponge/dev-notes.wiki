@@ -29,6 +29,9 @@
 - [unstated](https://github.com/jamiebuilds/unstated) state management
 - [NervJS](https://github.com/NervJS/nerv) IE8+ React alternative
 
+# Accessibility
+- [jest a11y helper](https://gist.github.com/marcysutton/835c2fd90fadb631414b39523d5bda61)
+
 # Articles
 
 - [SVG icons](https://css-tricks.com/creating-svg-icon-system-react/) (a11y issue with repeated ids)
