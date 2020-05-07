@@ -1,3 +1,3 @@
 - [react-fabric training](https://github.com/SharePoint/sp-dev-training-spfx-react-fabric)
 - [patterns and practices (pnp)](https://github.com/pnp/pnpjs)
-- [fluent UI](https://developer.microsoft.com/en-us/fluentui#/), [repo](https://github.com/microsoft/fluentui), [devdocs](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/office-ui-fabric-integration), [icons](https://uifabricicons.azurewebsites.net/)
+- [fluent UI](https://developer.microsoft.com/en-us/fluentui#/), [repo](https://github.com/microsoft/fluentui), [devdocs](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/office-ui-fabric-integration), [icons](https://uifabricicons.azurewebsites.net/), [css/sass/scss](https://github.com/OfficeDev/office-ui-fabric-core)
