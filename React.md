@@ -10,8 +10,6 @@
 - 📄[thinking in hooks](https://wattenberger.com/blog/react-hooks) and [usehooks](https://usehooks.com/) and [closer look at hooks](https://www.codebeast.dev/react-memoize-hooks-useRef-useCallback-useMemo/)
 - [publish to npm](https://www.twilio.com/blog/release-custom-react-component-hook-effect-npm-package)
 - [wouter](https://github.com/molefrog/wouter) router with hooks
-- [inclusive-sortable-table](https://github.com/benrobertsonio/react-inclusive-sortable-table)
-- [reach-ui](https://reacttraining.com/reach-ui/) accessible components
 - [esx](https://github.com/esxjs/esx) JSX alternative based on tagged templates
 - [reakit](https://reakit.io/) Toolkit for building accessible rich web apps with React
 - [progressive rendering examples](https://github.com/GoogleChromeLabs/progressive-rendering-frameworks-samples)
@@ -32,6 +30,8 @@
 # Accessibility
 - [jest a11y helper](https://gist.github.com/marcysutton/835c2fd90fadb631414b39523d5bda61)
 - [reakit](https://github.com/reakit/reakit) accessible component library
+- [inclusive-sortable-table](https://github.com/benrobertsonio/react-inclusive-sortable-table)
+- [reach-ui](https://reacttraining.com/reach-ui/) accessible components
 
 # Articles
 
