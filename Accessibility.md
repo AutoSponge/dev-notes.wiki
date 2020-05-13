@@ -1,4 +1,5 @@
 - [accessibility bookmarklets](https://metageeky.github.io/accessibility-bookmarklet) [src](https://github.com/metageeky/accessibility-bookmarklet)
+- [say no to sticky headers](https://www.youtube.com/watch?v=2pCv-NJI1JY&feature=youtu.be&t=1087) (part of design and develop for low vision)
 - [1.1 aria roles diagram](https://www.w3.org/TR/wai-aria/#roles_categorization), [1.2](https://www.w3.org/WAI/ARIA/1.2/class-diagram/), [1.0](https://www.w3.org/TR/wai-aria-1.0/roles#roles_categorization)
 - [orange](https://a11y-guidelines.orange.com/web_EN/index.html) components based on bootstrap
 - [UDL - universal design for learning](http://udlguidelines.cast.org/)
