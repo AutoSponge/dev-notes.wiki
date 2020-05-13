@@ -260,6 +260,7 @@
 * [react-include](https://github.com/rednetio/react-include) esi and ssi for react/node
 * [react-esi](https://github.com/dunglas/react-esi) SSR for react and next
 * [node-esi-server](https://github.com/petitchevalroux/node-esi-server)
+* [h-includes](https://www.npmjs.com/package/h-include) web component approach to ESI
 
 # P2P
 - [awesome-p2p](https://github.com/mafintosh/awesome-p2p)
