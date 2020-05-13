@@ -1,5 +1,4 @@
 - [send](https://github.com/devongovett/send) streaming file server supporting range and conditional-get
-- [vcl](https://varnish-cache.org/docs/trunk/users-guide/vcl-syntax.html) varnish configuration language (c-like) for logic in the CDN or edge service OR [w3c ESI](https://www.w3.org/TR/esi-lang/) edge side includes (Akamai)
 - [kong](https://github.com/Kong/kong) api gateway (lua)
 - [wolkenkit](https://github.com/thenativeweb/wolkenkit) CQRS event sourcing toolkit
 - [redis-streams-aggregator](https://github.com/erulabs/redis-streams-aggregator)
@@ -253,8 +252,14 @@
 * [µWebSockets](https://github.com/uWebSockets/uWebSockets)
 * [deepstream.io](https://github.com/deepstreamIO/deepstream.io)
 
-# CDN
+# CDN / EDGE
 * [comparison](http://cdncomparison.com/)
+* [vcl](https://varnish-cache.org/docs/trunk/users-guide/vcl-syntax.html) varnish configuration language (c-like) for logic in the CDN or edge service OR [w3c ESI](https://www.w3.org/TR/esi-lang/) edge side includes (Akamai)
+* [esi webpack plugin](https://github.com/meltwater/esi-include-webpack-plugin)
+* [esi](https://github.com/MrSwitch/esi) server for node
+* [react-include](https://github.com/rednetio/react-include) esi and ssi for react/node
+* [react-esi](https://github.com/dunglas/react-esi) SSR for react and next
+* [node-esi-server](https://github.com/petitchevalroux/node-esi-server)
 
 # P2P
 - [awesome-p2p](https://github.com/mafintosh/awesome-p2p)
