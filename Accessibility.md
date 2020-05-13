@@ -1,3 +1,4 @@
+- [image collection](https://www.gettyimages.co.uk/photos/disabilitycollection?family=creative&license=rf&page=2&phrase=disabilitycollection&sort=best#license) royalty-free images of disability
 - [accessibility skills hiring toolkit](http://teachaccess.org/resources/accessibility-skills-hiring-toolkit/)
 - [accessibility bookmarklets](https://metageeky.github.io/accessibility-bookmarklet) [src](https://github.com/metageeky/accessibility-bookmarklet)
 - [say no to sticky headers](https://www.youtube.com/watch?v=2pCv-NJI1JY&feature=youtu.be&t=1087) (part of design and develop for low vision)
