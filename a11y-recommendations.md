@@ -11,6 +11,11 @@
 * [OATMEAL - Ebay's A11y Testing Guide](https://www.gitbook.com/book/ebay/oatmeal/details)
 * [2 week free online course from google](https://www.udacity.com/course/web-accessibility--ud891)
 
+# Tips
+- [designing](https://www.w3.org/WAI/tips/designing/)
+- [writing](https://www.w3.org/WAI/tips/writing/)
+- [developing](https://www.w3.org/WAI/tips/developing/)
+
 # Styleguides
 * [inclusive components](https://inclusive-components.design/)
 * [ebay-mind patterns](https://ebay.gitbooks.io/mindpatterns/content/)
