@@ -1,3 +1,4 @@
+- [apify](https://github.com/apifytech/apify-js) The scalable web crawling and scraping library for JavaScript/Node.js. Enables development of data extraction and web automation jobs (not only) with headless Chrome and Puppeteer. 
 - [nut.js](https://github.com/nut-tree/nut.js) scripting desktop/native UI
 - [webhint](https://github.com/webhintio/hint) scans sites for accessibility, security, perf, etc.
 - [metrics, logs, and traces in js](https://www.swyx.io/writing/js-tools-metrics-logs-traces/)
