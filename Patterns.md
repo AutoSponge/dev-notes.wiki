@@ -1,5 +1,6 @@
-## Switch
+## Collections
 
+- [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/)
 - [styled form controls](https://scottaohara.github.io/a11y_styled_form_controls/)
 
 ## Input type
