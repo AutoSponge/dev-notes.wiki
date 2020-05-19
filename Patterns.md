@@ -3,6 +3,15 @@
 - [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/)
 - [styled form controls](https://scottaohara.github.io/a11y_styled_form_controls/)
 
+## Data Visualizations
+
+- [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
+- [charts](https://www.w3.org/WAI/tutorials/images/complex/)
+- [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
+- [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
+- [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
+- [vertical bar graph](https://meyerweb.com/eric/css/edge/bargraph/demo-table.html)
+
 ## Input type
 
 - [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
