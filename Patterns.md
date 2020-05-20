@@ -3,6 +3,7 @@
 - [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/)
 - [styled form controls](https://scottaohara.github.io/a11y_styled_form_controls/)
 - [BEM Cheat Sheet](https://9elements.com/bem-cheat-sheet/)
+- [state and property changes](https://sarahmhigley.com/writing/playing-with-state/)
 
 ## Data Visualizations
 
