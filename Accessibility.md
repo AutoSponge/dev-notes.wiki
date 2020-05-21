@@ -1,3 +1,4 @@
+- [testing with styleus](https://gitlab.com/accessfirst.fr/my-accessibility-toolbox#stylus-extension)
 - [equal access](https://github.com/IBMa/equal-access) IBM accessibility tool
 - [color2k](https://github.com/ricokahler/color2k) small color calculations (like contrast)
 - [image collection](https://www.gettyimages.co.uk/photos/disabilitycollection?family=creative&license=rf&page=2&phrase=disabilitycollection&sort=best#license) royalty-free images of disability
