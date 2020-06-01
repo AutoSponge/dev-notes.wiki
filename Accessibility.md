@@ -1,3 +1,4 @@
+- [accessible images](https://www.smashingmagazine.com/2020/05/accessible-images/)
 - [ms learning modules](https://docs.microsoft.com/en-us/learn/paths/accessibility-fundamentals/)
 - [expedia checklist](https://accessibility.expedia.biz/)
 - [testing with styleus](https://gitlab.com/accessfirst.fr/my-accessibility-toolbox#stylus-extension)
