@@ -77,6 +77,7 @@
 # user testing
 - [fable](https://www.makeitfable.com/)
 - [dac](http://digitalaccessibilitycentre.org/)
+- [lci](https://www.lcindustries.com/)
 
 # needs review
 - [colorbrindly](https://github.com/oftheheadland/Colorblindly) chrome extension simulating color blindness
