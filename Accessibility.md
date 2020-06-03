@@ -254,6 +254,7 @@
 * [autosuggest](https://weboverhauls.github.io/demos/autosuggest/)
 * [screen magnifier](https://dev.to/_bigblind/how-to-make-your-website-accessible-to-people-who-use-a-screen-magnifier)
 * [model procurement language](http://www.peatworks.org/content/model-procurement-language-ict)
+* [procurement toolkit](https://private.disabilityin.org/procurementtoolkit/)
 * [a11y-menu-button](https://github.com/Heydon/inclusive-menu-button)
 * [IBM-va11y](https://github.com/IBMa/Va11yS) verified accessibility samples
 * [sweet alert](https://limonte.github.io/sweetalert2/)
