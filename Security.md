@@ -1,3 +1,4 @@
+- [node CSRF](https://www.thedreaming.org/2020/05/26/avoid-csrf-attacks-with-api-design/)
 - [jsSHA](https://github.com/Caligatio/jsSHA) SHA algos in js
 - [jwt security](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
 - [twistlock](https://www.twistlock.com/)
