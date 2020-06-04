@@ -1,3 +1,4 @@
+- [bigbluebutton](https://bigbluebutton.org/accessibility/) self-hosted webrtc platform
 - [virtual conference accessibility](https://www.bounteous.com/insights/2020/04/16/addressing-accessibility-concerns-virtual-conferences/?lang=en-ca)
 - [online meetup](https://dev.to/_phzn/running-my-first-online-meetup-o1h)
 - [webcaptioner](https://webcaptioner.com/) captions in browser
