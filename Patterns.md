@@ -119,4 +119,6 @@
 - [toast to toasts](https://www.scottohara.me/blog/2019/07/08/a-toast-to-a11y-toasts.html)
 - [output](https://www.scottohara.me/blog/2019/07/10/the-output-element.html)
 
+## Switch
 
+- [switch / toggle-button](https://www.erikkroes.nl/blog/accessible-html-toggle-button-switch/)
