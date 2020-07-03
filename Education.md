@@ -1,3 +1,4 @@
+- [bitcalc](https://bitcalc.app/) explain bitwise operations
 - [BYO build your own](https://github.com/danistefanovic/build-your-own-x) multiple languages
 - [web security](https://web.stanford.edu/class/cs253/)
 - [making badass developers](https://www.youtube.com/watch?v=FKTxC9pl-WM&feature=youtu.be)
