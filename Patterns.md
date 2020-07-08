@@ -17,6 +17,7 @@
 - [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
 - [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
 - [vertical bar graph](https://meyerweb.com/eric/css/edge/bargraph/demo-table.html)
+- [ibm sterling (d3)](https://github.com/IBM/sterling-dataviz)
 
 ## Input type
 
