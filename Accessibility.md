@@ -1,3 +1,4 @@
+- [Microsoft Power Apps a11y](https://techcommunity.microsoft.com/t5/humans-of-it-blog/guest-blog-5-tips-to-create-accessible-canvas-power-apps/ba-p/1508370)
 - [web accessibility checklist](https://websitesetup.org/web-accessibility-checklist/) bruce lawson via websitesetup.org
 - [etiquette guide](https://unitedspinal.org/disability-etiquette/)
 - [equivalent experiences](https://www.smashingmagazine.com/2020/05/equivalent-experiences-part1/) eric bailey
