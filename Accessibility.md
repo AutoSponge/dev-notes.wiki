@@ -1,3 +1,4 @@
+- [Challenges with Accessibility Conformance Testing](https://www.w3.org/TR/accessibility-conformance-challenges/)
 - [WAI Curricula](https://www.w3.org/WAI/curricula/) [draft](https://wai-curricula.netlify.app/curricula/) A Framework to Build Your Own Courses
 - [Microsoft Power Apps a11y](https://techcommunity.microsoft.com/t5/humans-of-it-blog/guest-blog-5-tips-to-create-accessible-canvas-power-apps/ba-p/1508370)
 - [web accessibility checklist](https://websitesetup.org/web-accessibility-checklist/) bruce lawson via websitesetup.org
