@@ -1,4 +1,6 @@
+- [puppeteer tips](https://goodguydaniel.com/blog/tips-end-to-end-testing-puppeteer/)
 - [cucumber-puppeteer](https://github.com/patheard/cucumber-puppeteer)
+- [puppeteer in electron](https://github.com/TrevorSundberg/puppeteer-in-electron)
 - [approval testing](https://github.com/approvals/Approvals.NodeJS)
 - [unmock-js](https://github.com/meeshkan/unmock-js) fuzz testing for REST apis
 - [fast-check](https://github.com/dubzzz/fast-check) property-based testing written in TS
