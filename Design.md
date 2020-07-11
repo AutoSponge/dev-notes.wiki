@@ -1,3 +1,4 @@
+- [access custom properties in JS](https://css-tricks.com/how-to-get-all-custom-properties-on-a-page-in-javascript/)
 - [responsively](https://responsively.app/) custom browser to develop responsive pages/sites/apps
 - [case studies](https://growth.design/case-studies/)
 - [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
