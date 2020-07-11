@@ -1,3 +1,4 @@
+* [node-dev](https://github.com/fgnass/node-dev) live reload for node (similar to nodemon)
 * [tooling report](https://bundlers.tooling.report/)
 * [webpack federated modules](https://itnext.io/webpack-5-module-federation-a-game-changer-to-javascript-architecture-bcdd30e02669) explanation blog post
 * [size limit](https://github.com/ai/size-limit) set threshold for js files
