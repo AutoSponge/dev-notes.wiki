@@ -17,6 +17,7 @@
 - [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
 - [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
 - [grids](https://adrianroselli.com/2020/07/aria-grid-as-an-anti-pattern.html) adrian
+- [grid](https://sarahmhigley.com/writing/grids-part1/) sarah
 - [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
 - [vertical bar graph](https://meyerweb.com/eric/css/edge/bargraph/demo-table.html)
 - [ibm sterling (d3)](https://github.com/IBM/sterling-dataviz)
