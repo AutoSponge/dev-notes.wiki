@@ -1,3 +1,4 @@
+- [responsively](https://responsively.app/) custom browser to develop responsive pages/sites/apps
 - [case studies](https://growth.design/case-studies/)
 - [designing for accessibility and inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/) lenses of accessibility in design
 - [google motion direct](https://github.com/material-motion/direct) helps designers experiment with motion
