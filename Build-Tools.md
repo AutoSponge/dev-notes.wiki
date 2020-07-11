@@ -1,3 +1,4 @@
+* [vidact](https://mohebifar.github.io/vidact/) compiler that converts React-compatible codes to VanillaJS with no Virtual DOM
 * [malina](https://github.com/malinajs/malinajs) builds your web-application to use it without framework on frontend side
 * [graph dependencies](https://github.com/pahen/madge)
 * [node-dev](https://github.com/fgnass/node-dev) live reload for node (similar to nodemon)
