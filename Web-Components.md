@@ -1,3 +1,4 @@
+- [sharing components in an enterprise using bit](https://medium.com/paypal-engineering/reusing-ui-components-at-enterprise-level-a7df1ea1f8dd)
 - [7-minute tabs](https://github.com/zachleat/seven-minute-tabs)
 - [watched-box](https://github.com/Heydon/watched-box) Declarative container queries
 - [color-picker](https://www.npmjs.com/package/color-picker-element)
