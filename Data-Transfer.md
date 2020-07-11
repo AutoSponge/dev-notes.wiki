@@ -1,1 +1,2 @@
 - [palindrom](https://github.com/Palindrom/Palindrom) two-way data binding between local and remote JSON models
+- [N3](https://github.com/rdfjs/N3.js) fast, asynchronous, streaming RDF for JavaScrip
