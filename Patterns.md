@@ -86,6 +86,7 @@
 
 ## Cards
 
+- [breakout button](https://hankchizljaw.com/wrote/create-a-semantic-breakout-button-to-make-an-entire-element-clickable/)
 - [inaccessible cards](https://www.htmhell.dev/17-inaccessible-cards/)
 - [block links are bad](https://css-tricks.com/block-links-are-a-pain-and-maybe-just-a-bad-idea/)
 - [block links, cards](https://adrianroselli.com/2020/02/block-links-cards-clickable-regions-etc.html)
