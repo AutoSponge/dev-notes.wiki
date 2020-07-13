@@ -127,6 +127,7 @@
 
 ## Switch
 
+- [stateful buttons](https://sarahmhigley.com/writing/playing-with-state/)
 - [switch / toggle-button](https://www.erikkroes.nl/blog/accessible-html-toggle-button-switch/)
 
 ## Calendar/Date Picker
