@@ -15,6 +15,7 @@
 
 
 ## Other
+- [hermione](https://github.com/gemini-testing/hermione) visual regression testing
 - [google testing blog](https://testing.googleblog.com/)
 - [jsdoctest](https://github.com/yamadapc/jsdoctest) jsdoc examples as doctests
 - [xplain](https://github.com/bahmutov/xplain) uses unit tests as examples
