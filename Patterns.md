@@ -14,6 +14,7 @@
 
 - [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
 - [charts](https://www.w3.org/WAI/tutorials/images/complex/)
+- [fizz](https://fizz.studio/) accessible data visualizations ([prototype code](https://github.com/diagram-codesprint/render-line-charts-braille-display))
 - [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
 - [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
 - [grids](https://adrianroselli.com/2020/07/aria-grid-as-an-anti-pattern.html) adrian
