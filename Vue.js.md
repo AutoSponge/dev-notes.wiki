@@ -1,3 +1,4 @@
+- [composition api examples](https://www.danvega.dev/blog/2020/02/12/vue3-ref-vs-reactive/)
 - [vue-property-decorator](https://www.npmjs.com/package/vue-property-decorator) TS decorators
 - [vue + xstate](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit#slide=id.g73565a0cdc_0_139)
 - [npm reuse components](https://www.voorhoede.nl/en/blog/turning-vue-components-into-reusable-npm-packages/)
