@@ -1,3 +1,4 @@
+- [reorganize components](https://michaelzanggl.com/articles/vue-cleaning-up-components/)
 - [composition api examples](https://www.danvega.dev/blog/2020/02/12/vue3-ref-vs-reactive/), [props, context](https://dev.to/shaggydoag/rewriting-a-vue-2-x-component-with-vue-composition-api-27ll)
 - [vue-property-decorator](https://www.npmjs.com/package/vue-property-decorator) TS decorators
 - [vue + xstate](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit#slide=id.g73565a0cdc_0_139)
