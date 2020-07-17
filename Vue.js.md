@@ -3,7 +3,6 @@
 - [vue + xstate](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit#slide=id.g73565a0cdc_0_139)
 - [npm reuse components](https://www.voorhoede.nl/en/blog/turning-vue-components-into-reusable-npm-packages/)
 - [composition api](https://composition-api.vuejs.org/#summary)
-- [vue + xstate](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit)
 - [a11y test components](https://medium.com/@znck/accessible-components-test-driven-approach-d4eb458305a1)
 - [cookbook](https://vuejs.org/v2/cookbook/index.html)
 - [gridsome](https://gridsome.org/) similar to nuxt and gatsby
