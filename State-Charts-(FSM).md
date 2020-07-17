@@ -2,7 +2,12 @@
 - [model-based testing w/ cypress](https://timdeschryver.dev/blog/generated-tests-with-xstate-and-cypress)
 - [model-based testing react](https://www.youtube.com/watch?v=pA3DXExjKqI)
 - [undo/redo in react](https://dev.to/robertbroersma/undo-redo-in-react-using-xstate-23j8)
+
+## Vue
 - [vue + xstate preso](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit#slide=id.g73565a0cdc_0_139)
+- [staring with xstate](https://dev.to/jasmin/starting-with-state-machine-and-xstate-1972)
+- [vue with xstate](https://frontstuff.io/using-state-machines-in-vuejs-with-xstate)
+- [replacing veux with xstate](https://dev.to/felix/replacing-vuex-with-xstate-3097)
 
 # Conventions
 - event types:
