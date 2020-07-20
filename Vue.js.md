@@ -1,3 +1,4 @@
+- [vue component style guide](https://github.com/pablohpsilva/vuejs-component-style-guide)
 - [reorganize components](https://michaelzanggl.com/articles/vue-cleaning-up-components/)
 - [composition api examples](https://www.danvega.dev/blog/2020/02/12/vue3-ref-vs-reactive/), [props, context](https://dev.to/shaggydoag/rewriting-a-vue-2-x-component-with-vue-composition-api-27ll)
 - [vue-property-decorator](https://www.npmjs.com/package/vue-property-decorator) TS decorators
