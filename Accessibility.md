@@ -87,6 +87,7 @@
 - [fable](https://www.makeitfable.com/)
 - [dac](http://digitalaccessibilitycentre.org/)
 - [lci](https://www.lcindustries.com/)
+- [remote research with people with access needs (GOV UK)](https://userresearch.blog.gov.uk/2020/05/20/conducting-remote-research-with-people-with-access-needs/)
 
 # needs review
 - [colorbrindly](https://github.com/oftheheadland/Colorblindly) chrome extension simulating color blindness
