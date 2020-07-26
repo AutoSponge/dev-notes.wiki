@@ -1,3 +1,4 @@
+- [megahash](https://github.com/jhuckaby/megahash) large scale memory-efficient hash table
 - [reducers with immer](https://medium.com/javascript-scene/one-cool-trick-to-simplify-reducer-functions-bbbffe488bb6)
 - [algodeck](https://github.com/teivah/algodeck) flashcards
 - [data structures and algorithms in javascript](https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript)
