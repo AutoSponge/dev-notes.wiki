@@ -1,3 +1,4 @@
+- [svelte + typescript](https://svelte.dev/blog/svelte-and-typescript)
 - [every layout patterns](https://github.com/dmitriid/every)
 - [why svelte](https://github.com/feltcoop/why-svelte)
 - [routify](https://routify.dev/)
