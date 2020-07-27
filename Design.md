@@ -20,6 +20,7 @@
 - [no style design system](https://nostyle.herokuapp.com/)
 - [tailwind](https://tailwindcss.com/) utility css framework
 - [responsive typography](https://adrianroselli.com/2019/12/responsive-type-and-zoom.html)
+- [css for legibility typography](https://www.smashingmagazine.com/2020/07/css-techniques-legibility/)
 - [autodraw](https://www.autodraw.com/) create clip art from simple drawings
 - [rtl styling](https://www.rtlstyling.com/) design tips for right-to-left languages
 - [boilerform](https://boilerform.hankchizljaw.com/) simple forms and patterns
