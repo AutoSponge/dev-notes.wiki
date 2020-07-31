@@ -271,6 +271,7 @@
 # Microservice Frontend
 - [compoxure](https://github.com/tes/compoxure) express middleware
 - [micro frontends](https://micro-frontends.zeef.com/elisabeth.engel?ref=elisabeth.engel&share=ee53d51a914b4951ae5c94ece97642fc)
+- [microfrontends](https://martinfowler.com/articles/micro-frontends.html) Martin Fowler article
 
 # Email
 - [mail-for-good](https://github.com/freeCodeCamp/mail-for-good) email campaign manager
