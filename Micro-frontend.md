@@ -1,3 +1,6 @@
 - [mosaic](https://www.mosaic9.org/)
 - [slides: neuland](https://speakerdeck.com/naltatis/micro-frontends-building-a-modern-webapp-with-multiple-teams)
 - [neuland](https://github.com/neuland/micro-frontends)
+- [martin fowler article](https://martinfowler.com/articles/micro-frontends.html)
+- [compoxure](https://github.com/tes/compoxure) express middleware
+- [zeef topic](https://micro-frontends.zeef.com/elisabeth.engel?ref=elisabeth.engel&share=ee53d51a914b4951ae5c94ece97642fc)
