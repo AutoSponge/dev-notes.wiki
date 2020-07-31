@@ -6,3 +6,6 @@
 - [zeef topic](https://micro-frontends.zeef.com/elisabeth.engel?ref=elisabeth.engel&share=ee53d51a914b4951ae5c94ece97642fc)
 - [problems with nested deps article](https://dev.to/open-wc/nested-dependencies-in-frontend-558c)
 - [ESI](https://www.keycdn.com/support/edge-side-includes) edge side includes article
+- [web component example](https://github.com/kito99/micro-frontends-demo)
+- [6 ways article](https://dev.to/phodal/micro-frontend-architecture-in-action-4n60) link to Single-SPA
+- [building with Single-SPA](https://dev.to/dabit3/building-micro-frontends-with-react-vue-and-single-spa-52op)
