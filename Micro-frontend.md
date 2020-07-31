@@ -9,3 +9,4 @@
 - [web component example](https://github.com/kito99/micro-frontends-demo)
 - [6 ways article](https://dev.to/phodal/micro-frontend-architecture-in-action-4n60) link to Single-SPA
 - [building with Single-SPA](https://dev.to/dabit3/building-micro-frontends-with-react-vue-and-single-spa-52op)
+- [Server-side Includes with Hypernova](https://itnext.io/strangling-a-monolith-to-micro-frontends-decoupling-presentation-layer-18a33ddf591b)
