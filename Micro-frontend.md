@@ -5,3 +5,4 @@
 - [compoxure](https://github.com/tes/compoxure) express middleware
 - [zeef topic](https://micro-frontends.zeef.com/elisabeth.engel?ref=elisabeth.engel&share=ee53d51a914b4951ae5c94ece97642fc)
 - [problems with nested deps article](https://dev.to/open-wc/nested-dependencies-in-frontend-558c)
+- [ESI](https://www.keycdn.com/support/edge-side-includes) edge side includes article
