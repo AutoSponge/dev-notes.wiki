@@ -75,6 +75,7 @@
 
 ## Table
 
+- [react-sortable demo](https://heydon.github.io/react-sortable-table-demo/) from heydon
 - [accessible data tables](https://www.brucelawson.co.uk/2020/accessible-data-tables/)
 - [w3c tutorial](https://www.w3.org/WAI/tutorials/)
 - [Fixed Table Headers](https://adrianroselli.com/2020/01/fixed-table-headers.html)
