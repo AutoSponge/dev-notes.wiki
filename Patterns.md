@@ -23,6 +23,8 @@
 - [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
 - [vertical bar graph](https://meyerweb.com/eric/css/edge/bargraph/demo-table.html)
 - [ibm sterling (d3)](https://github.com/IBM/sterling-dataviz)
+- [svg accessibility](https://fizz.studio/blog/reliable-valid-svg-accessibility/) 
+> > For each focusable or interactive SVG element, add a tabindex attribute, a role attribute, and an accessible name (via an aria-label attribute or a <title> element).
 
 ## Input type
 
