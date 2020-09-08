@@ -1,3 +1,4 @@
+- [wcag plain language (designers)](https://kb.iu.edu/d/azyc#wcag)
 - [pdf requirements](https://www.w3.org/TR/WCAG20-TECHS/pdf)
 - [readability matters](https://readabilitymatters.org/research) readability research
 - [applause linter](https://github.com/ApplauseOSS/applause-a11y-fixer) uses axe-core to find/fix issues
