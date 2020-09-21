@@ -30,6 +30,7 @@
 
 - [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
 - [enter key hint](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-enterkeyhint-attribute)
+- [GEL (BBC) form input advice](https://www.bbc.co.uk/gel/guidelines/inputs)
 
 ## Comment Thread/Discussion
 
