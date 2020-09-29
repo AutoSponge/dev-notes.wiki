@@ -1,4 +1,4 @@
-- [cross-app bundling article](https://medium.com/swlh/cross-app-bundling-a-different-approach-for-micro-frontends-e4f212b6a9a)
+- [cross-app bundling article](https://medium.com/swlh/cross-app-bundling-a-different-approach-for-micro-frontends-e4f212b6a9a) ([neo.mjs](https://github.com/neomjs/neo))
 - [mosaic](https://www.mosaic9.org/)
 - [slides: neuland](https://speakerdeck.com/naltatis/micro-frontends-building-a-modern-webapp-with-multiple-teams)
 - [neuland](https://github.com/neuland/micro-frontends)
