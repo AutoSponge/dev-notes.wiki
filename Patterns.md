@@ -144,3 +144,7 @@
 ## Accordion (disclosure)
 
 - [accordion icons](https://www.nngroup.com/articles/accordion-icons/)
+
+## Tabs
+
+- [aria-tabs](https://simplyaccessible.com/article/danger-aria-tabs/) alt
