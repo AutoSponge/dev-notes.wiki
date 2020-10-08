@@ -4,6 +4,7 @@
 - [undo/redo in react](https://dev.to/robertbroersma/undo-redo-in-react-using-xstate-23j8)
 
 ## Vue
+- [xstate vue cypress](https://glebbahmutov.com/blog/cypress-and-xstate/)
 - [vue + xstate preso](https://docs.google.com/presentation/d/1CBxZIpqIw-jZZaO-UuPjMzyWZjVSbdmsRL85C7c-wmA/edit#slide=id.g73565a0cdc_0_139)
 - [staring with xstate](https://dev.to/jasmin/starting-with-state-machine-and-xstate-1972)
 - [vue with xstate](https://frontstuff.io/using-state-machines-in-vuejs-with-xstate)
