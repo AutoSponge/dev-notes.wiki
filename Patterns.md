@@ -18,6 +18,7 @@
 - [fizz](https://fizz.studio/) accessible data visualizations ([prototype code](https://github.com/diagram-codesprint/render-line-charts-braille-display))
 - [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
 - [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
+- [elastic UI data grid](https://elastic.github.io/eui/#/tabular-content/data-grid) react component library
 - [grids](https://adrianroselli.com/2020/07/aria-grid-as-an-anti-pattern.html) adrian
 - [grid](https://sarahmhigley.com/writing/grids-part1/) sarah
 - [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
