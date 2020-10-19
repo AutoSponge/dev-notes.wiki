@@ -48,6 +48,7 @@
 ## Chat (log)
 
 - [w3c aria role=log](https://www.w3.org/WAI/WCAG21/working-examples/aria-role-log/chatlog.html)
+- [chat bot](https://www.canaxess.com.au/infocard/chatbots/)
 
 ## Autocomplete
 
