@@ -1,6 +1,7 @@
 - [writing css for accessibility](https://www.matuzo.at/blog/writing-even-more-css-with-accessibility-in-mind-progressive-enhancement/)
 - [visa accessibility](https://developer.visa.com/pages/accessibility)
 - [axe-storybook-testing](https://github.com/chanzuckerberg/axe-storybook-testing/) CLI tool for running axe against storybook
+- [storybook a11y addon](https://github.com/storybookjs/storybook/tree/master/addons/a11y)
 - [a11y resources](https://a11yresources.webflow.io/)
 - [testing with AT (BBC) guide](https://www.gov.uk/service-manual/technology/testing-with-assistive-technologies)
 - [how a screen reader user accesses the web](https://www.smashingmagazine.com/2019/02/accessibility-webinar/)
