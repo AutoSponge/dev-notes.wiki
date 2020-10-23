@@ -1,3 +1,4 @@
+- [emoji use](https://drive.google.com/file/d/1pCKwRa_NV-GIPi-IUUht6Tb__zAiBzWD/view)
 - [accessibility for content creators](https://kb.iu.edu/d/bbrx)
 - [pseudo content alt text](https://www.w3.org/TR/css-content-3/#alt)
 - [w2c writing tips](https://www.w3.org/WAI/tips/writing/)
