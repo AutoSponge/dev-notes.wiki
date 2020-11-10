@@ -1,3 +1,4 @@
+- [xpath cheatsheet](https://devhints.io/xpath)
 - [puppeteer tips](https://goodguydaniel.com/blog/tips-end-to-end-testing-puppeteer/)
 - [cucumber-puppeteer](https://github.com/patheard/cucumber-puppeteer)
 - [puppeteer in electron](https://github.com/TrevorSundberg/puppeteer-in-electron)
