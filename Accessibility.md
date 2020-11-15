@@ -227,6 +227,13 @@
 * [designing for people with ADHD](https://hello-lilianna.com/2017/11/06/5-ways-to-make-website-app-accessible-for-people-with-adhd/)
 * [stairs](https://www.youtube.com/watch?v=O9gCG33icCA&feature=share)
 
+## Empathy vs Sympathy/Pity
+- https://blog.prototypr.io/why-i-wont-try-on-disability-to-build-empathy-in-the-design-process-and-you-should-think-twice-7086ed6202aa 
+- https://acuity-design.medium.com/empathy-exercises-dont-work-b984dacc8fd6 
+- https://incl.ca/disability-simulations-perceptions-etc/ 
+- https://www.disability.illinois.edu/empathic-modelingdisability-simulation 
+- https://www.bustle.com/p/disability-simulators-dont-work-but-there-are-other-ways-to-be-able-bodied-ally-75727 
+
 # Libraries
 * [calculating-color-contrast](https://24ways.org/2010/calculating-color-contrast)
   - [sass](https://medium.com/@MikeKellyWeb/calculating-color-contrast-with-sass-eff39ef23f96)
