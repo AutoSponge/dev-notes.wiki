@@ -1,3 +1,4 @@
+- [microsoft: web-dev for beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
 - [cheat sheets as a service](https://cheat.sh/)
 - [bitcalc](https://bitcalc.app/) explain bitwise operations
 - [BYO build your own](https://github.com/danistefanovic/build-your-own-x) multiple languages
