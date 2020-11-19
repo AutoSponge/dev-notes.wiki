@@ -28,6 +28,7 @@
 - [no more mvc](https://dev.to/mustardsauce/no-more-mvc-4l97) Action Domain Responder pattern
 
 # "Desktop"
+- [CEF](https://github.com/chromiumembedded/cef) chromium embedded framework
 - [neutralino](https://github.com/neutralinojs/neutralinojs) competitor to electron
 - [nodeGUI](https://github.com/nodegui/nodegui)
 - [deskgap](https://deskgap.com/) alternative to Electron
