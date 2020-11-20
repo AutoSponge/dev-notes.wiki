@@ -1,3 +1,4 @@
+- [accessible charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [accessibility-developer-guide (ADG)](https://www.accessibility-developer-guide.com/)
 - [testing software comparison](https://alphagov.github.io/accessibility-tool-audit/)
 - [a11y-contrast](https://github.com/darekkay/a11y-contrast) cli analyze colors
