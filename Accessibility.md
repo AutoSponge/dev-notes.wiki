@@ -186,6 +186,9 @@
 # TTS (Text-To-Speech)
 - [choo-tts](https://github.com/YerkoPalma/choo-tts)
 
+# STT (Speech-to-text)
+- [DeepSpeech (mozilla)](https://github.com/mozilla/DeepSpeech)
+
 # Gaming
 - [2019 review](https://www.youtube.com/watch?v=vi98rAn4uXE)
 - [gaming blind](https://www.ami.ca/category/documentaries/media/gaming-blind)
