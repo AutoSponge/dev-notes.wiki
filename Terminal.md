@@ -1,3 +1,4 @@
+- [ripgrep](https://mariusschulz.com/blog/fast-searching-with-ripgrep) fast recursive searching
 - [garson](https://github.com/goliney/garson) Build interactive config-based command-line interfaces with JavaScript
 - [pure sh bible](https://github.com/dylanaraps/pure-sh-bible)
 - [omelette](https://github.com/f/omelette) autocompletion
