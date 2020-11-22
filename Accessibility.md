@@ -1,3 +1,4 @@
+- [microsoft video series](https://news.microsoft.com/stories/simplethingscount/)
 - [accessible charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [accessibility-developer-guide (ADG)](https://www.accessibility-developer-guide.com/)
 - [testing software comparison](https://alphagov.github.io/accessibility-tool-audit/)
