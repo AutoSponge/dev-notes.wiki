@@ -1,3 +1,4 @@
 - [bot press](https://github.com/botpress/botpress)
 - [NLP in node](https://blog.logrocket.com/natural-language-processing-for-node-js/)
 - [en inflectors](https://github.com/FinNLP/en-inflectors) library for noun (plural to singular and singular to plural), verb (gerund, present & past) and adjectives (comparative & superlative) transformations/conjugation
+- [compromise](https://github.com/spencermountain/compromise) modest English NLP library
