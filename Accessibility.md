@@ -1,3 +1,5 @@
+- [closed captions](https://medium.com/dailyjs/contract-testing-for-node-js-microservices-with-pact-8318849c31dd)
+  - [armara](https://amara.org/en/) tool
 - [microsoft video series](https://news.microsoft.com/stories/simplethingscount/)
 - [accessible charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [accessibility-developer-guide (ADG)](https://www.accessibility-developer-guide.com/)
