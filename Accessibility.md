@@ -188,6 +188,7 @@
 
 # STT (Speech-to-text)
 - [DeepSpeech (mozilla)](https://github.com/mozilla/DeepSpeech)
+- [p5.speech](https://idmnyu.github.io/p5.js-speech/)
 
 # Gaming
 - [2019 review](https://www.youtube.com/watch?v=vi98rAn4uXE)
