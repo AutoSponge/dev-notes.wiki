@@ -51,6 +51,7 @@
 - [remarkable](https://github.com/jonschlinkert/remarkable) markdown converter
 
 # Guides
+- [atlassian inclusive writing guide](https://atlassian.design/content/inclusive-writing)
 - [apple style guide](https://help.apple.com/applestyleguide)
 - [google style guide](https://developers.google.com/style)
 - [google technical writing](https://developers.google.com/tech-writing)
