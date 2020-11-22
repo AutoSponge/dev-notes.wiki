@@ -1,4 +1,5 @@
 # Functional
+* [lambda calculus intro](http://willtaylor.blog/an-introduction-to-lambda-calculus-explained-through-javascript/)
 * [FP-TS](https://gcanti.github.io/fp-ts/) typescript functional patterns
 * [Professor Frisby's Mostly adequate guide to FP](https://github.com/MostlyAdequate/mostly-adequate-guide)
 * [crocks](https://crocks.dev/) collection of well known Algebraic Data Types
