@@ -1,3 +1,4 @@
+- [heapify](https://github.com/luciopaiva/heapify) fast priority queue
 - [Sir](https://github.com/c9fe/sirdb) local file system JSON database
 - [megahash](https://github.com/jhuckaby/megahash) large scale memory-efficient hash table
 - [reducers with immer](https://medium.com/javascript-scene/one-cool-trick-to-simplify-reducer-functions-bbbffe488bb6)
