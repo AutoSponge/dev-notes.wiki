@@ -68,6 +68,12 @@
 - [mobiscroll ui patterns](http://uipatterns.io/) commercial solutions
 - [framework adoption](https://medium.com/eightshapes-llc/design-systems-intermediaries-955ef18c9409)
 
+# Container queries
+- [css reactive component](https://observablehq.com/@rkaravia/css-responsive-component)
+- [filament/cq](https://github.com/filamentgroup/cq)
+- [holy albatross](https://heydonworks.com/article/the-flexbox-holy-albatross-reincarnated/)
+- [watched-box](https://github.com/Heydon/watched-box)
+
 # UX Wireframes
 - [iplayer wireframes from bbc](https://www.smashingmagazine.com/2015/02/bbc-iplayer-accessibility-case-study/)
 - [how-to bbc](https://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
