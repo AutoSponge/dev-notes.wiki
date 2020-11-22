@@ -1,3 +1,5 @@
+- [spoon theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/)
+- [fork theory](https://jenrose.com/fork-theory/)
 - [closed captions](https://medium.com/dailyjs/contract-testing-for-node-js-microservices-with-pact-8318849c31dd)
   - [armara](https://amara.org/en/) tool
 - [microsoft video series](https://news.microsoft.com/stories/simplethingscount/)
