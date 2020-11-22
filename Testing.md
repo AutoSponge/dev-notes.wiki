@@ -1,3 +1,4 @@
+- [contract testing: Pact](https://medium.com/dailyjs/contract-testing-for-node-js-microservices-with-pact-8318849c31dd)
 - [a11y engineer](http://a11yengineer.com/)
 - [xpath cheatsheet](https://devhints.io/xpath)
 - [puppeteer tips](https://goodguydaniel.com/blog/tips-end-to-end-testing-puppeteer/)
