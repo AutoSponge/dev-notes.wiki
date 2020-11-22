@@ -1,3 +1,4 @@
+- [blake3](https://github.com/connor4312/blake3) hasing in node and browser with webassembly
 - [perfume](https://github.com/Zizzamia/perfume.js) user-centered front-end metrics app analytics
 - [web vitals extension](https://github.com/GoogleChrome/web-vitals-extension)
 - [simdjson](https://lemire.me/blog/2020/03/31/we-released-simdjson-0-3-the-fastest-json-parser-in-the-world-is-even-better/) fastest json parser
