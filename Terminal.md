@@ -1,3 +1,4 @@
+- [pure sh bible](https://github.com/dylanaraps/pure-sh-bible)
 - [omelette](https://github.com/f/omelette) autocompletion
 - [shx](https://www.npmjs.com/package/shx) a wrapper around Shell.js
 - [bash scripting guide](https://www.taniarascia.com/how-to-create-and-use-bash-scripts/)
