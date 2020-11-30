@@ -1,3 +1,4 @@
+* [animista](https://animista.net/) CSS transition playground/demo
 * [lottie](https://github.com/airbnb/lottie) airbnb animation tool (mutli-platform)
 * [guide to proper use of animation](https://uxdesign.cc/the-ultimate-guide-to-proper-use-of-animation-in-ux-10bd98614fa9)
 * [zeu](https://github.com/shzlw/zeu) live dashboard
