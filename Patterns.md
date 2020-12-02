@@ -10,6 +10,10 @@
 - [accessible components](https://accessiblecomponents.dev/)
 - [lion](https://github.com/ing-bank/lion) ING white label web components
 
+## Infographics
+
+- [csun resources](https://www.csun.edu/universal-design-center/accessible-infographics)
+
 ## Data Visualizations
 
 - [textures.js](https://riccardoscalco.it/textures/)
