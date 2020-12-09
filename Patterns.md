@@ -10,6 +10,9 @@
 - [accessible components](https://accessiblecomponents.dev/)
 - [lion](https://github.com/ing-bank/lion) ING white label web components
 
+## Cookie Consent (banner)
+- [cookie consent accessibility](https://www.youtube.com/watch?v=Uaqo4FOI_DY&ab_channel=LondonWebPerformanceGroup)
+
 ## Infographics
 
 - [csun resources](https://www.csun.edu/universal-design-center/accessible-infographics)
