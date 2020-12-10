@@ -23,6 +23,7 @@
 - [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
 - [charts](https://www.w3.org/WAI/tutorials/images/complex/)
 - [fizz](https://fizz.studio/) accessible data visualizations ([prototype code](https://github.com/diagram-codesprint/render-line-charts-braille-display))
+- [accessible charts with aria](https://blog.tenon.io/accessible-charts-with-aria) Doug Shepers (link to video)
 - [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
 - [data grid](https://www.w3.org/TR/wai-aria-practices-1.2/examples/grid/dataGrids.html)
 - [elastic UI data grid](https://elastic.github.io/eui/#/tabular-content/data-grid) react component library
