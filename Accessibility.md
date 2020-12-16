@@ -113,6 +113,7 @@
 - https://en.wikipedia.org/wiki/AccessiBe
 - https://adrianroselli.com/2020/06/accessibe-will-get-you-sued.html
 - https://sheribyrnehaber.medium.com/more-lawsuits-filed-against-companies-using-accessibility-plugin-overlays-1cc539d493b2
+- https://www.lflegal.com/2020/08/quick-fix/
 
 # user testing
 - [UsableNet](https://usablenet.com/)
