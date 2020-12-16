@@ -107,6 +107,13 @@
 - [charts](https://www.24a11y.com/2019/a-picture-says-a-thousand-words-but-not-really/) and [aria charts](https://blog.tenon.io/accessible-charts-with-aria)
 - [reduced motion](https://bradfrost.com/blog/post/reducing-motion-with-the-picture-element/) using picture element
 
+# Overlays
+- https://karlgroves.com/2020/02/05/investment-in-the-accessibility-industry
+- https://karlgroves.com/2020/04/13/even-custom-overlays-have-questionable-value
+- https://en.wikipedia.org/wiki/AccessiBe
+- https://adrianroselli.com/2020/06/accessibe-will-get-you-sued.html
+- https://sheribyrnehaber.medium.com/more-lawsuits-filed-against-companies-using-accessibility-plugin-overlays-1cc539d493b2
+
 # user testing
 - [UsableNet](https://usablenet.com/)
 - [fable](https://www.makeitfable.com/)
