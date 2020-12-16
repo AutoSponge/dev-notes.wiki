@@ -162,6 +162,8 @@
 - [whatsock](http://whatsock.com/tsg/Coding%20Arena/ARIA%20Date%20Pickers/ARIA%20Date%20Picker%20(Basic)/demo.htm)
 - [gov.uk](https://govuk-elements.herokuapp.com/form-elements/example-date/)
 - [localization](https://www.youtube.com/watch?v=jFDRXVs44bo)
+- https://www.hassellinclusion.com/blog/collecting-dates-accessible/
+- https://adrianroselli.com/2019/07/maybe-you-dont-need-a-date-picker.html
 
 ## Accordion (disclosure)
 
