@@ -1,5 +1,7 @@
 ## Collections
 
+On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13-testing-the-accessibility-of-pattern-libraries) and accessibility testing.
+
 - [apollo](https://github.com/studio24/apollo)
 - [yale accessibility](https://yale-a11y.gitlab.io/ui-component-library/components)
 - [nutrition cards](https://davatron5000.github.io/a11y-nutrition-cards/)
