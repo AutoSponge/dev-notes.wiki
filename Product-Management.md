@@ -1,0 +1,3 @@
+- [feature voting](https://uxdesign.cc/feature-prioritization-a089fd0af08)
+- [excellence](https://www.productboard.com/product-excellence/)
+- [prioritization](https://www.productboard.com/wp-content/uploads/2020/09/The-Essential-Guide-to-Prioritization.pdf) (animals)
