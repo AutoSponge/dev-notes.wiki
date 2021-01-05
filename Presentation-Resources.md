@@ -1,5 +1,6 @@
 - [bigbluebutton](https://bigbluebutton.org/accessibility/) self-hosted webrtc platform [security notes](https://wiki.heatsynclabs.org/wiki/BigBlueButton)
 - [virtual conference accessibility](https://www.bounteous.com/insights/2020/04/16/addressing-accessibility-concerns-virtual-conferences/?lang=en-ca)
+  - [and here](http://www.sigaccess.org/accessible-virtual-conferences/)
 - [online meetup](https://dev.to/_phzn/running-my-first-online-meetup-o1h)
 - [webcaptioner](https://webcaptioner.com/) captions in browser
 - [powerpoint accessibility](https://webaim.org/techniques/powerpoint/)
