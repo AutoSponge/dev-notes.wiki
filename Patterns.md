@@ -39,6 +39,9 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [svg accessibility](https://fizz.studio/blog/reliable-valid-svg-accessibility/) 
 > > For each focusable or interactive SVG element, add a tabindex attribute, a role attribute, and an accessible name (via an aria-label attribute or a <title> element).
 
+## Multi-function button
+- [adrian](https://adrianroselli.com/2021/01/multi-function-button.html)
+
 ## Input type
 
 - [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
