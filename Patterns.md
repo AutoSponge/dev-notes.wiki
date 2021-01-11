@@ -26,6 +26,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [textures.js](https://riccardoscalco.it/textures/)
 - [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
 - [charts](https://www.w3.org/WAI/tutorials/images/complex/)
+- [colors for charts](https://chartio.com/learn/charts/how-to-choose-colors-data-visualization/)
 - [fizz](https://fizz.studio/) accessible data visualizations ([prototype code](https://github.com/diagram-codesprint/render-line-charts-braille-display))
 - [accessible charts with aria](https://blog.tenon.io/accessible-charts-with-aria) Doug Shepers (link to video)
 - [visualizations](http://diagramcenter.org/diagram-reports/diagram-report-2019/datavizualization.html)
