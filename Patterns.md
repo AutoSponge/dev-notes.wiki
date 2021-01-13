@@ -24,6 +24,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 ## Data Visualizations
 
 - [textures.js](https://riccardoscalco.it/textures/)
+- [sonification (hicharts)](https://www.highcharts.com/docs/accessibility/sonification)
 - [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
 - [charts](https://www.w3.org/WAI/tutorials/images/complex/)
 - [colors for charts](https://chartio.com/learn/charts/how-to-choose-colors-data-visualization/)
