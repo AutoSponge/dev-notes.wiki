@@ -46,6 +46,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 
 ## Input type
 
+- [input masking](https://github.com/estelle/input-masking)
 - [mobile inputs](https://css-tricks.com/better-form-inputs-for-better-mobile-user-experiences/)
 - [enter key hint](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-enterkeyhint-attribute)
 - [GEL (BBC) form input advice](https://www.bbc.co.uk/gel/guidelines/inputs)
