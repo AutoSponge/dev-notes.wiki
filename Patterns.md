@@ -168,6 +168,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 ## Calendar/Date Picker
 
 - [ibm vue](https://github.com/IBM/vue-a11y-calendar)
+- [universal interfaces video](https://www.youtube.com/watch?v=jFDRXVs44bo)
 - [wai-aria](https://w3c.github.io/aria-practices/examples/dialog-modal/datepicker-dialog.html)
 - [whatsock](http://whatsock.com/tsg/Coding%20Arena/ARIA%20Date%20Pickers/ARIA%20Date%20Picker%20(Basic)/demo.htm)
 - [gov.uk](https://govuk-elements.herokuapp.com/form-elements/example-date/)
