@@ -167,6 +167,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 
 ## Calendar/Date Picker
 
+- [memorable dates (GOV.UK](https://designnotes.blog.gov.uk/2013/12/05/asking-for-a-date-of-birth/)
 - [ibm vue](https://github.com/IBM/vue-a11y-calendar)
 - [universal interfaces video](https://www.youtube.com/watch?v=jFDRXVs44bo)
 - [wai-aria](https://w3c.github.io/aria-practices/examples/dialog-modal/datepicker-dialog.html)
