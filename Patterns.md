@@ -20,6 +20,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 
 ## Infographics
 
+- [infographics guide (deque)](https://www.deque.com/blog/infographic-essential-guide-digital-accessibility/)
 - [csun resources](https://www.csun.edu/universal-design-center/accessible-infographics)
 
 ## Data Visualizations
