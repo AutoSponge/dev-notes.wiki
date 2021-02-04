@@ -81,6 +81,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 ## Carousel
 
 - [w3c tutorial](https://www.w3.org/WAI/tutorials/)
+- [slick](https://accessible360.github.io/accessible-slick/) (needs some tweaks and tests)
 
 ## "Drop-down"
 
