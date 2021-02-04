@@ -1,3 +1,4 @@
+- [nvda driver](https://github.com/kastwey/nvda-testing-driver)
 - [aria-at](https://github.com/w3c/aria-at)
 - [📹 automation testing accessibility](https://testautomationu.applitools.com/accessibility-testing-tutorial/)
 - [debugging node tips](https://www.sitepoint.com/debug-node-app-tips-tricks-tools/)
