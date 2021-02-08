@@ -1,3 +1,8 @@
+- virtual meetings
+  - https://ncapps.acl.gov/docs/SupportingMeetingAccessibility_NCAPPS_200519.pdf
+  - https://www1.nyc.gov/assets/mopd/downloads/pdf/virtual-meetings-accessibility-guide.pdf
+  - https://www.essentialaccessibility.com/blog/how-to-make-virtual-meetings-accessible
+  - https://support.microsoft.com/en-us/office/accessibility-tips-for-inclusive-microsoft-teams-meetings-and-live-events-fa0cb694-0fcd-4019-b67c-8270ea4e0c54 (video: https://www.youtube.com/watch?v=dLCz7RLhM-E)
 - [BBC job roles](https://github.com/bbc/accessibility-news-and-you)
 - [wcag2/2.1 overview checklist (with filters)](https://codepen.io/weboverhauls/full/zYvopYE)
 - [spoon theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/)
