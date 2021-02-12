@@ -1,3 +1,4 @@
+- [building accessibility into your design system](https://xd.adobe.com/ideas/principles/design-systems/accessibility-in-design-systems/)
 - [newskit](https://www.newskit.co.uk/)
 - [NHS design system](https://service-manual.nhs.uk/design-system)
 - [aws design tokens](https://www.npmjs.com/package/@awsui/design-tokens)
