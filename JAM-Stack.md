@@ -41,6 +41,7 @@
 * [bankai](https://github.com/yoshuawuyts/bankai) browserify wrapper
 
 # Static Builders
+* [high performance 11ty template (google)](https://github.com/google/eleventy-high-performance-blog)
 * [notion-blog](https://notion-blog.now.sh/) zeit.now with notion as a cms
 * [11ty](https://github.com/11ty/eleventy/)
 * [gatsby](https://www.gatsbyjs.org/) react static site builder
