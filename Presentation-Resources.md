@@ -1,3 +1,4 @@
+- [google slides accessibility](https://uit.stanford.edu/accessibility/applications/google-slides)
 - [bigbluebutton](https://bigbluebutton.org/accessibility/) self-hosted webrtc platform [security notes](https://wiki.heatsynclabs.org/wiki/BigBlueButton)
 - [virtual conference accessibility](https://www.bounteous.com/insights/2020/04/16/addressing-accessibility-concerns-virtual-conferences/?lang=en-ca)
   - [and here](http://www.sigaccess.org/accessible-virtual-conferences/)
