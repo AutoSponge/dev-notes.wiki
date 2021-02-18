@@ -1,3 +1,4 @@
+- [kaizen - universal design](https://www.youtube.com/watch?v=fcBXtwGexNc)
 - virtual meetings
   - https://ncapps.acl.gov/docs/SupportingMeetingAccessibility_NCAPPS_200519.pdf
   - https://www1.nyc.gov/assets/mopd/downloads/pdf/virtual-meetings-accessibility-guide.pdf
