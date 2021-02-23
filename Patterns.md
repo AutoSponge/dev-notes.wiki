@@ -27,6 +27,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 
 ## Data Visualizations
 
+- [list of accessibility resources for data viz](https://github.com/dataviza11y/resources)
 - [textures.js](https://riccardoscalco.it/textures/)
 - [sonification (hicharts)](https://www.highcharts.com/docs/accessibility/sonification)
 - [design considerations](https://fossheim.io/writing/posts/accessible-dataviz-design/)
