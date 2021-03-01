@@ -1,3 +1,4 @@
+- [testing with voice over](https://yakim.nl/articles/voiceover-testing/)
 - [kaizen - universal design](https://www.youtube.com/watch?v=fcBXtwGexNc)
 - virtual meetings
   - https://ncapps.acl.gov/docs/SupportingMeetingAccessibility_NCAPPS_200519.pdf
