@@ -1,3 +1,4 @@
+- [favicons](https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs)
 - [magazing layout](https://css-tricks.com/responsive-grid-magazine-layout-in-just-20-lines-of-css/) grid
 - [trans-inclusive design](https://alistapart.com/article/trans-inclusive-design/) (examples: [here](https://uxdesign.cc/designing-forms-for-gender-diversity-and-inclusion-d8194cf1f51), [and](https://www.practicemakesprogress.org/blog/2015/9/18/asking-about-gender-on-online-forms))
 - [UX research guide](https://maze.design/guides/ux-research)
