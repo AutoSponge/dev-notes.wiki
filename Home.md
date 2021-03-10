@@ -30,6 +30,7 @@
 - [JAWS support](https://freedomscientific.github.io/VFO-standards-support/html.html)
 - [Powermapper support matrix](https://www.powermapper.com/tests/screen-readers/elements/)
 - [TPG AT browser tests](https://thepaciellogroup.github.io/AT-browser-tests/)
+- [color contrast of text over images](https://www.brandwood.com/a11y/)
 
 click fires on mouseup (after mousedown on the same element)
 click fires on keydown for ENTER
