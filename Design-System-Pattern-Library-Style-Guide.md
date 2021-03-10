@@ -1,3 +1,6 @@
+- [design system cli](https://github.com/intuit/design-systems-cli) project template for design systems
+- [proof](https://github.com/intuit/proof) test runner for storybook
+- [kickstand ui](https://github.com/break-stuff/kickstand-ui) web components
 - [open UI](https://open-ui.org/) overview of various design system implementations
 - [building accessibility into your design system](https://xd.adobe.com/ideas/principles/design-systems/accessibility-in-design-systems/)
 - [newskit](https://www.newskit.co.uk/)
