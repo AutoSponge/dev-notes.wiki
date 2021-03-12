@@ -1,3 +1,5 @@
+- [domain accessibility audit](https://github.com/MSU-NatSci/DomainAccessibilityAudit) Web application to create domain and subdomain accessibility audits, with violation statistics.
+- [purple hats](https://github.com/GovTechSG/purple-hats) Automated accessibility testing tool for web applications.
 - [nvda driver](https://github.com/kastwey/nvda-testing-driver)
 - [aria-at](https://github.com/w3c/aria-at)
 - [📹 automation testing accessibility](https://testautomationu.applitools.com/accessibility-testing-tutorial/)
