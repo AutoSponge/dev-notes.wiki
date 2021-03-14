@@ -1,5 +1,6 @@
 # Super important links
 - [webextension polyfill](https://www.npmjs.com/package/webextension-polyfill)
+- [extension-create](https://github.com/cezaraugusto/extension-create)
 
 # Links
 - [crx](https://github.com/oncletom/crx) command line app for packing Google Chrome extensions
