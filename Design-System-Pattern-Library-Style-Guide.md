@@ -1,4 +1,4 @@
-- [cns.gov](https://design.cms.gov/components) (react)
+- [cms.gov](https://design.cms.gov/components) (react)
 - [tenon-ui](https://www.tenon-ui.info/) (react)
 - [design system cli](https://github.com/intuit/design-systems-cli) project template for design systems
 - [proof](https://github.com/intuit/proof) test runner for storybook
