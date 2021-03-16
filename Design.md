@@ -1,3 +1,8 @@
+- [figma a11y annotation kit (Indeed)](https://www.figma.com/community/file/953682768192596304)
+- [applying a11y heuristics to a wireframe (Deque)](https://accessibility.deque.com/applying-accessibility-heuristics-to-a-wireframe)
+- [accessibility bluelines](https://dribbble.com/shots/6269661-Accessibility-Bluelines)
+
+
 - [text-based wireframes](https://bocoup.com/blog/improving-wireframe-accessibility-a-more-inclusive-design-process)
 - [favicons](https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs)
 - [magazing layout](https://css-tricks.com/responsive-grid-magazine-layout-in-just-20-lines-of-css/) grid
