@@ -1,4 +1,5 @@
 - [what makes a typeface accessible (typography)](https://uxdesign.cc/a-guide-to-understanding-what-makes-a-typeface-accessible-and-how-to-make-informed-decisions-9e5c0b9040a0)
+- [PEAT](https://trace.umd.edu/peat/) Photosensitive Epilepsy Analysis Tool 2.3.1
 - [testing with voice over](https://yakim.nl/articles/voiceover-testing/)
 - [learn voice over bookmarklet](https://joelanman.github.io/voiceover-helper/)
 - [kaizen - universal design](https://www.youtube.com/watch?v=fcBXtwGexNc)
