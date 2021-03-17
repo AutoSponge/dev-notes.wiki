@@ -56,6 +56,11 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [enter key hint](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-enterkeyhint-attribute)
 - [GEL (BBC) form input advice](https://www.bbc.co.uk/gel/guidelines/inputs)
 
+## Ratings
+
+- [bbc stars](https://www.bbc.co.uk/gel/guidelines/ratings)
+- [radio button stars](https://scottaohara.github.io/a11y_styled_form_controls/src/radio-button--rating/)
+
 ## Comment Thread/Discussion
 
 - [role=comment aria-details](https://www.chromestatus.com/feature/4666935918723072)
