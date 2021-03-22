@@ -2,6 +2,7 @@
 
 On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13-testing-the-accessibility-of-pattern-libraries) and accessibility testing.
 
+- [smashing collection of articles](https://www.smashingmagazine.com/2021/03/complete-guide-accessible-front-end-components/)
 - [component gallery](https://component.gallery/)
 - [open UI](https://open-ui.org/)
 - [weboverhauls](https://weboverhauls.github.io/demos/)
