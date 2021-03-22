@@ -34,6 +34,7 @@
 - [mirage](https://miragejs.com/) API mocking library
 - [express openapi validator](https://github.com/cdimascio/express-openapi-validator)
 - [lumberjack](https://github.com/JakePartusch/lumberjack) playwright + axe
+- [jasmine + axe](https://github.com/theodo/jasmine-axe) for Angular projects
 - [baretest](https://github.com/volument/baretest) minimalist test runner
 - [jest-lite](https://github.com/kvendrik/jest-lite) jest (minimal) in the browser
 - [jest + puppeteer](https://jestjs.io/docs/en/puppeteer)
