@@ -18,6 +18,9 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [accessible components](https://accessiblecomponents.dev/)
 - [lion](https://github.com/ing-bank/lion) ING white label web components
 
+## Testing (Accessibility)
+- [aria widget screen reader testing checklist](https://www.levelaccess.com/aria-widget-checklist-screen-reader-testing/)
+
 ## Cookie Consent (banner)
 - [cookie consent accessibility](https://www.youtube.com/watch?v=Uaqo4FOI_DY&ab_channel=LondonWebPerformanceGroup)
 
