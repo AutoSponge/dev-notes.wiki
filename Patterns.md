@@ -31,6 +31,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 
 ## Data Visualizations
 
+- [chartability](https://chartability.fizz.studio/) accessibility guide for data visualizations
 - [chartcss](https://chartscss.org/charts/column/) visualizations backed by tables
 - [list of accessibility resources for data viz](https://github.com/dataviza11y/resources)
 - [textures.js](https://riccardoscalco.it/textures/)
