@@ -46,6 +46,7 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [elastic UI data grid](https://elastic.github.io/eui/#/tabular-content/data-grid) react component library
 - [grids](https://adrianroselli.com/2020/07/aria-grid-as-an-anti-pattern.html) adrian
 - [grid](https://sarahmhigley.com/writing/grids-part1/) sarah
+  - [demo](https://a11y-screenreader-demos.netlify.app/studies/storefront/bookstore.html)
 - [accessible patterns](https://alistapart.com/article/accessibledatavisualization/)
 - [vertical bar graph](https://meyerweb.com/eric/css/edge/bargraph/demo-table.html)
 - [ibm sterling (d3)](https://github.com/IBM/sterling-dataviz)
