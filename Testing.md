@@ -1,3 +1,4 @@
+- [CDP + Cypress](https://dev.to/gabbersepp/doing-native-clicks-with-cypress-io-and-open-file-dialog-18n6)
 - [be:inclusive app](https://beinclusive.app/)
 - [domain accessibility audit](https://github.com/MSU-NatSci/DomainAccessibilityAudit) Web application to create domain and subdomain accessibility audits, with violation statistics.
 - [purple hats](https://github.com/GovTechSG/purple-hats) Automated accessibility testing tool for web applications.
