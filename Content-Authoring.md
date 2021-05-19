@@ -1,3 +1,4 @@
+- [writing for older people](https://uxdesign.cc/golden-microcopy-helping-older-users-use-your-product-f0f1b173aa3e)
 - [emoji use](https://drive.google.com/file/d/1pCKwRa_NV-GIPi-IUUht6Tb__zAiBzWD/view)
 - [accessibility for content creators](https://kb.iu.edu/d/bbrx)
 - [pseudo content alt text](https://www.w3.org/TR/css-content-3/#alt)
