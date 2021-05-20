@@ -29,6 +29,10 @@ On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13
 - [infographics guide (deque)](https://www.deque.com/blog/infographic-essential-guide-digital-accessibility/)
 - [csun resources](https://www.csun.edu/universal-design-center/accessible-infographics)
 
+## Maps
+
+- [designing a more accessible map (UK)](https://defradigital.blog.gov.uk/2021/05/20/designing-a-more-accessible-flood-map/)
+
 ## Data Visualizations
 
 - [chartability](https://chartability.fizz.studio/) accessibility guide for data visualizations
