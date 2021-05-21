@@ -1,3 +1,4 @@
+- [designing for the screen reader experience](https://bbc.github.io/accessibility-news-and-you/guides/screen-reader-ux.html)
 - [keyboard only focus styles](https://www.kizu.ru/keyboard-only-focus)
 - [figma a11y annotation kit (Indeed)](https://www.figma.com/community/file/953682768192596304)
 - [applying a11y heuristics to a wireframe (Deque)](https://accessibility.deque.com/applying-accessibility-heuristics-to-a-wireframe)
