@@ -1,3 +1,4 @@
+- [11ty wcag report template](https://hiddedevries.nl/en/blog/2021-05-24-introducing-an-eleventy-starter-project-for-wcag-reports)
 - [Giving a damn about accessibility (Sheri Byrne-Haber)](https://accessibility.uxdesign.cc/)
 - [apex](https://github.com/whatsock/apex) The Comprehensive ARIA Development Suite
 - [wcag 2.1 map](https://intopia.digital/wp-content/uploads/2019/10/2019-WCAG2.1-Map-Intopia-plus-reading-order.pdf)
