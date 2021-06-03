@@ -1,3 +1,4 @@
+- [screen reader messaging - live region lib](https://metageeky.github.io/screen-reader-messaging/)
 - [11ty wcag report template](https://hiddedevries.nl/en/blog/2021-05-24-introducing-an-eleventy-starter-project-for-wcag-reports)
 - [Giving a damn about accessibility (Sheri Byrne-Haber)](https://accessibility.uxdesign.cc/)
 - [apex](https://github.com/whatsock/apex) The Comprehensive ARIA Development Suite
