@@ -4,6 +4,7 @@
 - [figma a11y annotation kit (Indeed)](https://www.figma.com/community/file/953682768192596304)
 - [applying a11y heuristics to a wireframe (Deque)](https://accessibility.deque.com/applying-accessibility-heuristics-to-a-wireframe)
 - [accessibility bluelines](https://dribbble.com/shots/6269661-Accessibility-Bluelines)
+- [screen reader UX tips - BBC](https://bbc.github.io/accessibility-news-and-you/guides/screen-reader-ux.html)
 
 
 - [text-based wireframes](https://bocoup.com/blog/improving-wireframe-accessibility-a-more-inclusive-design-process)
