@@ -1,3 +1,4 @@
+- [clarity (VMWare design system)](https://clarity.design/) Angular components
 - [list of design systems from civic actions](https://accessibility.civicactions.com/guide/design)
 - [wwnorton design system](https://github.com/wwnorton/design-system) ava + react + testing-library tests for a11y
 - [french gov ds](https://systeme-de-design.gouv.fr/)
