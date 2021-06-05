@@ -1,3 +1,4 @@
+- [scripting VO](https://github.com/ckundo/auto-vo)
 - [CDP + Cypress](https://dev.to/gabbersepp/doing-native-clicks-with-cypress-io-and-open-file-dialog-18n6)
   - [chrome remote interface lib](https://github.com/cypress-io/chrome-remote-interface)
 - [be:inclusive app](https://beinclusive.app/)
