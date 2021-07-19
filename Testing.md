@@ -1,3 +1,4 @@
+- [regression testing for iOS accessibility](https://github.com/cashapp/AccessibilitySnapshot)
 - [auto-vo (scripting VoiceOver)](https://www.npmjs.com/package/auto-vo)
 - [CDP + Cypress](https://dev.to/gabbersepp/doing-native-clicks-with-cypress-io-and-open-file-dialog-18n6)
   - [chrome remote interface lib](https://github.com/cypress-io/chrome-remote-interface)
