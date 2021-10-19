@@ -61,6 +61,7 @@
 * [the right way](https://github.com/mateusortiz/webcomponents-the-right-way)
 
 # Libs
+- [shoelace](https://shoelace.style/)
 - [fit-html](https://www.npmjs.com/package/fit-html)
 - [elix](https://github.com/elix/elix)
 - [slim](https://github.com/eavichay/slim.js)
