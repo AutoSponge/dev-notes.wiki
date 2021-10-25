@@ -1,3 +1,7 @@
+## Other
+
+- [split button](https://web.dev/building-a-split-button-component/?ref=sidebar)
+
 ## Collections
 
 On the topic of [pattern collections](https://hiddedevries.nl/en/blog/2017-07-13-testing-the-accessibility-of-pattern-libraries) and accessibility testing.
