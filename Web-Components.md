@@ -1,3 +1,4 @@
+- [shoelace](https://shoelace.style/)
 - [crankjs](https://crank.js.org/guides/getting-started) ?
 - [microsoft/fast](https://github.com/microsoft/fast)
 - [sharing components in an enterprise using bit](https://medium.com/paypal-engineering/reusing-ui-components-at-enterprise-level-a7df1ea1f8dd)
