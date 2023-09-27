@@ -24,4 +24,5 @@
 - 👷 [powermapper screenreader tests](https://www.powermapper.com/tests/)
 
 ## Special Mention
-- [BBC[(https://design-system.service.gov.uk/components/date-input/) (skip the calendar)
+- [BBC](https://design-system.service.gov.uk/components/date-input/) (skip the calendar)
+- 🎦 [Intl date formats primer](https://www.youtube.com/watch?v=jFDRXVs44bo)
